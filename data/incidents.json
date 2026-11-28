@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T19:08:07Z",
+ "generated_at": "2026-11-28T20:59:36Z",
  "count": 1091,
  "incidents": [
   {
@@ -18,6 +18,11 @@
     "MMS Short Code, North America"
    ],
    "updates": [
+    {
+     "at": "2026-11-28T19:15:43Z",
+     "status": "investigating",
+     "body": "Due to sustained high traffic on the US carrier networks, we are currently experiencing MMS delivery issues from Twilio Short-Codes. Messages are queued due to capacity shortage, and customers may see delays when sending to certain US carriers.  \n\nPlease find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - DLR Delayed)\nVerizon (status -  DLR Delayed)            \n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new information to share."
+    },
     {
      "at": "2026-11-28T17:15:19Z",
      "status": "investigating",
@@ -116,14 +121,19 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to MTN Ethiopia",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-11-28T14:40:46Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-11-28T19:49:22Z",
+   "duration_min": 308,
    "components": [
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-11-28T19:49:22Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to MTN network subscribers in Ethiopia is operating normally."
+    },
     {
      "at": "2026-11-28T17:45:35Z",
      "status": "monitoring",
