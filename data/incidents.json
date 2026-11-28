@@ -1,7 +1,180 @@
 {
- "generated_at": "2026-11-28T13:09:49Z",
- "count": 1086,
+ "generated_at": "2026-11-28T19:08:07Z",
+ "count": 1091,
  "incidents": [
+  {
+   "key": "twilio:g6dk8jxfs0y0",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "MMS Delivery Status From Twilio Short-Codes to US/CA Carriers",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-11-28T17:15:19Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "MMS Short Code, North America"
+   ],
+   "updates": [
+    {
+     "at": "2026-11-28T17:15:19Z",
+     "status": "investigating",
+     "body": "Due to sustained high traffic on the US carrier networks, we are currently experiencing MMS delivery issues from Twilio Short-Codes. Messages are queued due to capacity shortage, and customers may see delays when sending to certain US carriers.  \n\nPlease find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - DLR Delayed)\nVerizon (status -  DLR Delayed)            \n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new information to share."
+    }
+   ],
+   "url": "https://stspg.io/t7ccw4n8px5w",
+   "cause": "capacity-overload",
+   "cause_basis": "provider",
+   "cause_evidence": "...om Twilio Short-Codes. Messages are queued due to capacity shortage, and customers may see delays when sendi..."
+  },
+  {
+   "key": "twilio:028bbnwt1p52",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to MTN Yemen",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-11-28T15:30:20Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Middle East & Africa"
+   ],
+   "updates": [
+    {
+     "at": "2026-11-28T18:35:27Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-28T16:34:58Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-28T15:34:09Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-28T15:30:21Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/8gnhykvbr6sg",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:r6rwrspv15yg",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Receipt Delays from Twilio to Safaricom Kenya",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-11-28T15:08:32Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Middle East & Africa"
+   ],
+   "updates": [
+    {
+     "at": "2026-11-28T18:09:55Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Safaricom network subscribers in Kenya. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-28T16:09:29Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Safaricom network subscribers in Kenya. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-28T15:08:32Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Safaricom network subscribers in Kenya. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/c31gg6w2lqzz",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:6gdf6jpstjp8",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to MTN Ethiopia",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-11-28T14:40:46Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Middle East & Africa"
+   ],
+   "updates": [
+    {
+     "at": "2026-11-28T17:45:35Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to MTN network subscribers in Ethiopia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-28T15:41:23Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to ETH-MTN network subscribers in Ethiopia. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-28T14:40:46Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to ETH-MTN network subscribers in Ethiopia. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/ynhyryz1z671",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:gi1o8ptw764t",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Increased HTTP 5xx Errors in Bangkok, Thailand region",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-11-28T14:33:43Z",
+   "resolved_at": "2026-11-28T15:07:10Z",
+   "duration_min": 33,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-11-28T15:07:10Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-11-28T14:33:43Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating an increased level of HTTP 5xx errors in Bangkok, Thailand region (BKK). We are working to analyse and mitigate this problem. More updates to follow shortly."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/gi1o8ptw764t",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "cloudflare:27xnfvjy0n6j",
    "source": "cloudflare",
@@ -98,15 +271,19 @@
    "kind": "feed",
    "title": "Email Delivery Delays to Apple Private Relay Addresses",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-11-28T04:11:29Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-11-28T17:08:29Z",
+   "duration_min": 777,
    "components": [
-    "Mailsend: Comms API",
-    "SendGrid API"
+    "Other"
    ],
    "updates": [
+    {
+     "at": "2026-11-28T17:08:29Z",
+     "status": "resolved",
+     "body": "We have monitored and resolved the issue with Email Inbox Providers. All services are now operating normally at this time."
+    },
     {
      "at": "2026-11-28T04:26:43Z",
      "status": "identified",

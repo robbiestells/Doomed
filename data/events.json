@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T13:09:50Z",
+ "generated_at": "2026-11-28T19:08:12Z",
  "count": 290,
  "events": [
   {
@@ -387,12 +387,12 @@
    "key": "news:FAA:2026-11-24",
    "brand": "FAA",
    "category": "transport",
-   "title": "Thanksgiving flyers face fresh tech jitters after FAA and airline outages",
+   "title": "'I'm going to drive': FAA outage and high fares reshape Thanksgiving travel plans",
    "first_reported": "2026-11-24",
    "last_reported": "2026-11-26",
-   "articles": 9,
+   "articles": 10,
    "evidence_pages": 0,
-   "outlets": 7,
+   "outlets": 8,
    "cause": "unknown",
    "cause_basis": null,
    "cause_evidence": null,
@@ -401,10 +401,10 @@
    "ai_evidence": null,
    "urls": [
     "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5GY1lrdDhhOEpUOV9fekFaYkJiRjFtZDBmckhVWHdJMkRLSWUwekZ4QkVfZVVIVEg4cUl3?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcXVNVV94RjdzUm5ob2QxdUNVb3E5LWQ4WGhhdGhYX3lKWTFKSEJuU25FWjlPNGJpdjk5bGFxbTNybXhicERCT0hVSnNiNzA1ZkpmTE9aT1pzY0dydlJ2aFhGMUhxT2ppQnZuVE9TeXBHZUg4RWlRTTdBUThEemprZHZWamFINW5UeTk5Ym80QXJkLXZRREVKSFNzWWI0bHlYVjB1TDI0TkE0RzZ2V1RFWGFtMTlEWElfc09QRWQ2aTlHdTkwUk83ZVZrMA?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxORFduRndxMzBuUTEwRjd5MElsV09ZNVZ5M05yTk8zcThWZG0wb0FVVGswMEJEbFN5ZUlKVUtvdE93eUcxZDExWEpadWJZdTM3Smt1LTQ1TXl4WHNab3ptMm9VXzhzbTlqUmVzZ1lYV3NNeTlOa29XOURhTUJMZzFzQ2I2V2dEX2xNbko2OVFn0gGTAUFVX3lxTFBOVGdidjg5QzhwRDYzY3JjSE9JcGdZS1owSGdWUGVhM05HMWFKYTJwY2laeGUyRk8tRHh3WFZrME1zTUhSTXJTWjZJZmhsdmpJbk9WZWJNTFBDQTJfRDVGSmwtc2I4VUxMV1ZPbXRSeDEzZFljQ08ySDJyV18wUXNaYWFlZDRiREk2bTBhTjNPT2hoWQ?oc=5",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE00by1lbERYVXdtM21EdG1HUHlxSzZZV2w4SFp6NjlJM2ZLMGtwZkJReExfdEV5Qnd3TzBrbFAzVS1TN1ljV29nR0pRT1FQNE51dUY0Rm1XQ2pJV19DRFNaajdFc1czZi1Jc2R5dmREWVVva2ljNi1Hb1FiSQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUEJSWU56Z2xtQXQ4NGRvZ25WTmZMTm9zWk9idFJPMFRXLTVCNXFnUVZUUldtNzRSbldOTUNmX1RUZ2loWmlLODFzN0dfaDlienR3RDh2X01ma1FGOEQ3Zm1UNV9uMXlXSEFvN3JjT0Z0alpnQUpBYjdpenZMSFhKWC10c1FaWDVrdVozbmUxa1ZuREZMVWFsUVotdWkxSGktcHJlRkFuQld5TzM2STA5V1ZYcGpOc2R6?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT0JCVU41RW50NmNGSktkQ2FNUC1qRUoycmdQdTViUkFzc0w0UnhrSXZ1R1ZaS3NRYlZCR3dqTmQ5NUl2dTNYeFlxMUNyTVl6TF85RXpkX1FsanJBMmpma2pDY2xfdFJyZXhkR3Q4eEJ3cFg2WXRhbjdOSnJiUzZEcmU2MjQwcHVqWTJUY3U3dGxXUldaYjdRMFo0bEtvRkdSSno4dllLM0dteGo0Q2laWVJzeUZ5dw?oc=5"
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUEJSWU56Z2xtQXQ4NGRvZ25WTmZMTm9zWk9idFJPMFRXLTVCNXFnUVZUUldtNzRSbldOTUNmX1RUZ2loWmlLODFzN0dfaDlienR3RDh2X01ma1FGOEQ3Zm1UNV9uMXlXSEFvN3JjT0Z0alpnQUpBYjdpenZMSFhKWC10c1FaWDVrdVozbmUxa1ZuREZMVWFsUVotdWkxSGktcHJlRkFuQld5TzM2STA5V1ZYcGpOc2R6?oc=5"
    ],
    "service": "FAA",
    "kind": "news",
@@ -490,12 +490,12 @@
    "key": "news:Delta:2026-11-22",
    "brand": "Delta",
    "category": "transport",
-   "title": "FAA lifts ground stop on Atlanta-bound Delta flights after system outage",
+   "title": "Delta Outage Explained: Updates on Flight Delays Ahead of Thanksgiving",
    "first_reported": "2026-11-22",
-   "last_reported": "2026-11-27",
-   "articles": 110,
+   "last_reported": "2026-11-28",
+   "articles": 124,
    "evidence_pages": 0,
-   "outlets": 90,
+   "outlets": 92,
    "cause": "unknown",
    "cause_basis": null,
    "cause_evidence": null,
@@ -503,11 +503,11 @@
    "ai_link": "none",
    "ai_evidence": null,
    "urls": [
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tOFZxdXAzdHdHSll0TFYxN0NiNlhFbTZGTjVlN2plVDlPek1nbnl5WGhvZTV1TUFTdWNoXzZMcS1OVTc5QXA5WlhjNG14UnBrQ2FCUXhlbTB6aVZtNXRUc292c0ZBb1pIVVdWRUV2bXlQU2tSUjBz?oc=5",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaF92d3VOZ1NfZ01qMTV3b0tMeVp5dnlhVkY1cVNaTGNIT0c1LU81N2dabDEtelBmUmRKOXBCcHJzalBCWU9vS0dvbFhKVWFybi0tcjRmdTM0UlJqZzlXc2RDRmU0UlFrSThxM1N1LUtWWnhva0xLLUtHU25XcWlwODVSWnRBaVQ2ejZhdVNDQUlsQUg4SEo0?oc=5",
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU3p4aFNQcUtvdTRtUk9ydGNpUzQxTVJCbGl4cVFmVVJyUE1VVGVlbXNNOXVydkJlakowSGhncHZqZTAwS2ZiRUpxMlB4QjBxbWhWTHk4WlR5ZElpWW1OWVV0akRSMG1YVkt0ZkVFZmttdFVNb2RwbmdqQ3l6cXV1TTVSYlhsUQ?oc=5",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWWVjWEwyYUlvMVowUUtnLWt5Q3NlUkg4V2FPc21BZXNST1hZSTlaSzRNVmNLcGtIUFB5Z3djM1U2aUVXdlJUYlplYk5xWkFKc0loYnJOM0JtanpUVHZSS3EwMndCUzFSR1ZKYWYzdFFEWng2RzFGZk01MmJoZ0JwUUJpMF94VmhjeDVaMlczNXR6QlJ6amcyYXV3?oc=5",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZlNjcHozY1hpYnNhcncxaW5aOG5mQmJudWFZc3BXU21jT1Utd05aNndQZGhDUWlLTC1rVUxVNmdhZHlnT2hkLTM2ZjdmbURHeFBQVWM2X1BlUnpQekMxc0RHN3NaS29uNmFMM3I1MmFENVlhZ3JwS3p2M3NRaEpaUkFIZ3dCMFFkX3Q3Nl9vbHIzS295Tmg4Sld5RjAwMVE3SW8tYkJQSzRfUXlISUU3ZkZaZmF4T29Rd3JrV2ZB?oc=5",
-    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSG1SbDYxUi1nQkJCcnQ5MFJmU29DTGxlRFNJSjhMSlRJS2VVcVFwZVd6eHNKWDFtSkdKX3Zpc0FvUmdQbGw0cmhEOXExd3ZCVTRzQVl3bWJIamtQcjhTU1prOVMtaXIybGlzTHpZd0lQSnh2cHhEcEdqRVYyUHJXbEViZUNnYTJoLUtBdXFwRG00NUZGdV9KX2lDWGJ2Q3VxcUNrOWN5Z2ViZExxc2pLSi01Y3ZnS1NEZkRyb2Fpa3hGcnJuX2FnYmJPME5JMlRCYnlQRzRSNi1NcHduLXdZ?oc=5"
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZlNjcHozY1hpYnNhcncxaW5aOG5mQmJudWFZc3BXU21jT1Utd05aNndQZGhDUWlLTC1rVUxVNmdhZHlnT2hkLTM2ZjdmbURHeFBQVWM2X1BlUnpQekMxc0RHN3NaS29uNmFMM3I1MmFENVlhZ3JwS3p2M3NRaEpaUkFIZ3dCMFFkX3Q3Nl9vbHIzS295Tmg4Sld5RjAwMVE3SW8tYkJQSzRfUXlISUU3ZkZaZmF4T29Rd3JrV2ZB?oc=5"
    ],
    "service": "Delta",
    "kind": "news",
@@ -966,7 +966,7 @@
     "manual",
     "news"
    ],
-   "articles": 46,
+   "articles": 47,
    "first_reported": "2026-11-16",
    "last_reported": "2026-11-16",
    "other_industry": true,
@@ -1269,7 +1269,7 @@
     "manual",
     "news"
    ],
-   "articles": 403,
+   "articles": 412,
    "first_reported": "2026-11-12",
    "last_reported": "2026-11-14",
    "other_industry": true,
