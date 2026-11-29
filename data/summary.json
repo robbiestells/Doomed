@@ -1,8 +1,8 @@
 {
  "window_days": 90,
  "min_severity": "major",
- "total": 83,
- "per_week_avg": 6.46,
+ "total": 82,
+ "per_week_avg": 6.38,
  "by_service": [
   [
    "GitHub",
@@ -25,11 +25,11 @@
    5
   ],
   [
-   "Asana",
-   5
+   "Cloudflare",
+   4
   ],
   [
-   "Cloudflare",
+   "Asana",
    4
   ],
   [
@@ -80,7 +80,7 @@
  "by_category": [
   [
    "saas",
-   30
+   29
   ],
   [
    "developer",
@@ -114,7 +114,7 @@
  "by_week": [
   [
    "2026-W36",
-   8
+   7
   ],
   [
    "2026-W37",
@@ -175,10 +175,6 @@
    28
   ],
   [
-   "config-change",
-   3
-  ],
-  [
    "capacity-overload",
    3
   ],
@@ -187,11 +183,15 @@
    2
   ],
   [
+   "config-change",
+   2
+  ],
+  [
    "third-party",
    2
   ]
  ],
- "cause_known_pct": 45.8,
+ "cause_known_pct": 45.1,
  "by_weekday": [
   [
    "Wed",
@@ -199,7 +199,7 @@
   ],
   [
    "Mon",
-   17
+   16
   ],
   [
    "Fri",
