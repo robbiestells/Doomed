@@ -1,7 +1,138 @@
 {
- "generated_at": "2026-11-29T02:12:22Z",
- "count": 1092,
+ "generated_at": "2026-11-29T10:35:23Z",
+ "count": 1095,
  "incidents": [
+  {
+   "key": "twilio:n1yh8bj6k78l",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Lycamobile France",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-11-29T08:15:14Z",
+   "resolved_at": "2026-11-29T10:17:25Z",
+   "duration_min": 122,
+   "components": [
+    "SMS, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-11-29T10:17:25Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Lycamobile network subscribers in France is operating normally."
+    },
+    {
+     "at": "2026-11-29T10:11:46Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Lycamobile network subscribers in France and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-29T09:22:05Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lycamobile network subscribers in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-29T08:21:29Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lycamobile network subscribers in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-29T08:15:14Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lycamobile network subscribers in France. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/mbt8j419mlgl",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "github:0fj57jwq889s",
+   "source": "github",
+   "service": "GitHub",
+   "category": "developer",
+   "kind": "feed",
+   "title": "Incident with Actions",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-11-29T03:22:08Z",
+   "resolved_at": "2026-11-29T03:48:17Z",
+   "duration_min": 26,
+   "components": [
+    "Actions"
+   ],
+   "updates": [
+    {
+     "at": "2026-11-29T03:48:17Z",
+     "status": "resolved",
+     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+    },
+    {
+     "at": "2026-11-29T03:42:13Z",
+     "status": "monitoring",
+     "body": "The degradation affecting Actions has been mitigated. We are monitoring to ensure stability."
+    },
+    {
+     "at": "2026-11-29T03:24:36Z",
+     "status": "investigating",
+     "body": "We are currently investigating issues with Actions. Users may see delayed jobs or job failures. We will provide further updates as we investigate."
+    },
+    {
+     "at": "2026-11-29T03:22:08Z",
+     "status": "investigating",
+     "body": "We are investigating reports of degraded performance for Actions"
+    }
+   ],
+   "url": "https://stspg.io/16fzv2z31r0q",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:l5uf6ck9jgpb",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Availability issues affecting Workers AI Deepgram models",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-11-29T02:54:01Z",
+   "resolved_at": "2026-11-29T03:24:47Z",
+   "duration_min": 30,
+   "components": [
+    "Workers AI"
+   ],
+   "updates": [
+    {
+     "at": "2026-11-29T03:24:47Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-11-29T03:14:22Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-11-29T02:56:24Z",
+     "status": "identified",
+     "body": "The issue has been identified and a fix is being implemented."
+    },
+    {
+     "at": "2026-11-29T02:54:01Z",
+     "status": "investigating",
+     "body": "We are investigating an issue affecting the availability of Workers AI Deepgram models. The following models are currently unavailable or at risk of becoming unavailable:\n@cf/deepgram/nova-3\n@cf/deepgram/aura-1\n@cf/deepgram/aura-2-en\n@cf/deepgram/aura-2-es\n@cf/deepgram/flux\n\nCustomers using these models may experience failed inference requests or be unable to access the affected models.\n\nOur engineering team is investigating the cause and working to restore full availability. More updates to follow shortly."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "cloudflare:l6xx47tc04v3",
    "source": "cloudflare",
@@ -98,6 +229,11 @@
    ],
    "updates": [
     {
+     "at": "2026-11-29T06:48:51Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
+    {
      "at": "2026-11-28T22:35:57Z",
      "status": "identified",
      "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
@@ -136,14 +272,24 @@
    "kind": "feed",
    "title": "SMS Delivery Receipt Delays from Twilio to Safaricom Kenya",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-11-28T15:08:32Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-11-29T06:05:28Z",
+   "duration_min": 896,
    "components": [
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-11-29T06:05:28Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery receipts from Twilio to Safaricom network subscribers in Kenya are operating normally."
+    },
+    {
+     "at": "2026-11-29T05:12:42Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery receipts from Twilio to Safaricom network subscribers in Kenya and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-11-29T01:06:41Z",
      "status": "monitoring",
@@ -6704,8 +6850,8 @@
    "resolved_at": "2026-11-17T14:56:52Z",
    "duration_min": 62,
    "components": [
-    "Data Localization Suite",
     "Zero Trust",
+    "Data Localization Suite",
     "Cloudflare One Client"
    ],
    "updates": [
