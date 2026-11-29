@@ -1,12 +1,12 @@
 first_reported,last_reported,service,category,title,severity,cause,cause_basis,ai_link,ai_service_affected,ai_evidence,articles,sources,key
-2026-11-28,2026-11-28,Cloudflare,cdn-network,Email Delivery Delays,critical,unknown,,none,False,,0,status-page,cloudflare:27xnfvjy0n6j
-2026-11-26,2026-11-26,Cloudflare,cdn-network,Cloudflare Dashboard and Cloudflare API service issues,major,unknown,,none,False,,0,status-page,cloudflare:xiqj67vl5pqm
+2026-11-28,2026-11-28,Cloudflare,cdn-network,Email Delivery Delays,critical,unknown,,none,False,,3,status-page|news,cloudflare:27xnfvjy0n6j
+2026-11-26,2026-11-26,Cloudflare,cdn-network,Cloudflare Dashboard and Cloudflare API service issues,major,unknown,,none,False,,3,status-page|news,cloudflare:xiqj67vl5pqm
 2026-11-25,2026-11-25,GitHub,developer,Investigating degraded experiences across GitHub products,critical,unknown,,none,False,,0,status-page,github:qn8mfv6q5hlx
 2026-11-25,2026-11-25,GitHub,developer,Disruption with Code Completions and Next Edit Suggestions,critical,unknown,,none,False,,0,status-page,github:m0wx9qml7yjh
-2026-11-24,2026-11-25,Cloudflare,cdn-network,Magic Transit Degraded Performance,major,unknown,,none,False,,0,status-page,cloudflare:no721jcnlrbh
-2026-11-24,2026-11-26,FAA,transport,'I'm going to drive': FAA outage and high fares reshape Thanksgiving travel plans,reported,unknown,,none,False,,10,news,news:FAA:2026-11-24
+2026-11-24,2026-11-25,Cloudflare,cdn-network,Magic Transit Degraded Performance,major,unknown,,none,False,,3,status-page|news,cloudflare:no721jcnlrbh
+2026-11-24,2026-11-26,FAA,transport,Thanksgiving flyers face fresh tech jitters after FAA and airline outages,reported,unknown,,none,False,,11,news,news:FAA:2026-11-24
 2026-11-23,2026-11-23,Shopify,commerce,Errors at Online Store Checkout and Point Of Sale Checkout,major,unknown,,none,False,,0,status-page,shopify:m1grsygpsdbb
-2026-11-22,2026-11-28,Delta,transport,Delta Outage Explained: Updates on Flight Delays Ahead of Thanksgiving,reported,unknown,,none,False,,124,news,news:Delta:2026-11-22
+2026-11-22,2026-11-29,Delta,transport,Delta restores weight system after Atlanta ground stop delays flights,reported,unknown,,none,False,,133,news,news:Delta:2026-11-22
 2026-11-21,2026-11-22,AWS,cloud,AWS us-east-1 region experienced unnoticed outage,reported,unknown,,none,False,,5,news,news:AWS:2026-11-21
 2026-11-20,2026-11-20,Dropbox,saas,Dropbox is not working as expected for some users,critical,unknown,,none,False,,0,status-page,dropbox:h0w7s25x3j7z
 2026-11-20,2026-11-20,Box,saas,"[Medium] Issue with Box Forms, File Request, and Box Doc Gen",major,software-change,provider,none,False,,0,status-page,box:0ssj5ngcpqhs
@@ -24,7 +24,7 @@ first_reported,last_reported,service,category,title,severity,cause,cause_basis,a
 2026-11-13,2026-11-13,GitHub,developer,Incident with Pull Requests,major,config-change,provider,none,False,,0,status-page,github:1xzmt89vv61l
 2026-11-13,2026-11-22,FAA,transport,FAA ground stop sparks cyberattack questions. Here’s what officials are saying,reported,network,press,none,False,,15,news,news:FAA:2026-11-13
 2026-11-13,2026-11-15,Google Cloud,cloud,CNA938 Rewind - Google Cloud outage exposes risks: Are banks too dependent on Big Tech?,reported,unknown,,none,False,,4,news,news:Google Cloud:2026-11-13
-2026-11-12,2026-11-14,Microsoft 365 / Outlook,saas,"Outlook, Teams, Copilot outage; secure-connection process overwhelmed on servers",critical,software-change,override,ruled-out,True,"Microsoft ‘deeply sorry’ for global outage, rules out cyberattack and AI",412,manual|news,manual:2026-11-12-microsoft-365
+2026-11-12,2026-11-14,Microsoft 365 / Outlook,saas,"Outlook, Teams, Copilot outage; secure-connection process overwhelmed on servers",critical,software-change,override,cited-cause,True,Microsoft president warns of ongoing tech outages due to AI security threats,442,manual|news,manual:2026-11-12-microsoft-365
 2026-11-11,2026-11-11,GitHub,developer,"Impact across multiple GitHub products including Actions, Pages, and Copilot products.",critical,software-change,provider,none,True,,0,status-page,github:dvy0t3mvh1lg
 2026-11-10,2026-11-10,Notion,saas,Some Notion Agent sessions may hang or stop updating,major,unknown,,none,False,,0,status-page,notion:01M73GD2431C577QYYH7W6TMNQ
 2026-11-10,2026-11-10,GitHub,developer,Incident with Git Operations and Pull Requests,critical,capacity-overload,provider,none,False,,0,status-page,github:hnf21m9jkl3c

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T19:22:32Z",
+ "generated_at": "2026-11-29T19:33:45Z",
  "count": 290,
  "events": [
   {
@@ -45,11 +45,18 @@
    "cause_evidence": null,
    "brand": "Cloudflare",
    "sources": [
-    "status-page"
+    "status-page",
+    "news"
    ],
-   "articles": 0,
+   "articles": 3,
    "first_reported": "2026-11-28",
    "last_reported": "2026-11-28",
+   "other_industry": false,
+   "urls": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ0IwalhiWklEc0xJNjRFQ3VUSkgxakh1MDBwdE9uZ3RobmptOWZhVVBYVF84b3lvNkdQVlFKVHFueEI2WExXcHpDdEw5RGw3ZVFOQUZ4UkIyWWNUMnBtTC1mSFItS0JtZjRmbV9VN0tFUkh0ZzhrSFl6T2hpTWt3bVltYWZqUlpDU0xsZ0ppaEhOR3U3UjA0R0tMT3VnTWlzWmdyMnh3?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWS1IdHh1Xzl3aGEwRWd2WEtyVE5heW0xQmdhT0JWQ1NCTTMwS0VzQWNKb1E1NURqeEpkMFFWMWcyTWRPQ0Rzc3k3d2ZWRUtvSnd3b05hMmYwY09BbDVwU2RveEJzeC11c3RuT1NSeFkybTZORnlxQlJacy1iN1Y4M0Jva3dZaE5LWWdN?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdTkxYzlpTGRPM1dhVGxHUDVDcTc5bEhZNktnWk53YUpZYTAwblJ0VUZuMVE5M1VnT2FwX2VKb0prNGRpX0VGWFc4LTdBZmlDUmo1SmpxU1luU3JXaEZmRVNZNHBkZHI4alJ4M1dIVkh1S0pWNDdxXzl3b1hsd1Rva29XeXgydG9jdFJ2dg?oc=5"
+   ],
    "ai_link": "none",
    "ai_evidence": null,
    "ai_service_affected": false,
@@ -94,11 +101,18 @@
    "cause_evidence": null,
    "brand": "Cloudflare",
    "sources": [
-    "status-page"
+    "status-page",
+    "news"
    ],
-   "articles": 0,
+   "articles": 3,
    "first_reported": "2026-11-26",
    "last_reported": "2026-11-26",
+   "other_industry": false,
+   "urls": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ0IwalhiWklEc0xJNjRFQ3VUSkgxakh1MDBwdE9uZ3RobmptOWZhVVBYVF84b3lvNkdQVlFKVHFueEI2WExXcHpDdEw5RGw3ZVFOQUZ4UkIyWWNUMnBtTC1mSFItS0JtZjRmbV9VN0tFUkh0ZzhrSFl6T2hpTWt3bVltYWZqUlpDU0xsZ0ppaEhOR3U3UjA0R0tMT3VnTWlzWmdyMnh3?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWS1IdHh1Xzl3aGEwRWd2WEtyVE5heW0xQmdhT0JWQ1NCTTMwS0VzQWNKb1E1NURqeEpkMFFWMWcyTWRPQ0Rzc3k3d2ZWRUtvSnd3b05hMmYwY09BbDVwU2RveEJzeC11c3RuT1NSeFkybTZORnlxQlJacy1iN1Y4M0Jva3dZaE5LWWdN?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdTkxYzlpTGRPM1dhVGxHUDVDcTc5bEhZNktnWk53YUpZYTAwblJ0VUZuMVE5M1VnT2FwX2VKb0prNGRpX0VGWFc4LTdBZmlDUmo1SmpxU1luU3JXaEZmRVNZNHBkZHI4alJ4M1dIVkh1S0pWNDdxXzl3b1hsd1Rva29XeXgydG9jdFJ2dg?oc=5"
+   ],
    "ai_link": "none",
    "ai_evidence": null,
    "ai_service_affected": false,
@@ -373,11 +387,18 @@
    "cause_evidence": null,
    "brand": "Cloudflare",
    "sources": [
-    "status-page"
+    "status-page",
+    "news"
    ],
-   "articles": 0,
+   "articles": 3,
    "first_reported": "2026-11-24",
    "last_reported": "2026-11-25",
+   "other_industry": false,
+   "urls": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ0IwalhiWklEc0xJNjRFQ3VUSkgxakh1MDBwdE9uZ3RobmptOWZhVVBYVF84b3lvNkdQVlFKVHFueEI2WExXcHpDdEw5RGw3ZVFOQUZ4UkIyWWNUMnBtTC1mSFItS0JtZjRmbV9VN0tFUkh0ZzhrSFl6T2hpTWt3bVltYWZqUlpDU0xsZ0ppaEhOR3U3UjA0R0tMT3VnTWlzWmdyMnh3?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWS1IdHh1Xzl3aGEwRWd2WEtyVE5heW0xQmdhT0JWQ1NCTTMwS0VzQWNKb1E1NURqeEpkMFFWMWcyTWRPQ0Rzc3k3d2ZWRUtvSnd3b05hMmYwY09BbDVwU2RveEJzeC11c3RuT1NSeFkybTZORnlxQlJacy1iN1Y4M0Jva3dZaE5LWWdN?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdTkxYzlpTGRPM1dhVGxHUDVDcTc5bEhZNktnWk53YUpZYTAwblJ0VUZuMVE5M1VnT2FwX2VKb0prNGRpX0VGWFc4LTdBZmlDUmo1SmpxU1luU3JXaEZmRVNZNHBkZHI4alJ4M1dIVkh1S0pWNDdxXzl3b1hsd1Rva29XeXgydG9jdFJ2dg?oc=5"
+   ],
    "ai_link": "none",
    "ai_evidence": null,
    "ai_service_affected": false,
@@ -387,10 +408,10 @@
    "key": "news:FAA:2026-11-24",
    "brand": "FAA",
    "category": "transport",
-   "title": "'I'm going to drive': FAA outage and high fares reshape Thanksgiving travel plans",
+   "title": "Thanksgiving flyers face fresh tech jitters after FAA and airline outages",
    "first_reported": "2026-11-24",
    "last_reported": "2026-11-26",
-   "articles": 10,
+   "articles": 11,
    "evidence_pages": 0,
    "outlets": 8,
    "cause": "unknown",
@@ -490,12 +511,12 @@
    "key": "news:Delta:2026-11-22",
    "brand": "Delta",
    "category": "transport",
-   "title": "Delta Outage Explained: Updates on Flight Delays Ahead of Thanksgiving",
+   "title": "Delta restores weight system after Atlanta ground stop delays flights",
    "first_reported": "2026-11-22",
-   "last_reported": "2026-11-28",
-   "articles": 124,
+   "last_reported": "2026-11-29",
+   "articles": 133,
    "evidence_pages": 0,
-   "outlets": 92,
+   "outlets": 93,
    "cause": "unknown",
    "cause_basis": null,
    "cause_evidence": null,
@@ -1269,7 +1290,7 @@
     "manual",
     "news"
    ],
-   "articles": 412,
+   "articles": 442,
    "first_reported": "2026-11-12",
    "last_reported": "2026-11-14",
    "other_industry": true,
@@ -1280,8 +1301,8 @@
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT2M3c1ZXMHVNSUd3TmtmSW5yWjRhdnQyVG01QXdsTzEyS3pCc0pkOERCVnhuYm45eFNKMWk5Q3dXWW1NQ2oyakZqQnNoakxJa2lqU01ydEpzYlBBaWNTSVQyN1I4VlpQQmk3Q1BQemgtSFpKbWpHTzQxNjhYaHZmZlAycjdaTG45U3dFWlFLdDFVb1dMMXZCd0dHOHpkTmvSAZ8BQVVfeXFMUHB4NTNhSzZ2cnZWbWRRZExTaFFyQl9NcGJBUkxtVXZTbXRQOHFlOWJjelpRZ0VBVTdEeFA0QjVXckdOX1VVb0tva2dEQVlTZUlGT3kyR1lxT3pqYm50X3RoWkJCT2w2QzBnVUFlY2pmcXRDWElPTlpBLWJaMV9VMjRURlZVRHBpQXVKV19zZGJzeVdUSVZyNlhoYVlyS3pr?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkb0ttbGlxMjFoWi0zam5BRDVmMWRpRTVXTXFqd2RZSy1rTGxoXzhLUnN1Tm1lbC1Zb2lYYzRVWE1DVDBRQ2RJSm1KR3pFTWZ2ZldvWEVwRVdndHF6Wk1KR0hxTXQ?oc=5"
    ],
-   "ai_link": "ruled-out",
-   "ai_evidence": "Microsoft \u2018deeply sorry\u2019 for global outage, rules out cyberattack and AI",
+   "ai_link": "cited-cause",
+   "ai_evidence": "Microsoft president warns of ongoing tech outages due to AI security threats",
    "ai_service_affected": true,
    "life_impact": "work"
   },
