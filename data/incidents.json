@@ -1,7 +1,44 @@
 {
- "generated_at": "2026-11-28T20:59:36Z",
- "count": 1091,
+ "generated_at": "2026-11-29T02:12:22Z",
+ "count": 1092,
  "incidents": [
+  {
+   "key": "cloudflare:l6xx47tc04v3",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Elevated error rates on subset of R2 requests",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-11-28T22:23:57Z",
+   "resolved_at": "2026-11-28T23:08:07Z",
+   "duration_min": 44,
+   "components": [
+    "R2"
+   ],
+   "updates": [
+    {
+     "at": "2026-11-28T23:08:07Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-11-28T22:37:40Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-11-28T22:23:57Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating elevated error rates affecting a subset of R2 requests for buckets located in Eastern Europe"
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/l6xx47tc04v3",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:g6dk8jxfs0y0",
    "source": "twilio",
@@ -10,14 +47,24 @@
    "kind": "feed",
    "title": "MMS Delivery Status From Twilio Short-Codes to US/CA Carriers",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-11-28T17:15:19Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-11-29T01:08:08Z",
+   "duration_min": 472,
    "components": [
     "MMS Short Code, North America"
    ],
    "updates": [
+    {
+     "at": "2026-11-29T01:08:08Z",
+     "status": "resolved",
+     "body": "We are no longer experiencing MMS delivery issues from Twilio Short-Codes at this time. This incident has been resolved."
+    },
+    {
+     "at": "2026-11-28T21:15:32Z",
+     "status": "identified",
+     "body": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant MMS delivery from Twilio  Short-Codes at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-11-28T19:15:43Z",
      "status": "investigating",
@@ -50,6 +97,11 @@
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-11-28T22:35:57Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-11-28T18:35:27Z",
      "status": "identified",
@@ -84,7 +136,7 @@
    "kind": "feed",
    "title": "SMS Delivery Receipt Delays from Twilio to Safaricom Kenya",
    "severity": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started_at": "2026-11-28T15:08:32Z",
    "resolved_at": null,
    "duration_min": null,
@@ -92,6 +144,21 @@
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-11-29T01:06:41Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery receipts from Twilio to Safaricom network subscribers in Kenya and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-28T23:05:17Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery receipts from Twilio to Safaricom network subscribers in Kenya and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-28T22:10:50Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Safaricom network subscribers in Kenya. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-11-28T18:09:55Z",
      "status": "investigating",
