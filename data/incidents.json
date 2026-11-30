@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T19:33:41Z",
+ "generated_at": "2026-11-30T01:58:42Z",
  "count": 1095,
  "incidents": [
   {
@@ -228,6 +228,11 @@
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-11-29T22:49:26Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-11-29T06:48:51Z",
      "status": "identified",

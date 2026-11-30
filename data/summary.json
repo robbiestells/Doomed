@@ -1,8 +1,8 @@
 {
  "window_days": 90,
  "min_severity": "major",
- "total": 82,
- "per_week_avg": 6.38,
+ "total": 81,
+ "per_week_avg": 6.3,
  "by_service": [
   [
    "GitHub",
@@ -10,7 +10,7 @@
   ],
   [
    "Discord",
-   12
+   11
   ],
   [
    "Box",
@@ -88,7 +88,7 @@
   ],
   [
    "consumer-app",
-   13
+   12
   ],
   [
    "cloud",
@@ -114,7 +114,7 @@
  "by_week": [
   [
    "2026-W36",
-   7
+   6
   ],
   [
    "2026-W37",
@@ -168,7 +168,7 @@
  "by_cause": [
   [
    "unknown",
-   45
+   44
   ],
   [
    "software-change",
@@ -191,7 +191,7 @@
    2
   ]
  ],
- "cause_known_pct": 45.1,
+ "cause_known_pct": 45.7,
  "by_weekday": [
   [
    "Wed",
@@ -199,7 +199,7 @@
   ],
   [
    "Mon",
-   16
+   15
   ],
   [
    "Fri",
@@ -231,7 +231,7 @@
   "Box": 74,
   "1Password": 56,
   "Notion": 160,
-  "Discord": 83,
+  "Discord": 62,
   "npm": 110,
   "Asana": 50,
   "Coinbase": 2,
