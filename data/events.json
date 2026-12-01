@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T02:25:21Z",
+ "generated_at": "2026-12-01T21:22:50Z",
  "count": 292,
  "events": [
   {
@@ -10,14 +10,29 @@
    "kind": "feed",
    "title": "Paused Sends/Receives - Cosmos (ATOM)",
    "severity": "major",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-01T00:39:04Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-01T19:51:18Z",
+   "duration_min": 1152,
    "components": [
     "Cosmos"
    ],
    "updates": [
+    {
+     "at": "2026-12-01T19:51:18Z",
+     "status": "resolved",
+     "body": "Sends and receives of ATOM are now available, and our ATOM trading pairs have returned to full trading on Coinbase Exchange, Coinbase Advanced, and Coinbase Prime. Market orders can be submitted again."
+    },
+    {
+     "at": "2026-12-01T19:50:56Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-01T19:50:49Z",
+     "status": "identified",
+     "body": "The issue has been identified and a fix is being implemented."
+    },
     {
      "at": "2026-12-01T00:39:05Z",
      "status": "investigating",
@@ -388,7 +403,7 @@
     {
      "at": "2026-11-25T01:15:18Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "Between 23:10 UTC on November 24, 2026 and 01:15 UTC on November 25, 2026, code suggestions in IDEs with GitHub Copilot were degraded across all regions. Affected users did not receive inline code completions or Next Edit Suggestions for failed requests. Across combined code completion and Next Edit Suggestions requests, 34.2% failed on average, peaking at 51.6%.<br /><br />The incident was caused by an account-level configuration change that was incompatible with the custom models serving these features. Affected model backends across all regions entered a crash loop and rejected requests. We began reverting the configuration change at 00:36 UTC; error rates dropped below 1% by 01:05 UTC and service returned to normal across all regions by 01:15 UTC.<br /><br />Since the incident we have configured per-deployment controls so changes are validated and rolled out selectively by deployment."
     },
     {
      "at": "2026-11-25T01:05:35Z",
@@ -407,9 +422,9 @@
     }
    ],
    "url": "https://stspg.io/bk5200jsb13k",
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null,
+   "cause": "software-change",
+   "cause_basis": "provider",
+   "cause_evidence": ".../><br />Since the incident we have configured per-deployment controls so   selectively by deployment....",
    "brand": "GitHub",
    "sources": [
     "status-page"

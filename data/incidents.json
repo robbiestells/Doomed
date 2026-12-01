@@ -1,7 +1,561 @@
 {
- "generated_at": "2026-12-01T02:25:21Z",
- "count": 1117,
+ "generated_at": "2026-12-01T21:22:50Z",
+ "count": 1131,
  "incidents": [
+  {
+   "key": "cloudflare:24in41ymi5yy",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Cloudflare Workers API Availabiity",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-01T20:20:01Z",
+   "resolved_at": "2026-12-01T20:29:18Z",
+   "duration_min": 9,
+   "components": [
+    "Workers"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-01T20:29:18Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-01T20:26:06Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-01T20:25:55Z",
+     "status": "identified",
+     "body": "The issue has been identified and a fix is being implemented."
+    },
+    {
+     "at": "2026-12-01T20:20:01Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating issues when interacting with Workers API and Workers configuration in the dashboard. Workers that are already running in production are not affected. More updates to follow shortly."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/24in41ymi5yy",
+   "cause": "config-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...ues when interacting with Workers API and Workers configuration in the dashboard. Workers that are already runnin..."
+  },
+  {
+   "key": "zoom:6jknm5f1npfv",
+   "source": "zoom",
+   "service": "Zoom",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Service Degradation Affecting Zoom Phone Services in the North America Region",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-01T19:36:36Z",
+   "resolved_at": "2026-12-01T20:09:41Z",
+   "duration_min": 33,
+   "components": [
+    "Zoom Phone"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-01T20:09:41Z",
+     "status": "resolved",
+     "body": "This incident has been resolved and the affected services have been restored."
+    },
+    {
+     "at": "2026-12-01T19:50:40Z",
+     "status": "monitoring",
+     "body": "The service degradation affecting Zoom Phone has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments."
+    },
+    {
+     "at": "2026-12-01T19:45:48Z",
+     "status": "identified",
+     "body": "We have successfully identified the root cause affecting Zoom Phone in the North America Region.\n\nOur team is actively working on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+    },
+    {
+     "at": "2026-12-01T19:36:36Z",
+     "status": "investigating",
+     "body": "We are currently investigating a service degradation with Zoom Phone in the North America Region. \n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
+    }
+   ],
+   "url": "https://stspg.io/g7qn54jqxkn2",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "github:6j7gctcffjyj",
+   "source": "github",
+   "service": "GitHub",
+   "category": "developer",
+   "kind": "feed",
+   "title": "Intermittent Issues with Release Downloads",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-01T18:47:17Z",
+   "resolved_at": "2026-12-01T20:27:42Z",
+   "duration_min": 100,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-01T20:27:42Z",
+     "status": "resolved",
+     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+    },
+    {
+     "at": "2026-12-01T19:38:29Z",
+     "status": "monitoring",
+     "body": "The degradation has been mitigated. We are monitoring to ensure stability."
+    },
+    {
+     "at": "2026-12-01T19:19:41Z",
+     "status": "investigating",
+     "body": "We have a mitigation in place and are monitoring for full recovery for release download success rate."
+    },
+    {
+     "at": "2026-12-01T18:47:59Z",
+     "status": "investigating",
+     "body": "Customers may experience intermittent 618 response codes when fetching release assets. We\u2019re investigating root cause and potential mitigations."
+    },
+    {
+     "at": "2026-12-01T18:47:18Z",
+     "status": "investigating",
+     "body": "We are investigating reports of impacted performance for some GitHub services."
+    }
+   ],
+   "url": "https://stspg.io/f3bpwqxlk6tb",
+   "cause": "software-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...e have   and are monitoring for full recovery for release download success rate...."
+  },
+  {
+   "key": "openai:01M8SCPQM8AA90GBT7FDYV7M0Q",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Degraded performance with Dots and Chat",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-01T18:08:38Z",
+   "resolved_at": "2026-12-01T19:03:57Z",
+   "duration_min": 55,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-01T19:03:57Z",
+     "status": "resolved",
+     "body": "A fix has been deployed and all affected services are operating normally again."
+    },
+    {
+     "at": "2026-12-01T18:22:49Z",
+     "status": "monitoring",
+     "body": "We\u2019ve applied a mitigation and are monitoring the affected services to confirm recovery."
+    },
+    {
+     "at": "2026-12-01T18:08:38Z",
+     "status": "investigating",
+     "body": "We\u2019re investigating a potential issue for Chat and Dots. Some users are seeing degraded performance. We\u2019ll share an update when we know more."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:9dgc2jxsnhbv",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Network Performance Issues in Eastern North America",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-01T17:03:23Z",
+   "resolved_at": "2026-12-01T17:56:15Z",
+   "duration_min": 52,
+   "components": [
+    "Network"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-01T17:56:15Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-01T17:19:59Z",
+     "status": "identified",
+     "body": "The issue has been identified and a fix is being implemented."
+    },
+    {
+     "at": "2026-12-01T17:03:23Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating issues with network performance in the Eastern North America. We are working to analyse and mitigate this problem. More updates to follow shortly."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/9dgc2jxsnhbv",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "github:q0dkk20h8d4g",
+   "source": "github",
+   "service": "GitHub",
+   "category": "developer",
+   "kind": "feed",
+   "title": "Temporary degradation of Copilot Connectors (Preview)",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-01T16:18:02Z",
+   "resolved_at": "2026-12-01T16:59:04Z",
+   "duration_min": 41,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-01T16:59:04Z",
+     "status": "resolved",
+     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+    },
+    {
+     "at": "2026-12-01T16:55:36Z",
+     "status": "monitoring",
+     "body": "The degradation has been mitigated. We are monitoring to ensure stability."
+    },
+    {
+     "at": "2026-12-01T16:32:51Z",
+     "status": "investigating",
+     "body": "Users may experience errors when using Copilot Connectors (in public preview). We are investigating issues with an upstream provider and exploring paths to mitigation."
+    },
+    {
+     "at": "2026-12-01T16:18:02Z",
+     "status": "investigating",
+     "body": "We are investigating reports of impacted performance for some GitHub services."
+    }
+   ],
+   "url": "https://stspg.io/g5s9k33j80fq",
+   "cause": "third-party",
+   "cause_basis": "provider",
+   "cause_evidence": "...lic preview). We are investigating issues with an upstream provider and exploring paths to mitigation...."
+  },
+  {
+   "key": "openai:01M8S0Z6V5Y4DN225ZCHTWNE3Z",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Elevated errors with ChatGPT conversations and Codex thread creation and resumption",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-01T14:43:33Z",
+   "resolved_at": "2026-12-01T15:18:04Z",
+   "duration_min": 34,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-01T15:18:04Z",
+     "status": "resolved",
+     "body": "All affected services are operating normally again. We\u2019re sorry for the disruption, and we appreciate your patience."
+    },
+    {
+     "at": "2026-12-01T15:07:05Z",
+     "status": "monitoring",
+     "body": "We\u2019ve applied a mitigation and are monitoring the affected services to confirm recovery."
+    },
+    {
+     "at": "2026-12-01T15:05:36Z",
+     "status": "identified",
+     "body": "Users are experiencing errors starting and continuing ChatGPT conversations across plans, as well as creating and resuming Codex threads. We are working to mitigate the issue.\n\nWe are working on implementing a mitigation."
+    },
+    {
+     "at": "2026-12-01T14:43:33Z",
+     "status": "identified",
+     "body": "We have identified that users are experiencing elevated errors for the impacted services.\n\nWe are working on implementing a mitigation."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01M8S0Z6V5Y4DN225ZCHTWNE3Z",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:9j0v2pfm08sk",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Cloudflare Analytics API Increased Latency",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-01T13:52:54Z",
+   "resolved_at": "2026-12-01T14:03:57Z",
+   "duration_min": 11,
+   "components": [
+    "Analytics"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-01T14:03:57Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-01T13:52:54Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating an increased latency when interacting Analytics API, this can also affect availability. We are working to analyse and mitigate this problem. More updates to follow shortly."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/9j0v2pfm08sk",
+   "cause": "network",
+   "cause_basis": "provider",
+   "cause_evidence": "...Cloudflare is investigating an increased latency when interacting Analytics API, this can also aff..."
+  },
+  {
+   "key": "cloudflare:9lpxs06u3wc2",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Cloudflare Dashboard and API errors",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-01T13:46:37Z",
+   "resolved_at": "2026-12-01T14:11:55Z",
+   "duration_min": 25,
+   "components": [
+    "Dashboard",
+    "API"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-01T14:11:55Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-01T14:00:53Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-01T13:47:04Z",
+     "status": "identified",
+     "body": "The issue has been identified and a fix is being implemented."
+    },
+    {
+     "at": "2026-12-01T13:46:37Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating issues with Cloudflare Dashboard and related APIs. These issues do not affect the serving of cached files via the Cloudflare CDN or other security features at the Cloudflare Edge.\nCustomers using the Dashboard / Cloudflare APIs might see requests fail and/or errors may be displayed."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/9lpxs06u3wc2",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "zoom:61klsh4c16ts",
+   "source": "zoom",
+   "service": "Zoom",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-01T12:45:29Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Calling (Inbound/Outbound)"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-01T12:45:29Z",
+     "status": "identified",
+     "body": "We have successfully identified the root cause affecting Zoom Phone Outbound Calls for a Subset of Users in China.\n\nOur team is actively working with our underlying carrier on a resolution, we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+    }
+   ],
+   "url": "https://stspg.io/bl75vnhj3bjz",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "zoom:2vw9yymhjrq3",
+   "source": "zoom",
+   "service": "Zoom",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Service Degradation Affecting Meeting AI Summary in EU Region",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-01T07:24:57Z",
+   "resolved_at": "2026-12-01T08:11:19Z",
+   "duration_min": 46,
+   "components": [
+    "Zoom AI"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-01T08:11:19Z",
+     "status": "resolved",
+     "body": "This incident has been resolved and the affected services have been restored."
+    },
+    {
+     "at": "2026-12-01T08:00:34Z",
+     "status": "monitoring",
+     "body": "The issue affecting Meeting AI Summary in EU region has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments."
+    },
+    {
+     "at": "2026-12-01T07:33:17Z",
+     "status": "identified",
+     "body": "We have identified the service degradation affecting Meeting AI Summary in EU region.\n\nOur team is actively working on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+    },
+    {
+     "at": "2026-12-01T07:24:57Z",
+     "status": "investigating",
+     "body": "We are currently investigating a service degradation affecting Meeting AI Summary in EU region\n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
+    }
+   ],
+   "url": "https://stspg.io/98hq1m8jvmsy",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:vkgw4hm3gsvl",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Claro Chile",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-01T05:55:20Z",
+   "resolved_at": "2026-12-01T08:52:03Z",
+   "duration_min": 176,
+   "components": [
+    "SMS, Latin America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-01T08:52:03Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Claro network subscribers in Chile is operating normally."
+    },
+    {
+     "at": "2026-12-01T06:59:27Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Claro network subscribers in Chile and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-01T06:59:10Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Claro network subscribers in Chile. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-01T06:57:26Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Claro network subscribers in Chile. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-01T05:55:20Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Claro network subscribers in Chile. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/q8hqxwbv81fk",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "openai:01M8R1HB3Z8JBC95KCZCD4DBJA",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Errors viewing API usage",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-01T05:34:13Z",
+   "resolved_at": "2026-12-01T06:20:11Z",
+   "duration_min": 45,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-01T06:20:11Z",
+     "status": "resolved",
+     "body": "We\u2019ve resolved the errors affecting the API usage dashboard and Organization Usage API for date ranges that include December 1 (UTC). We\u2019re continuing to verify usage data for some affected organizations."
+    },
+    {
+     "at": "2026-12-01T06:06:19Z",
+     "status": "monitoring",
+     "body": "We\u2019ve applied a mitigation and are seeing fewer errors when customers view or retrieve their API usage. We\u2019re monitoring recovery and checking that affected usage reports show complete data."
+    },
+    {
+     "at": "2026-12-01T05:41:11Z",
+     "status": "investigating",
+     "body": "We\u2019ve confirmed that some API Platform customers may see errors when viewing the API usage dashboard or retrieving reports through the Organization Usage API for date ranges that include December 1 (UTC). So far, we\u2019ve seen no evidence of impact to model requests or ChatGPT usage reporting. We\u2019re continuing to investigate."
+    },
+    {
+     "at": "2026-12-01T05:34:13Z",
+     "status": "investigating",
+     "body": "We are investigating an issue that may cause errors or incomplete data when some customers view their API usage. We will share an update when we have more information."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01M8R1HB3Z8JBC95KCZCD4DBJA",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "zoom:c8fj5n3flk5j",
+   "source": "zoom",
+   "service": "Zoom",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Service Degradation Affecting Zoom Marketplace App",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-01T03:37:13Z",
+   "resolved_at": "2026-12-01T04:14:52Z",
+   "duration_min": 37,
+   "components": [
+    "Marketplace"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-01T04:14:52Z",
+     "status": "resolved",
+     "body": "This incident has been resolved and the affected services have been restored."
+    },
+    {
+     "at": "2026-12-01T04:00:09Z",
+     "status": "monitoring",
+     "body": "The issue preventing users from accessing the Marketplace through the Zoom app has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments."
+    },
+    {
+     "at": "2026-12-01T03:50:32Z",
+     "status": "identified",
+     "body": "We have successfully identified the root cause preventing users from accessing the Marketplace through the Zoom app.\n\nOur team is actively working on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+    },
+    {
+     "at": "2026-12-01T03:37:13Z",
+     "status": "investigating",
+     "body": "We are currently investigating a service degradation affecting Zoom Marketplace App\n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
+    }
+   ],
+   "url": "https://stspg.io/zy0rvr9y53bw",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "coinbase:jmq31z9j8tnq",
    "source": "coinbase",
@@ -10,14 +564,29 @@
    "kind": "feed",
    "title": "Paused Sends/Receives - Cosmos (ATOM)",
    "severity": "major",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-01T00:39:04Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-01T19:51:18Z",
+   "duration_min": 1152,
    "components": [
     "Cosmos"
    ],
    "updates": [
+    {
+     "at": "2026-12-01T19:51:18Z",
+     "status": "resolved",
+     "body": "Sends and receives of ATOM are now available, and our ATOM trading pairs have returned to full trading on Coinbase Exchange, Coinbase Advanced, and Coinbase Prime. Market orders can be submitted again."
+    },
+    {
+     "at": "2026-12-01T19:50:56Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-01T19:50:49Z",
+     "status": "identified",
+     "body": "The issue has been identified and a fix is being implemented."
+    },
     {
      "at": "2026-12-01T00:39:05Z",
      "status": "investigating",
@@ -190,14 +759,29 @@
    "kind": "feed",
    "title": "SMS Delivery Status From Twilio Long-Codes to US/CA Carriers",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-11-30T18:35:37Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-01T09:07:19Z",
+   "duration_min": 871,
    "components": [
     "SMS Long Code, North America"
    ],
    "updates": [
+    {
+     "at": "2026-12-01T09:07:19Z",
+     "status": "resolved",
+     "body": "We are no longer experiencing SMS delivery issues from Twilio  Long-Codes at this time. This incident has been resolved."
+    },
+    {
+     "at": "2026-12-01T05:08:45Z",
+     "status": "monitoring",
+     "body": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant SMS delivery from Twilio Long-Codes at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-01T03:13:15Z",
+     "status": "investigating",
+     "body": "Please find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVerizon (status - Operational)\nAltice (status - Operational)\nAppalachian Wireless (status - Monitoring)\n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new information to share."
+    },
     {
      "at": "2026-12-01T01:22:37Z",
      "status": "investigating",
@@ -242,14 +826,19 @@
    "kind": "feed",
    "title": "SMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-11-30T18:12:01Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-01T04:28:54Z",
+   "duration_min": 616,
    "components": [
     "SMS Toll-Free, North America"
    ],
    "updates": [
+    {
+     "at": "2026-12-01T04:28:54Z",
+     "status": "resolved",
+     "body": "We are no longer experiencing SMS delivery issues from Twilio Toll-Free numbers at this time. This incident has been resolved."
+    },
     {
      "at": "2026-12-01T00:41:08Z",
      "status": "monitoring",
@@ -289,14 +878,29 @@
    "kind": "feed",
    "title": "SMS Delivery Status From Twilio Short-Codes to US/CA Carriers",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-11-30T17:59:37Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-01T09:24:33Z",
+   "duration_min": 924,
    "components": [
     "SMS Short Code, North America"
    ],
    "updates": [
+    {
+     "at": "2026-12-01T09:24:33Z",
+     "status": "resolved",
+     "body": "We are no longer experiencing SMS delivery issues from Twilio Short-Codes at this time. This incident has been resolved."
+    },
+    {
+     "at": "2026-12-01T05:25:00Z",
+     "status": "monitoring",
+     "body": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant SMS delivery from Twilio Short-Codes at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-01T03:33:14Z",
+     "status": "investigating",
+     "body": "Please find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVerizon (status -  Operational) \nAltice (status -  Operational)\nAppalachian Wireless (status - Monitoring) \nTelnyx (status - Operational) \n\nPuerto Rico:\nLiberty (status -  Operational)\n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new information to share."
+    },
     {
      "at": "2026-12-01T01:45:55Z",
      "status": "investigating",
@@ -346,14 +950,34 @@
    "kind": "feed",
    "title": "Unable to Add Funds via Console",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-11-30T16:38:02Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-01T18:06:30Z",
+   "duration_min": 1528,
    "components": [
     "Billing"
    ],
    "updates": [
+    {
+     "at": "2026-12-01T18:06:30Z",
+     "status": "resolved",
+     "body": "The issue where users were unable to add funds through the Twilio Console has been resolved."
+    },
+    {
+     "at": "2026-12-01T16:04:02Z",
+     "status": "monitoring",
+     "body": "Adding funds through the Twilio Console is now operating normally. We will continue monitoring for system stability. We'll provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-01T15:04:30Z",
+     "status": "monitoring",
+     "body": "Adding funds through the Twilio Console is now operating normally. We will continue to monitor for system stability. We'll provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-01T14:44:22Z",
+     "status": "monitoring",
+     "body": "Adding funds through the Twilio Console is now operating normally. We will continue to monitor for system stability. We'll provide another update in 30 minutes or as soon as more information becomes available."
+    },
     {
      "at": "2026-11-30T21:33:36Z",
      "status": "identified",
@@ -377,7 +1001,7 @@
     {
      "at": "2026-11-30T16:38:02Z",
      "status": "identified",
-     "body": "Our engineering team has identified an issue where users are unable to add funds through the Twilio Console. Some customers are not able to see their credit cards list in the Add Funds dropdown menu. We are actively working to deploy a fix and will provide an update within 1 hour or as soon as more information becomes available."
+     "body": "Our engineering team has identified an issue where users are unable to add funds through the Twilio Console. Some customers are not able to see their credit cards list in the Add Funds dropdown menu. We are actively working to deploy a fix and will provide an update within 2 hours or as soon as more information becomes available."
     }
    ],
    "url": "https://stspg.io/ts4hlyv4yxbl",
@@ -563,6 +1187,11 @@
     "Voice, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-01T16:37:27Z",
+     "status": "identified",
+     "body": "We are continuing to work on a fix for this issue."
+    },
     {
      "at": "2026-11-30T17:50:50Z",
      "status": "identified",
@@ -1066,7 +1695,7 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "SMS Delivery Delays from Twilio to MTN Yemen",
+   "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender ID to MTN Yemen",
    "severity": "minor",
    "status": "identified",
    "started_at": "2026-11-28T15:30:20Z",
@@ -1076,6 +1705,31 @@
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-01T20:30:49Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio Alphanumeric Sender ID to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-01T18:30:20Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio Alphanumeric Sender ID to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-01T17:29:39Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio Alphanumeric Sender ID to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-01T16:34:50Z",
+     "status": "identified",
+     "body": "We are continuing to work on a fix for this issue."
+    },
+    {
+     "at": "2026-12-01T04:23:13Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-11-30T20:22:46Z",
      "status": "identified",
@@ -1873,12 +2527,17 @@
    "kind": "feed",
    "title": "Black Friday and Cyber Monday (November 27\u201330, 2026)",
    "severity": "none",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-11-27T13:00:40Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-01T12:51:36Z",
+   "duration_min": 5750,
    "components": [],
    "updates": [
+    {
+     "at": "2026-12-01T12:51:36Z",
+     "status": "resolved",
+     "body": "Black Friday and Cyber Monday is now complete. We're now resolving this status alert and services should be operating normally at this time."
+    },
     {
      "at": "2026-11-27T13:00:40Z",
      "status": "investigating",
@@ -3508,7 +4167,7 @@
     {
      "at": "2026-11-25T01:15:18Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "Between 23:10 UTC on November 24, 2026 and 01:15 UTC on November 25, 2026, code suggestions in IDEs with GitHub Copilot were degraded across all regions. Affected users did not receive inline code completions or Next Edit Suggestions for failed requests. Across combined code completion and Next Edit Suggestions requests, 34.2% failed on average, peaking at 51.6%.<br /><br />The incident was caused by an account-level configuration change that was incompatible with the custom models serving these features. Affected model backends across all regions entered a crash loop and rejected requests. We began reverting the configuration change at 00:36 UTC; error rates dropped below 1% by 01:05 UTC and service returned to normal across all regions by 01:15 UTC.<br /><br />Since the incident we have configured per-deployment controls so changes are validated and rolled out selectively by deployment."
     },
     {
      "at": "2026-11-25T01:05:35Z",
@@ -3527,9 +4186,9 @@
     }
    ],
    "url": "https://stspg.io/bk5200jsb13k",
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null
+   "cause": "software-change",
+   "cause_basis": "provider",
+   "cause_evidence": ".../><br />Since the incident we have configured per-deployment controls so   selectively by deployment...."
   },
   {
    "key": "cloudflare:k8utv1c3ubf2",
@@ -4157,7 +4816,7 @@
    "components": [
     "API v3",
     "Programmable Messaging API",
-    "SendGrid API"
+    "API US"
    ],
    "updates": [
     {
@@ -12182,7 +12841,7 @@
     {
      "at": "2026-11-11T20:26:23Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On November 11, 2026, from 20:05 to 21:02 UTC, customers experienced delayed or failed Actions workflow starts, webhook errors and delivery delays, slower GitHub Apps API requests, and reduced availability of Copilot features, including Code Review. GitHub Pages builds were also delayed. See https://www.githubstatus.com/incidents/dvy0t3mvh1lg for further analysis.<br /><br />In the Central US data residency stamp, between 20:06 and 20:50 UTC, about 63% of webhook API requests failed and 27% of deliveries were not recorded; those deliveries reached their destinations but remain unavailable to view or redeliver.<br /><br />The disruption was caused by an Azure Cosmos DB regional outage affecting database accounts used by these services. Per Cosmos's RCA, a configuration change to the Central US gateways exposed a latent race condition under a specific high-load traffic pattern, causing gateway crashes and health-probe failures. Cosmos mitigated by rolling back the change.<br /><br />Our follow-up work focuses on validating regional database failover across affected services and improving tested recovery procedures."
     },
     {
      "at": "2026-11-11T20:26:20Z",
@@ -12196,9 +12855,9 @@
     }
    ],
    "url": "https://stspg.io/r0jrtx03yvll",
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null
+   "cause": "config-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...ounts used by these services. Per Cosmos's RCA, a configuration change to the Central US gateways exposed a laten..."
   },
   {
    "key": "cloudflare:804glbb3pq6t",

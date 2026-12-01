@@ -1,8 +1,8 @@
 {
  "window_days": 90,
  "min_severity": "major",
- "total": 80,
- "per_week_avg": 6.22,
+ "total": 78,
+ "per_week_avg": 6.07,
  "by_service": [
   [
    "GitHub",
@@ -10,7 +10,7 @@
   ],
   [
    "Discord",
-   11
+   10
   ],
   [
    "Box",
@@ -29,15 +29,15 @@
    4
   ],
   [
-   "Asana",
-   4
-  ],
-  [
    "Dropbox",
    3
   ],
   [
    "1Password",
+   3
+  ],
+  [
+   "Asana",
    3
   ],
   [
@@ -76,7 +76,7 @@
  "by_category": [
   [
    "saas",
-   29
+   28
   ],
   [
    "developer",
@@ -84,7 +84,7 @@
   ],
   [
    "consumer-app",
-   11
+   10
   ],
   [
    "cloud",
@@ -110,7 +110,7 @@
  "by_week": [
   [
    "2026-W36",
-   4
+   2
   ],
   [
    "2026-W37",
@@ -168,7 +168,7 @@
  "by_cause": [
   [
    "unknown",
-   44
+   42
   ],
   [
    "software-change",
@@ -191,11 +191,11 @@
    2
   ]
  ],
- "cause_known_pct": 45.0,
+ "cause_known_pct": 46.2,
  "by_weekday": [
   [
    "Wed",
-   23
+   21
   ],
   [
    "Mon",
@@ -223,6 +223,7 @@
   ]
  ],
  "median_duration_min": {
+  "Coinbase": 1152,
   "Cloudflare": 133,
   "GitHub": 67,
   "Vercel": 81,
@@ -234,7 +235,6 @@
   "Discord": 62,
   "npm": 110,
   "Asana": 50,
-  "Coinbase": 2,
   "Squarespace": 48,
   "Figma": 88,
   "Microsoft 365 / Outlook": 2177
