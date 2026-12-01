@@ -1,8 +1,8 @@
 {
  "window_days": 90,
  "min_severity": "major",
- "total": 81,
- "per_week_avg": 6.3,
+ "total": 79,
+ "per_week_avg": 6.14,
  "by_service": [
   [
    "GitHub",
@@ -18,7 +18,7 @@
   ],
   [
    "Vercel",
-   8
+   7
   ],
   [
    "Notion",
@@ -61,10 +61,6 @@
    1
   ],
   [
-   "Reddit",
-   1
-  ],
-  [
    "Microsoft 365 / Outlook",
    1
   ],
@@ -88,11 +84,11 @@
   ],
   [
    "consumer-app",
-   12
+   11
   ],
   [
    "cloud",
-   8
+   7
   ],
   [
    "cdn-network",
@@ -114,7 +110,7 @@
  "by_week": [
   [
    "2026-W36",
-   6
+   4
   ],
   [
    "2026-W37",
@@ -168,11 +164,11 @@
  "by_cause": [
   [
    "unknown",
-   44
+   43
   ],
   [
    "software-change",
-   28
+   27
   ],
   [
    "capacity-overload",
@@ -191,7 +187,7 @@
    2
   ]
  ],
- "cause_known_pct": 45.7,
+ "cause_known_pct": 45.6,
  "by_weekday": [
   [
    "Wed",
@@ -206,11 +202,11 @@
    15
   ],
   [
-   "Tue",
-   13
+   "Thu",
+   11
   ],
   [
-   "Thu",
+   "Tue",
    11
   ],
   [
@@ -237,7 +233,6 @@
   "Coinbase": 2,
   "Squarespace": 48,
   "Figma": 88,
-  "Reddit": 92,
   "Microsoft 365 / Outlook": 2177
  }
 }

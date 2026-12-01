@@ -1,6 +1,12 @@
 {
- "count": 46,
+ "count": 47,
  "events": [
+  {
+   "key": "openai:01M8Q3A3E2TK4QGQPWT2TBS7YZ",
+   "service": "OpenAI",
+   "title": "Elevated errors in ChatGPT",
+   "first_reported": "2026-11-30"
+  },
   {
    "key": "anthropic:0x1yvzkfmmxj",
    "service": "Anthropic",

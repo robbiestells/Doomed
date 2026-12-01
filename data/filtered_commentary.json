@@ -401,8 +401,24 @@
    "matched": "How to "
   }
  ],
- "evidence_only_count": 98,
+ "evidence_only_count": 100,
  "evidence_only": [
+  {
+   "published": "2026-11-30",
+   "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Delivery, App Login, Inbox Access, Calendar and Microsoft 365 Issues | Check Latest Downdetector Status",
+   "outlet": "The Sunday Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPaG5ZRENFNUFrcWh5M19DNGR0Ry1LekQ0Vl9XWi1TNkFvWVZiZnZ4QVRPSUNha19tTkRLdGduOTdrakxPRkl1WE5VeHp0VjBFanUzUE5yMTFLVDRPenJJMm11bG5ITU8yaGJ1LV9UdmhzOWtSMjg2dUtPZENnOURmU2Vyd3hfV0UyX09FazM5ZFFRdHI0LXBjMXMwbmRuREViQVc1YVcxU2JzZmNlRTc3OGQwTHJiMjB6bmY0UG15bHRwNmVGV0lIS0JMM0NDbUtIVS1JTkhkaHlCZm54TTZVaThDMWpHNmFGZ0pIMDdyZWNrWnFOM05xODFrNk53cHVKM1A5cjlFUHVhQ1hzaDVmZTRiaE9sSmpWWnIzbFBZSTdfUmFhM0lWY183dnFMQU1lY3BEZjlzcHZHVGhPU2NWR0VpZzJSTXU1eWfSAcoCQVVfeXFMT2huWURDRTVBa3FoeTNfQzRkdEctS3pENFZfV1otUzZBb1lWYmZ2eEFUT0lDYWtfbU5ES3Rnbjk3a2pMT0ZJdVhOVXh6dFYwRWp1M1BOcjExS1Q0T3pySTJtdWxuSE1PMmhidS1fVHZoczlrUjI4NnVLT2RDZzlEZlNlcnd4X1dFMl9PRWszOWRRUXRyNC1wYzFzMG5kbkRFYkFXNWFXMVNic2ZjZUU3NzhkMExyYjIwem5mNFBteWx0cDZlRldJSEtCTDNDQ21LSFUtSU5IZGh5QmZueE02VWk4QzFqRzZhRmdKSDA3cmVja1pxTjNOcTgxazZOd3B1SjNQOXI5RVB1YUNYc2g1ZmU0YmhPbEpqVlpyM2xQWUk3X1JhYTNJVmNfN3ZxTEFNZWNwRGY5c3B2R1RoT1NjVkdFaWcyUk11NXln?oc=5",
+   "matched": "Outage Today:",
+   "brand": "Microsoft"
+  },
+  {
+   "published": "2026-11-30",
+   "title": "Microsoft 365 Outage Today: Is Microsoft 365 Not Working in the US? 37% of User Reports Point to Login Problems as Exchange and M365 Admin Center Issues Raise Fresh Concerns | Check Latest Update",
+   "outlet": "The Sunday Guardian",
+   "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPa3BxLW8xZlZWUnZPcXdWbXY5ajlnOG5fQTlXa0YzVmRYXzA5enlaWE1sdXBlckV0WXE5UlRBTXNlcVJWQ3gwTmhic25sWkUydUhUNDZhOHM1dWlWWUs2UG50NV81OTg5c3pBS3d5Zy1TVjQwSkpKTWJ6YkQzazJKeDZaTnh5XzRXRjZJdzRjYVdocC1adENCUFB4azhGMVE0X005NXo0NGpERXZTbHNyTklhQk1VUlNDeFFBQ0lnYXVmZlh3czBaYWlrSzlNdmh4WGMtZHRhM3NXN0J4YVYzaGdmQ1VYaHRjRldYbk9fTHJqU2lLUEZkQVNRTXFHLWpFQmZIZVlwTEkzQmhpX0liV3pkb1dBRV9Fbk9VSkx3Qms1MWF1dTlfOWgzcmxjSXhoR1RNLWhwTm1sbVh2amtrbndXY183ME5zNUN3MTNSX3lwelpMNVHSAdsCQVVfeXFMUEZvQjN3Mzczd09mOWxPdlQ5UGpHVEl6SnNqTjFIM1FjSVVUaWRVcXZtMjRWYmxPSjRDa05tVndCMXcySGl0OE1vcFRjakhzN1NfbHE3LTRqUlFxZ0oyUHFYUjdhX2dNOW11YWRWVTdxSXNtb3RvVjJzcjFqMFZFVGpuMWNPWmtQckRVSmRoZm85bUlVd3lRSEl3ekw0TXpnTmZwWGY5Nk11dENuejBLRV9lS2UzVkN5MmNkNjNoYTRWSkxTaHJjNWpMUDBGM0JJamdET2hSTS01TWk1Q0l1MVU2YTh6Mm1Ob0JjOEE1SlNoOElQRTk4cEdxYUh4YzV0b3doc3J6Rk04eGZWczFDNFY3NjJ4cE5KWEJTSll1djVvZjgwZU1MdXNVVFNrUFJGOTV4bUhUYVVmcmFYRDRLQmNLd045VC1KUURlQ2phTHF3aEgtSE1mVE4yVjQ?oc=5",
+   "matched": "Outage Today:",
+   "brand": "Microsoft"
+  },
   {
    "published": "2026-11-27",
    "title": "Is Microsoft Outlook Down? Microsoft Outlook Users Report Problems On Black Friday, Two Weeks After Outage",

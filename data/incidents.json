@@ -1,7 +1,597 @@
 {
- "generated_at": "2026-11-30T11:46:43Z",
- "count": 1099,
+ "generated_at": "2026-12-01T00:22:20Z",
+ "count": 1115,
  "incidents": [
+  {
+   "key": "cloudflare:zjz0mjlrqcm1",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Cloudflare Workers API errors during script uploads",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-11-30T23:31:16Z",
+   "resolved_at": "2026-11-30T23:47:49Z",
+   "duration_min": 16,
+   "components": [
+    "Workers",
+    "Dashboard",
+    "API"
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T23:47:49Z",
+     "status": "resolved",
+     "body": "This incident has been resolved. Between 23:14 and 23:25 UTC, some Workers script uploads failed or timed out. Workers that were already deployed were not affected. Uploads that failed during this window can be retried."
+    },
+    {
+     "at": "2026-11-30T23:45:32Z",
+     "status": "monitoring",
+     "body": "Cloudflare has implemented a fix for the errors affecting Workers script uploads, and upload error rates are returning to normal. We're monitoring the results and will update the status once the issue is resolved."
+    },
+    {
+     "at": "2026-11-30T23:31:16Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating an increased rate of errors when uploading Workers scripts. Deployments through the Workers API, Wrangler, and the dashboard may fail or time out. Workers that are already deployed are not affected and continue to serve traffic normally. More updates to follow shortly."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/zjz0mjlrqcm1",
+   "cause": "software-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...ds failed or timed out. Workers that were already deployed were not affected. Uploads that failed during thi..."
+  },
+  {
+   "key": "twilio:9t2168jn6ndf",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Verification Inquiry Creation Failures",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-11-30T21:08:38Z",
+   "resolved_at": "2026-11-30T22:01:02Z",
+   "duration_min": 52,
+   "components": [
+    "Trust Hub"
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T22:01:02Z",
+     "status": "resolved",
+     "body": "Identity and business verification steps are operating normally at this time. This incident has been resolved, thank you for your patience."
+    },
+    {
+     "at": "2026-11-30T21:35:06Z",
+     "status": "monitoring",
+     "body": "Identity and business verification steps are now operating normally. We will continue to monitor for system stability. We'll provide another update in 30 minutes or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-30T21:20:24Z",
+     "status": "identified",
+     "body": "We have identified the issue causing errors and delays affecting identity and business verification steps, including Toll-Free Verification and A2P 10DLC campaign registrations. Customers may be unable to create and complete verification inquiries, and presubmission registrations may fail. Additionally, at this time some customers may be unable to upgrade their account. Our team is actively investigating. We will provide another update within 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-30T21:08:38Z",
+     "status": "investigating",
+     "body": "We are aware of errors and delays affecting identity and business verification steps, including Toll-Free Verification and A2P 10DLC campaign registrations. Customers may be unable to create and complete verification inquiries, and presubmission registrations may fail. Our team is actively investigating. We will provide another update within 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/t4nrfy1m64ht",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "openai:01M8Q3A3E2TK4QGQPWT2TBS7YZ",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Elevated errors in ChatGPT",
+   "severity": "major",
+   "status": "resolved",
+   "started_at": "2026-11-30T20:45:58Z",
+   "resolved_at": "2026-11-30T21:37:34Z",
+   "duration_min": 51,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-11-30T21:37:34Z",
+     "status": "resolved",
+     "body": "All affected services are operating normally again. We\u2019re sorry for the disruption, and we appreciate your patience."
+    },
+    {
+     "at": "2026-11-30T21:11:08Z",
+     "status": "monitoring",
+     "body": "We\u2019ve applied a mitigation, and error rates for ChatGPT conversations have decreased. We\u2019re monitoring the affected services to confirm recovery."
+    },
+    {
+     "at": "2026-11-30T21:09:08Z",
+     "status": "monitoring",
+     "body": "We\u2019ve applied a mitigation, and ChatGPT conversation error rates have improved. We\u2019re monitoring recovery and continuing to investigate errors in ChatGPT Work and issues saving voice conversations to chat history."
+    },
+    {
+     "at": "2026-11-30T20:47:49Z",
+     "status": "investigating",
+     "body": "We\u2019re investigating a potential issue for the listed services and checking how it affects users. We\u2019ll share an update when we know more."
+    },
+    {
+     "at": "2026-11-30T20:45:58Z",
+     "status": "investigating",
+     "body": "We\u2019re investigating elevated errors affecting ChatGPT conversations and ChatGPT Work. Some voice conversations may also fail to save to chat history."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01M8Q3A3E2TK4QGQPWT2TBS7YZ",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:q1wq74knn6h9",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Status From Twilio Long-Codes to US/CA Carriers",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-11-30T18:35:37Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS Long Code, North America"
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T23:34:26Z",
+     "status": "investigating",
+     "body": "Please find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVerizon (status - Operational)\nAltice (status - Operational)\nAppalachian Wireless (status - Delays)\n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new information to share."
+    },
+    {
+     "at": "2026-11-30T21:36:11Z",
+     "status": "investigating",
+     "body": "Please find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVerizon (status - Operational)\u00a0\u00a0 \nAltice (status - Monitoring)\u00a0\u00a0\u00a0 \nAppalachian Wireless (status - Delays)\u00a0\u00a0\u00a0 \n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new information to share."
+    },
+    {
+     "at": "2026-11-30T19:38:31Z",
+     "status": "investigating",
+     "body": "Please find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVerizon (status - Operational)\u00a0\u00a0 \nAltice (status - Monitoring)\u00a0\u00a0\u00a0 \nAppalachian Wireless (status - Delays)\u00a0\u00a0\u00a0 \n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new information to share."
+    },
+    {
+     "at": "2026-11-30T19:04:06Z",
+     "status": "investigating",
+     "body": "Due to sustained high traffic on the US carrier networks, we are currently experiencing SMS delivery issues from Twilio Long-Codes.  Messages are queued due to capacity shortage, and customers may see delays when sending to certain US carriers.  \n\nPlease find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status -  Operational)\nVerizon (status -  Operational)     \nAltice (status -  Delays)      \nAppalachian Wireless (status -  Delays)      \n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new information to share."
+    },
+    {
+     "at": "2026-11-30T18:35:37Z",
+     "status": "investigating",
+     "body": "Due to sustained high traffic on the US carrier networks, we are currently experiencing SMS delivery issues from Twilio Long-Codes.  Messages are queued due to capacity shortage, and customers may see delays when sending to certain US carriers.  \n\nPlease find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status -  Operational)\nVerizon (status -  Operational)     \nAltice (status -  Delays)      \n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new information to share."
+    }
+   ],
+   "url": "https://stspg.io/9nd2fns7kj1h",
+   "cause": "capacity-overload",
+   "cause_basis": "provider",
+   "cause_evidence": "...om Twilio Long-Codes.  Messages are queued due to capacity shortage, and customers may see delays when sendi..."
+  },
+  {
+   "key": "twilio:q0nqk53hcvtt",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-11-30T18:12:01Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS Toll-Free, North America"
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T20:34:10Z",
+     "status": "monitoring",
+     "body": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant SMS delivery from Twilio Toll-Free numbers at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-30T19:54:22Z",
+     "status": "investigating",
+     "body": "Please find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status -\u00a0 Operational)\nVerizon (status -\u00a0 Operational)\nShelcomm (status - Monitoring) \nAppalachian Wireless (status - Monitoring) \nAltice (status - Monitoring) \nThumb Cellular (status - Monitoring)\u00a0\u00a0\u00a0\u00a0 \n\nCanada:\n\nCogeno (status - Delays)\u00a0\u00a0\u00a0\u00a0 \n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new information to share."
+    },
+    {
+     "at": "2026-11-30T18:30:47Z",
+     "status": "investigating",
+     "body": "Please find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status -  Operational)\nVerizon (status -  Operational)\nShelcomm (status - Delays) \nAppalachian Wireless (status - Delays) \nAltice (status - Delays) \nThumb Cellular (status - Delays)     \n\nCanada:\n\nCogeno (status - Delays)     \n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new information to share."
+    },
+    {
+     "at": "2026-11-30T18:12:01Z",
+     "status": "investigating",
+     "body": "Due to sustained high traffic on the US carrier networks, we are currently experiencing SMS delivery issues from Twilio Toll-Free.  Messages are queued due to capacity shortage, and customers may see delays when sending to certain US carriers.  \n\nPlease find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status -  Operational)\nVerizon (status -  Operational)\nShelcomm (status - Delays) \nAppalachian Wireless (status - Delays) \nAltice (status - Delays) \nThumb Cellular (status - Delays)       \n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new information to share."
+    }
+   ],
+   "url": "https://stspg.io/v0xpv34hk838",
+   "cause": "capacity-overload",
+   "cause_basis": "provider",
+   "cause_evidence": "...rom Twilio Toll-Free.  Messages are queued due to capacity shortage, and customers may see delays when sendi..."
+  },
+  {
+   "key": "twilio:fwr5h92x09qt",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Status From Twilio Short-Codes to US/CA Carriers",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-11-30T17:59:37Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS Short Code, North America"
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T23:57:31Z",
+     "status": "investigating",
+     "body": "Please find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVerizon (status -  Operational) \nAltice (status -  Monitoring)\nAppalachian Wireless (status - Delays) \nTelnyx (status - Monitoring) \n\nPuerto Rico:\nLiberty (status -  Operational)\n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new information to share."
+    },
+    {
+     "at": "2026-11-30T22:17:36Z",
+     "status": "investigating",
+     "body": "Please find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVerizon (status -  Operational) \nAltice (status -  Monitoring)\nAppalachian Wireless (status - Delays) \nTelnyx (status - Monitoring) \n\nPuerto Rico:\nLiberty (status - Monitoring)           \n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new information to share."
+    },
+    {
+     "at": "2026-11-30T20:18:01Z",
+     "status": "investigating",
+     "body": "Please find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVerizon (status -\u00a0 Operational) \nAltice (status -\u00a0 Monitoring)\nAppalachian Wireless (status - Delays) \nTelnyx (status - Monitoring) \n\nPuerto Rico:\nLiberty (status - Monitoring)\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 \n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new information to share."
+    },
+    {
+     "at": "2026-11-30T19:47:40Z",
+     "status": "investigating",
+     "body": "Please find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVerizon (status -\u00a0 Operational) \nAltice (status -\u00a0 Monitoring)\nAppalachian Wireless (status - Delays) \nTelnyx (status - Monitoring) \n\nPuerto Rico:\nLiberty (status - Delays)\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 \n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new information to share."
+    },
+    {
+     "at": "2026-11-30T18:24:02Z",
+     "status": "investigating",
+     "body": "Please find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVerizon (status -  Operational) \nAltice (status -  Delays)\nAppalachian Wireless (status - Delays) \nTelnyx (status - Delays) \n\nPuerto Rico:\nLiberty (status - Delays)           \n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new information to share."
+    },
+    {
+     "at": "2026-11-30T17:59:37Z",
+     "status": "investigating",
+     "body": "Due to sustained high traffic on the US carrier networks, we are currently experiencing SMS delivery issues from Twilio Short-Codes.  Messages are queued due to capacity shortage, and customers may see delays when sending to certain US carriers.  \n\nPlease find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVerizon (status -  Operational) \n\nPuerto Rico:\nLiberty (status - Delays)           \n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new information to share."
+    }
+   ],
+   "url": "https://stspg.io/vdwr1j4yrd4n",
+   "cause": "capacity-overload",
+   "cause_basis": "provider",
+   "cause_evidence": "...m Twilio Short-Codes.  Messages are queued due to capacity shortage, and customers may see delays when sendi..."
+  },
+  {
+   "key": "twilio:hzqht4l00lvs",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Unable to Add Funds via Console",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-11-30T16:38:02Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Billing"
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T21:33:36Z",
+     "status": "identified",
+     "body": "Our engineers have identified the cause of the issue where users are unable to add funds through the Twilio Console and are working to deploy a fix. A potential workaround is to use a larger browser window or zoom out on the browser window when accessing this interface in Console. We expect to provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-30T20:48:52Z",
+     "status": "investigating",
+     "body": "We are investigating an issue where some users are unable to add funds through the Twilio Console, and currently the cause of the issue has not been identified. At this time, some customers are not able to see their credit cards list in the 'Add Funds' dropdown menu. We expect to provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-30T19:53:22Z",
+     "status": "identified",
+     "body": "We are continuing to work on a fix for this issue."
+    },
+    {
+     "at": "2026-11-30T17:40:21Z",
+     "status": "identified",
+     "body": "Our engineers are continuing to investigate the issue. We will provide another update in an hour or sooner."
+    },
+    {
+     "at": "2026-11-30T16:38:02Z",
+     "status": "identified",
+     "body": "Our engineering team has identified an issue where users are unable to add funds through the Twilio Console. Some customers are not able to see their credit cards list in the Add Funds dropdown menu. We are actively working to deploy a fix and will provide an update within 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/ts4hlyv4yxbl",
+   "cause": "software-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...nds through the Twilio Console and are working to deploy a fix. A potential workaround is to use a larger..."
+  },
+  {
+   "key": "twilio:wlkw4zs7yfwy",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to 1&1 Germany",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-11-30T16:10:43Z",
+   "resolved_at": "2026-11-30T22:31:09Z",
+   "duration_min": 380,
+   "components": [
+    "SMS, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T22:31:09Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to 1&1 network subscribers in Germany is operating normally."
+    },
+    {
+     "at": "2026-11-30T20:32:35Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to 1&1 network subscribers in Germany and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-30T18:31:56Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to 1&1 network subscribers in Germany and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-30T17:11:10Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to 1&1 network subscribers in Germany. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-30T16:10:43Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to 1&1 network subscribers in Germany. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/kylzykk72g95",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:3zvtgkphpnn5",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Voice Call Audio Degradation from Multiple Networks to Twilio United Kingdom",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-11-30T15:00:00Z",
+   "resolved_at": "2026-11-30T15:00:00Z",
+   "duration_min": 0,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-11-30T15:00:00Z",
+     "status": "resolved",
+     "body": "Twilio Voice was degraded for 149 minutes between 09:59 and 12:30 UTC on 11/30/2026. During this period of time customers may have experienced voice call audio degradation from multiple networks to Twilio United Kingdom, The issue has now been resolved."
+    }
+   ],
+   "url": "https://stspg.io/3s69b9jqdc6j",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "openai:01M8PEZ6ST0071XMVZ4067FTR0",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Elevated errors when loading or resuming conversations in ChatGPT Work and Codex",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-11-30T14:50:30Z",
+   "resolved_at": "2026-11-30T14:07:00Z",
+   "duration_min": -43,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-11-30T14:07:00Z",
+     "status": "resolved",
+     "body": "All impacted services have now fully recovered."
+    },
+    {
+     "at": "2026-11-30T13:08:00Z",
+     "status": "investigating",
+     "body": "We are investigating the issue for the listed services."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01M8PEZ6ST0071XMVZ4067FTR0",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "coinbase:917tnq2xdglr",
+   "source": "coinbase",
+   "service": "Coinbase",
+   "category": "bank",
+   "kind": "feed",
+   "title": "Delayed Sends/ Receives - Axelar (AXL)",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-11-30T14:37:02Z",
+   "resolved_at": "2026-11-30T15:49:51Z",
+   "duration_min": 72,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-11-30T15:49:51Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-11-30T14:37:02Z",
+     "status": "investigating",
+     "body": "We are aware that some users may be experiencing delayed sends and receives on the Axelar network. Buys, Sells, and Fiat withdrawals/deposits remain unaffected. We are working on this issue and will provide updates as the situation changes. Rest assured your funds are safe."
+    }
+   ],
+   "url": "https://stspg.io/49dww3fgvndz",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "coinbase:k6sj9n0fqnj1",
+   "source": "coinbase",
+   "service": "Coinbase",
+   "category": "bank",
+   "kind": "feed",
+   "title": "Delayed Sends/ Receives - Akash (AKT)",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-11-30T14:27:31Z",
+   "resolved_at": "2026-11-30T15:27:51Z",
+   "duration_min": 60,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-11-30T15:27:51Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-11-30T14:27:31Z",
+     "status": "investigating",
+     "body": "We are aware that some users may be experiencing delayed sends and receives on the Akash network. Buys, Sells, and Fiat withdrawals/deposits remain unaffected. We are working on this issue and will provide updates as the situation changes. Rest assured your funds are safe."
+    }
+   ],
+   "url": "https://stspg.io/hkk0sy495xjg",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:kr49sgynyhk2",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-11-30T13:45:49Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Voice, Middle East & Africa"
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T17:50:50Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to Vodafone network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-30T15:50:12Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-30T14:49:35Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to Vodafone network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-30T14:47:01Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to Vodafone subscribers in Egypt. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-30T13:45:50Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to Vodafone subscribers in Egypt. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/mk7xr8wvfwgz",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:41yg9vcjbt2a",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "R2 elevated 500 errors",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-11-30T12:30:21Z",
+   "resolved_at": "2026-11-30T13:22:10Z",
+   "duration_min": 51,
+   "components": [
+    "R2"
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T13:22:10Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-11-30T12:58:00Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-11-30T12:43:04Z",
+     "status": "identified",
+     "body": "The issue has been identified and a fix is being implemented."
+    },
+    {
+     "at": "2026-11-30T12:30:21Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating elevated rates of 500 errors in Europe, Africa, and Asia. We are working to understand the full impact and mitigate this problem. More updates to follow shortly."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:sq6rtkl7zldz",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Network Performance Issues in Paris, France",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-11-30T10:16:00Z",
+   "resolved_at": "2026-11-30T10:21:00Z",
+   "duration_min": 5,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-11-30T10:21:00Z",
+     "status": "resolved",
+     "body": "Cloudflare investigated issues with network performance in Paris, France. \nWe worked to analyse and mitigate this problem."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/sq6rtkl7zldz",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:sv9yk6llyxdm",
    "source": "twilio",
@@ -35,14 +625,24 @@
    "kind": "feed",
    "title": "Intermittent Delays Loading Messaging Insights in US1",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-11-30T08:24:20Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-11-30T12:45:29Z",
+   "duration_min": 261,
    "components": [
     "Messaging Insights"
    ],
    "updates": [
+    {
+     "at": "2026-11-30T12:45:29Z",
+     "status": "resolved",
+     "body": "The issue causing intermittent delays when loading Messaging Insights in US1 has been fully resolved, and all services are operating normally."
+    },
+    {
+     "at": "2026-11-30T12:12:36Z",
+     "status": "monitoring",
+     "body": "We are seeing recovery across Messaging Insights in US1 and are actively monitoring the service to ensure full stability. We will provide our next update in 30 minutes or as soon as more information becomes available."
+    },
     {
      "at": "2026-11-30T10:24:36Z",
      "status": "investigating",
@@ -72,15 +672,20 @@
    "kind": "feed",
    "title": "CDP Degraded Performance",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-11-30T08:09:33Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-11-30T13:16:49Z",
+   "duration_min": 307,
    "components": [
     "Onchain Tools",
     "Webhooks"
    ],
    "updates": [
+    {
+     "at": "2026-11-30T13:16:49Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
     {
      "at": "2026-11-30T08:10:05Z",
      "status": "monitoring",
@@ -105,14 +710,29 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to Orange Israel",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-11-30T07:58:44Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-11-30T17:16:55Z",
+   "duration_min": 558,
    "components": [
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-11-30T17:16:55Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Orange network subscribers in Israel is operating normally."
+    },
+    {
+     "at": "2026-11-30T15:15:32Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Orange network subscribers in Israel and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-30T14:29:35Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Orange network subscribers in Israel. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
     {
      "at": "2026-11-30T11:05:12Z",
      "status": "investigating",
@@ -130,6 +750,33 @@
     }
    ],
    "url": "https://stspg.io/5y85d17dy57g",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:w4ln07q2sqx0",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "R2 elevated 500 errors",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-11-30T06:00:00Z",
+   "resolved_at": "2026-11-30T12:41:00Z",
+   "duration_min": 401,
+   "components": [
+    "R2"
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T12:41:00Z",
+     "status": "resolved",
+     "body": "Cloudflare has resolved an issue that caused elevated rates of 500 errors in South Asia on 30 November from 06:00 to 12:41 UTC. Services have returned to normal operation during this time."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/w4ln07q2sqx0",
    "cause": "unknown",
    "cause_basis": null,
    "cause_evidence": null
@@ -352,7 +999,7 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to MTN Yemen",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "identified",
    "started_at": "2026-11-28T15:30:20Z",
    "resolved_at": null,
    "duration_min": null,
@@ -360,6 +1007,26 @@
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-11-30T20:22:46Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-30T16:22:17Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-30T14:21:51Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-30T13:21:17Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
     {
      "at": "2026-11-30T11:27:25Z",
      "status": "monitoring",
@@ -3315,14 +3982,19 @@
    "kind": "feed",
    "title": "Claude for Microsoft 365 add-in missing for some users",
    "severity": "major",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-11-24T00:10:40Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-11-30T20:45:25Z",
+   "duration_min": 9874,
    "components": [
     "claude.ai"
    ],
    "updates": [
+    {
+     "at": "2026-11-30T20:45:25Z",
+     "status": "resolved",
+     "body": "The issue that caused the Claude add-in to disappear from Excel, Word, and PowerPoint on Mac for users signed in to Microsoft Office with a personal Microsoft account has been resolved. Our upstream provider deployed a fix. The add-in began disappearing at 3:00am PT / 11:00 UTC on November 19, and this stopped at 11:00pm PT on November 25 / 07:00 UTC on November 26. If Claude is still missing, close all Word, Excel, and PowerPoint windows, reopen the app, and check the ribbon and My Add-ins. If it has not returned, add it again from My Add-ins or the Office Add-ins dialog."
+    },
     {
      "at": "2026-11-27T19:48:22Z",
      "status": "monitoring",
@@ -3347,7 +4019,7 @@
    "url": "https://stspg.io/ffdq2qfv8frk",
    "cause": "third-party",
    "cause_basis": "provider",
-   "cause_evidence": "...Our upstream provider has   for the issue that caused the Clau..."
+   "cause_evidence": "...personal Microsoft account has been resolved. Our upstream provider  . The add-in began disappearing at 3:00..."
   },
   {
    "key": "twilio:zv1172k6tkkq",
@@ -5588,16 +6260,31 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Silent and One-Way Audio between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+   "title": "Voice Call Silent and One-Way Audio Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-11-18T15:56:21Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-11-30T22:35:44Z",
+   "duration_min": 17679,
    "components": [
     "Voice, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-11-30T22:35:44Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia are operating normally."
+    },
+    {
+     "at": "2026-11-30T03:59:59Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-29T03:53:38Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-11-28T03:43:31Z",
      "status": "monitoring",
