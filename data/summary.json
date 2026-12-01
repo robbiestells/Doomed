@@ -1,8 +1,8 @@
 {
  "window_days": 90,
  "min_severity": "major",
- "total": 79,
- "per_week_avg": 6.14,
+ "total": 80,
+ "per_week_avg": 6.22,
  "by_service": [
   [
    "GitHub",
@@ -45,15 +45,15 @@
    3
   ],
   [
+   "Coinbase",
+   2
+  ],
+  [
    "npm",
    2
   ],
   [
    "Shopify",
-   1
-  ],
-  [
-   "Coinbase",
    1
   ],
   [
@@ -96,7 +96,7 @@
   ],
   [
    "bank",
-   2
+   3
   ],
   [
    "commerce",
@@ -159,12 +159,16 @@
   [
    "2026-W48",
    7
+  ],
+  [
+   "2026-W49",
+   1
   ]
  ],
  "by_cause": [
   [
    "unknown",
-   43
+   44
   ],
   [
    "software-change",
@@ -187,7 +191,7 @@
    2
   ]
  ],
- "cause_known_pct": 45.6,
+ "cause_known_pct": 45.0,
  "by_weekday": [
   [
    "Wed",
@@ -202,11 +206,11 @@
    15
   ],
   [
-   "Thu",
-   11
+   "Tue",
+   12
   ],
   [
-   "Tue",
+   "Thu",
    11
   ],
   [

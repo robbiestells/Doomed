@@ -1,4 +1,5 @@
 first_reported,last_reported,service,category,title,severity,cause,cause_basis,ai_link,ai_service_affected,ai_evidence,articles,sources,key
+2026-12-01,2026-12-01,Coinbase,bank,Paused Sends/Receives - Cosmos (ATOM),major,unknown,,none,False,,0,status-page,coinbase:jmq31z9j8tnq
 2026-11-28,2026-11-28,Cloudflare,cdn-network,Email Delivery Delays,critical,unknown,,none,False,,3,status-page|news,cloudflare:27xnfvjy0n6j
 2026-11-28,2026-11-30,FAA,transport,"Duffy Blames Weather, Not FAA Outage, For Most 2026 Thanksgiving Delays",reported,unknown,,none,False,,5,news,news:FAA:2026-11-28
 2026-11-26,2026-11-26,Cloudflare,cdn-network,Cloudflare Dashboard and Cloudflare API service issues,major,unknown,,none,False,,3,status-page|news,cloudflare:xiqj67vl5pqm

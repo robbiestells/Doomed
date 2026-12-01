@@ -1,7 +1,61 @@
 {
- "generated_at": "2026-12-01T00:22:20Z",
- "count": 1115,
+ "generated_at": "2026-12-01T02:25:21Z",
+ "count": 1117,
  "incidents": [
+  {
+   "key": "coinbase:jmq31z9j8tnq",
+   "source": "coinbase",
+   "service": "Coinbase",
+   "category": "bank",
+   "kind": "feed",
+   "title": "Paused Sends/Receives - Cosmos (ATOM)",
+   "severity": "major",
+   "status": "investigating",
+   "started_at": "2026-12-01T00:39:04Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Cosmos"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-01T00:39:05Z",
+     "status": "investigating",
+     "body": "The Cosmos team has paused transactions on the Cosmos blockchain. \n\nAs a result, we have paused sends and receives of ATOM and have moved our ATOM trading pairs to limit-only mode on Coinbase Exchange, Coinbase Advanced and Coinbase Prime. Limit orders can be placed and canceled, and matches may occur. Market orders cannot be submitted. Fiat deposits and withdrawals are not affected. \n\nWe will provide updates as available."
+    }
+   ],
+   "url": "https://stspg.io/r8txyjzhp5cf",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:16xh271yzdvu",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Network Performance Issues in Seoul, South Korea",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-01T00:00:00Z",
+   "resolved_at": "2026-12-01T02:06:00Z",
+   "duration_min": 126,
+   "components": [
+    "Seoul, South Korea - (ICN)"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-01T02:06:00Z",
+     "status": "resolved",
+     "body": "Between 2026-12-01 00:00 UTC and 2026-12-01 02:06 UTC, customers may have experienced increased latency for traffic connectivity to Seoul, South Korea. This issue is now resolved"
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/16xh271yzdvu",
+   "cause": "network",
+   "cause_basis": "provider",
+   "cause_evidence": "...:06 UTC, customers may have experienced increased latency for traffic connectivity to Seoul, South Korea. T..."
+  },
   {
    "key": "cloudflare:zjz0mjlrqcm1",
    "source": "cloudflare",
@@ -145,6 +199,11 @@
    ],
    "updates": [
     {
+     "at": "2026-12-01T01:22:37Z",
+     "status": "investigating",
+     "body": "Please find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVerizon (status - Operational)\nAltice (status - Operational)\nAppalachian Wireless (status - Delays)\n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new information to share."
+    },
+    {
      "at": "2026-11-30T23:34:26Z",
      "status": "investigating",
      "body": "Please find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVerizon (status - Operational)\nAltice (status - Operational)\nAppalachian Wireless (status - Delays)\n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new information to share."
@@ -192,6 +251,11 @@
    ],
    "updates": [
     {
+     "at": "2026-12-01T00:41:08Z",
+     "status": "monitoring",
+     "body": "Our monitoring is still showing overall improvement in carrier-side traffic congestion, and we are continuing to observe instant SMS delivery from Twilio Toll-Free numbers at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
      "at": "2026-11-30T20:34:10Z",
      "status": "monitoring",
      "body": "Our monitoring shows overall improvement in carrier-side traffic congestion, and we are observing instant SMS delivery from Twilio Toll-Free numbers at this time. We will continue monitoring the overall US carrier networks to ensure a full recovery. We will provide another update in 4 hours or as soon as more information becomes available."
@@ -233,6 +297,11 @@
     "SMS Short Code, North America"
    ],
    "updates": [
+    {
+     "at": "2026-12-01T01:45:55Z",
+     "status": "investigating",
+     "body": "Please find the current delivery status for the major carriers below:\n\nUnited States:\n\nAT&T (status - Operational)\nT-Mobile (status - Operational)\nVerizon (status -  Operational) \nAltice (status -  Operational)\nAppalachian Wireless (status - Delays) \nTelnyx (status - Operational) \n\nPuerto Rico:\nLiberty (status -  Operational)\n\nWe are actively working with our carrier partners to resolve the issue, and we will provide another update in 2 hours or as soon as we have any new information to share."
+    },
     {
      "at": "2026-11-30T23:57:31Z",
      "status": "investigating",

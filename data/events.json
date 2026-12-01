@@ -1,7 +1,45 @@
 {
- "generated_at": "2026-12-01T00:22:25Z",
- "count": 291,
+ "generated_at": "2026-12-01T02:25:21Z",
+ "count": 292,
  "events": [
+  {
+   "key": "coinbase:jmq31z9j8tnq",
+   "source": "coinbase",
+   "service": "Coinbase",
+   "category": "bank",
+   "kind": "feed",
+   "title": "Paused Sends/Receives - Cosmos (ATOM)",
+   "severity": "major",
+   "status": "investigating",
+   "started_at": "2026-12-01T00:39:04Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Cosmos"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-01T00:39:05Z",
+     "status": "investigating",
+     "body": "The Cosmos team has paused transactions on the Cosmos blockchain. \n\nAs a result, we have paused sends and receives of ATOM and have moved our ATOM trading pairs to limit-only mode on Coinbase Exchange, Coinbase Advanced and Coinbase Prime. Limit orders can be placed and canceled, and matches may occur. Market orders cannot be submitted. Fiat deposits and withdrawals are not affected. \n\nWe will provide updates as available."
+    }
+   ],
+   "url": "https://stspg.io/r8txyjzhp5cf",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "brand": null,
+   "sources": [
+    "status-page"
+   ],
+   "articles": 0,
+   "first_reported": "2026-12-01",
+   "last_reported": "2026-12-01",
+   "ai_link": "none",
+   "ai_evidence": null,
+   "ai_service_affected": false,
+   "life_impact": "daily"
+  },
   {
    "key": "cloudflare:27xnfvjy0n6j",
    "source": "cloudflare",
