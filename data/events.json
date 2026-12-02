@@ -1,7 +1,72 @@
 {
- "generated_at": "2026-12-02T09:26:55Z",
- "count": 294,
+ "generated_at": "2026-12-02T17:31:21Z",
+ "count": 295,
  "events": [
+  {
+   "key": "github:121bhnw0ptrb",
+   "source": "github",
+   "service": "GitHub",
+   "category": "developer",
+   "kind": "feed",
+   "title": "Incident with Webhooks and Actions",
+   "severity": "critical",
+   "status": "investigating",
+   "started_at": "2026-12-02T16:26:01Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Webhooks",
+    "Issues",
+    "Actions"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-02T17:02:06Z",
+     "status": "investigating",
+     "body": "We are experiencing degraded performance for GitHub Actions and Notifications, and delays for webhooks, code scanning, Projects, and fine-grained personal access token creation. Some Actions workflow runs may be delayed or fail to start. We have identified a database-related cause and are working on mitigation. We will provide another update within 30 minutes."
+    },
+    {
+     "at": "2026-12-02T16:55:35Z",
+     "status": "investigating",
+     "body": "Issues is experiencing degraded performance. We are continuing to investigate."
+    },
+    {
+     "at": "2026-12-02T16:50:17Z",
+     "status": "investigating",
+     "body": "Actions is experiencing degraded availability. We are continuing to investigate."
+    },
+    {
+     "at": "2026-12-02T16:34:26Z",
+     "status": "investigating",
+     "body": "Actions is experiencing degraded availability. We are continuing to investigate."
+    },
+    {
+     "at": "2026-12-02T16:29:48Z",
+     "status": "investigating",
+     "body": "We are investigating delays with Webhooks and Actions workflows."
+    },
+    {
+     "at": "2026-12-02T16:26:01Z",
+     "status": "investigating",
+     "body": "We are investigating reports of degraded performance for Actions and Webhooks"
+    }
+   ],
+   "url": "https://stspg.io/1vhl5mtky7g3",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "brand": "GitHub",
+   "sources": [
+    "status-page"
+   ],
+   "articles": 0,
+   "first_reported": "2026-12-02",
+   "last_reported": "2026-12-02",
+   "ai_link": "none",
+   "ai_evidence": null,
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
   {
    "key": "cloudflare:0s1hpgsin7u8",
    "source": "cloudflare",

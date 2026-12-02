@@ -1,7 +1,182 @@
 {
- "generated_at": "2026-12-02T09:26:51Z",
- "count": 1142,
+ "generated_at": "2026-12-02T17:31:21Z",
+ "count": 1146,
  "incidents": [
+  {
+   "key": "github:121bhnw0ptrb",
+   "source": "github",
+   "service": "GitHub",
+   "category": "developer",
+   "kind": "feed",
+   "title": "Incident with Webhooks and Actions",
+   "severity": "critical",
+   "status": "investigating",
+   "started_at": "2026-12-02T16:26:01Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Webhooks",
+    "Issues",
+    "Actions"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-02T17:02:06Z",
+     "status": "investigating",
+     "body": "We are experiencing degraded performance for GitHub Actions and Notifications, and delays for webhooks, code scanning, Projects, and fine-grained personal access token creation. Some Actions workflow runs may be delayed or fail to start. We have identified a database-related cause and are working on mitigation. We will provide another update within 30 minutes."
+    },
+    {
+     "at": "2026-12-02T16:55:35Z",
+     "status": "investigating",
+     "body": "Issues is experiencing degraded performance. We are continuing to investigate."
+    },
+    {
+     "at": "2026-12-02T16:50:17Z",
+     "status": "investigating",
+     "body": "Actions is experiencing degraded availability. We are continuing to investigate."
+    },
+    {
+     "at": "2026-12-02T16:34:26Z",
+     "status": "investigating",
+     "body": "Actions is experiencing degraded availability. We are continuing to investigate."
+    },
+    {
+     "at": "2026-12-02T16:29:48Z",
+     "status": "investigating",
+     "body": "We are investigating delays with Webhooks and Actions workflows."
+    },
+    {
+     "at": "2026-12-02T16:26:01Z",
+     "status": "investigating",
+     "body": "We are investigating reports of degraded performance for Actions and Webhooks"
+    }
+   ],
+   "url": "https://stspg.io/1vhl5mtky7g3",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "onepassword:yxqxn0xztgc1",
+   "source": "onepassword",
+   "service": "1Password",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Elevated latency and timeouts on Events API",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-02T16:22:09Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Events API and Reporting"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-02T16:53:53Z",
+     "status": "identified",
+     "body": "Our infrastructure provider has identified the issue and are working towards a fix."
+    },
+    {
+     "at": "2026-12-02T16:22:09Z",
+     "status": "investigating",
+     "body": "We are investigating an issue causing increased latency and intermittent failures when retrieving events through the 1Password Events API. Customers using reporting and/or the Events API may experience delays or failed requests. We are working with our infrastructure provider to restore normal service."
+    }
+   ],
+   "url": "https://stspg.io/md3jcv788mdg",
+   "cause": "network",
+   "cause_basis": "provider",
+   "cause_evidence": "...We are investigating an issue causing increased latency and intermittent failures when retrieving events..."
+  },
+  {
+   "key": "github:4vb3myg6142y",
+   "source": "github",
+   "service": "GitHub",
+   "category": "developer",
+   "kind": "feed",
+   "title": "Disruption with some GitHub services",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-02T12:37:44Z",
+   "resolved_at": "2026-12-02T12:53:24Z",
+   "duration_min": 15,
+   "components": [
+    "Copilot AI Model Providers"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-02T12:53:24Z",
+     "status": "resolved",
+     "body": "On December 2, 2026, between 12:18 UTC and 12:34 UTC, we experienced elevated error rates affecting requests to the MAI-Code-2 model, resulting in intermittent request failures for some GitHub Copilot users.<br />Our investigation identified elevated error rates associated with request throttling by an upstream service provider, resulting in HTTP 503 errors for some requests.<br />Error rates subsequently returned to normal levels, and service availability was restored. After monitoring the recovery and confirming service stability, the incident was mitigated at approximately 12:53 UTC and we marked the incident as resolved.<br />We are continuing to investigate the underlying cause of the throttling and will use our findings to identify opportunities to improve service reliability and prevent similar disruptions."
+    },
+    {
+     "at": "2026-12-02T12:53:13Z",
+     "status": "monitoring",
+     "body": "Copilot AI Model Providers is operating normally."
+    },
+    {
+     "at": "2026-12-02T12:46:58Z",
+     "status": "investigating",
+     "body": "Copilot AI Model Providers is experiencing degraded performance. We are continuing to investigate."
+    },
+    {
+     "at": "2026-12-02T12:40:36Z",
+     "status": "monitoring",
+     "body": "<br />We are investigating elevated error rates affecting requests to the MAI-Code-2 model. Some users may experience failed requests or temporary service unavailability.<br />Our engineering team is actively investigating the issue and working to restore normal service. We will provide updates as more information becomes available.<br />"
+    },
+    {
+     "at": "2026-12-02T12:37:44Z",
+     "status": "investigating",
+     "body": "We are investigating reports of impacted performance for some GitHub services."
+    }
+   ],
+   "url": "https://stspg.io/pf9wn8kj0jh1",
+   "cause": "third-party",
+   "cause_basis": "provider",
+   "cause_evidence": "...or rates associated with request throttling by an upstream service provider, resulting in HTTP 503 errors fo..."
+  },
+  {
+   "key": "twilio:hl1ycc4dr9p5",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio Alphanumeric Sender Type to MTS Russia",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-02T10:18:31Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-02T13:24:14Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio Alphanumeric Sender Type to MTS network subscribers in Russia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T11:23:27Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio Alphanumeric Sender Type to MTS network subscribers in Russia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T10:23:03Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio Alphanumeric Sender Type to MTS network subscribers in Russia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T10:18:31Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio Alphanumeric Sender IDs to MTS network subscribers in Russia. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/xzzcxt21qznq",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:8vkcf8kjgb8y",
    "source": "twilio",
@@ -10,15 +185,40 @@
    "kind": "feed",
    "title": "Silent Network Authentication (SNA) Failure Increase and Gateway API (Lookup API) Failure Increase on T-Mobile in United States",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-02T09:06:04Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-02T13:35:13Z",
+   "duration_min": 269,
    "components": [
     "Verify Silent Network Auth",
     "Lookup SIM Swap"
    ],
    "updates": [
+    {
+     "at": "2026-12-02T13:35:13Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and API transactions for Silent Network Authentication (SNA) and Lookup API transactions involving T-Mobile in the United States are operating normally."
+    },
+    {
+     "at": "2026-12-02T13:07:02Z",
+     "status": "monitoring",
+     "body": "We have observed recovery in API transactions for Silent Network Authentication (SNA) on T-Mobile in the United States and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T11:06:40Z",
+     "status": "monitoring",
+     "body": "We have observed recovery in API transactions for Silent Network Authentication (SNA) and the recovery for Lookup API transactions involving T-Mobile in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T10:43:24Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing verification failures during API transactions for Silent Network Authentication (SNA) and failure responses for Lookup API transactions on T-Mobile in the United States. API transactions may temporarily fail over to secondary methods like SMS OTP. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T10:06:29Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing verification failures during API transactions for Silent Network Authentication (SNA) and failure responses for Lookup API transactions on T-Mobile in the United States. Our team is actively investigating the issue. API transactions may temporarily fail over to secondary methods like SMS OTP. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-02T09:06:04Z",
      "status": "investigating",
@@ -38,12 +238,17 @@
    "kind": "feed",
    "title": "Database views may fail to load",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-02T08:21:00Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-02T10:17:08Z",
+   "duration_min": 116,
    "components": [],
    "updates": [
+    {
+     "at": "2026-12-02T10:17:08Z",
+     "status": "resolved",
+     "body": "The issue affecting database views has been resolved. Customers should now be able to load their database views normally."
+    },
     {
      "at": "2026-12-02T08:21:00Z",
      "status": "investigating",
@@ -63,14 +268,24 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to Entel Peru",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-02T07:51:46Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-02T10:38:22Z",
+   "duration_min": 166,
    "components": [
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-02T10:38:22Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Entel network subscribers in Peru is operating normally."
+    },
+    {
+     "at": "2026-12-02T09:28:47Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Entel network subscribers in Peru and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-02T09:22:20Z",
      "status": "identified",
@@ -142,14 +357,29 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to Claro Colombia",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-02T06:47:26Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-02T16:19:38Z",
+   "duration_min": 572,
    "components": [
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-02T16:19:38Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Claro network subscribers in Colombia is operating normally."
+    },
+    {
+     "at": "2026-12-02T14:18:13Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Claro network subscribers in Colombia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T10:13:14Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Claro network subscribers in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-02T08:11:46Z",
      "status": "identified",
@@ -324,16 +554,36 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Sender and Short Codes to Multiple Networks in Mexico",
+   "title": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Senders and Short Codes to Multiple Networks in Mexico",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-01T23:36:54Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-02T13:57:44Z",
+   "duration_min": 860,
    "components": [
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-02T13:57:44Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from a subset of Twilio Alphanumeric Senders and Short Codes to network subscribers on affected networks in Mexico is operating normally."
+    },
+    {
+     "at": "2026-12-02T13:01:48Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Sender and Short Codes to network subscribers on multiple networks in Mexico and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T11:01:18Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Senders and Short Codes to network subscribers on multiple networks in Mexico and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T09:45:21Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Alphanumeric Sender and Short Codes to network subscribers on multiple networks in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-02T05:44:55Z",
      "status": "identified",
