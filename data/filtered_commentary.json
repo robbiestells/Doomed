@@ -401,8 +401,32 @@
    "matched": "How to "
   }
  ],
- "evidence_only_count": 100,
+ "evidence_only_count": 104,
  "evidence_only": [
+  {
+   "published": "2026-12-01",
+   "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Delivery, Login, Inbox Loading, Sending and Receiving Messages and Calendar Issues | Check Latest Downdetector Status",
+   "outlet": "The Sunday Guardian",
+   "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPZWUyTEozSFZDQ0h5RlItWTJyaWtLS3Y2ck96bU9SV3hab1lDRFZ3OFEwUUg1T1o1YTVIamlQRTk3bENTXzlDNEZlVGZ0V203SWd3YUdNREhYRTJpYkhjTE5OUlJyTWtiV3J1dFlJcnhZUVNmYmF2d1Z2bUZ6QWVCY1ZqZURqNnIyOEtSbkhvNWlyem5mc2N6TjBzejBnd1FhWkdZMHRvWVF2N29xOUhZc3Jia0RfX09vajZReDdHenFNdjRTeXA3OW9GZHpfcFN1VHNyNFZJV1dhb0VwRlZfalpuclVqMVRLNDJTVVJxLS0zdEhXMWNpbktieExhWXE4WUhObklEd2tpa0NUOVdrSldLRFlpRENrNVhpTUhSVGVpVVY2MmF4M1NQem15TkoyelB2ZGxXVDE1NS1BU2Jtb2k2ajVFd09ZS0NBaEtMNzRxQTlVRWU5OXhmcmjSAdwCQVVfeXFMT2VlMkxKM0hWQ0NIeUZSLVkycmlrS0t2NnJPem1PUld4Wm9ZQ0RWdzhRMFFINU9aNWE1SGppUEU5N2xDU185QzRGZVRmdFdtN0lnd2FHTURIWEUyaWJIY0xOTlJSck1rYldydXRZSXJ4WVFTZmJhdndWdm1GekFlQmNWamVEajZyMjhLUm5IbzVpcnpuZnNjek4wc3owZ3dRYVpHWTB0b1lRdjdvcTlIWXNyYmtEX19Pb2o2UXg3R3pxTXY0U3lwNzlvRmR6X3BTdVRzcjRWSVdXYW9FcEZWX2pabnJVajFUSzQyU1VScS0tM3RIVzFjaW5LYnhMYVlxOFlITm5JRHdraWtDVDlXa0pXS0RZaURDazVYaU1IUlRlaVVWNjJheDNTUHpteU5KMnpQdmRsV1QxNTUtQVNibW9pNmo1RXdPWUtDQWhLTDc0cUE5VUVlOTl4ZnJo?oc=5",
+   "matched": "Outage Today:",
+   "brand": "Microsoft"
+  },
+  {
+   "published": "2026-12-01",
+   "title": "Microsoft 365 Outage Today: Is Microsoft 365 Down in the US? Users Report Outlook, Word, Excel, PowerPoint, Teams, OneDrive and SharePoint Issues | Check Latest Downdetector Status",
+   "outlet": "The Sunday Guardian",
+   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPZEVFNHBWQTNJTTliTVEySlhQMmhqaXhHYWc2SE9xUmlIeTB1VWNQZkZQaW5PMjV1U2Z6dVFLeHlDV2t1Y3JrSXJMSE80Zjl5aHVaelMxb2o5cW1EWXlFMl9mMHRWX0pvYkdMRGhUNWZ2a0FwT2dWU0ZpR3NnQVo4eVdaNHB0cUd5cVFPUnFuamhqSGhvaFVWdXVoQk1FNW4wUVlOZ2F4Y0xFbDZiMVFCcnJLWlNsbEZCT2oyVUl6ZnJwSDFvU2xHZHZBbGk3SGdLeGNRZnZVcndZRG9CaWxieVVkSTJjakZyNUlXRUFvTGQ0ZC1CbkpSdThxaHBpeGN4bXdNclo1YTZScXhXVXBBMk1WRUpFN1R1cUtpSUxBdEttNTF2MDVQU1JYUWFUQW5mY2FLQ0MydWFmNUZ2b1o3TzJyUjdQZ9IBxgJBVV95cUxPZEVFNHBWQTNJTTliTVEySlhQMmhqaXhHYWc2SE9xUmlIeTB1VWNQZkZQaW5PMjV1U2Z6dVFLeHlDV2t1Y3JrSXJMSE80Zjl5aHVaelMxb2o5cW1EWXlFMl9mMHRWX0pvYkdMRGhUNWZ2a0FwT2dWU0ZpR3NnQVo4eVdaNHB0cUd5cVFPUnFuamhqSGhvaFVWdXVoQk1FNW4wUVlOZ2F4Y0xFbDZiMVFCcnJLWlNsbEZCT2oyVUl6ZnJwSDFvU2xHZHZBbGk3SGdLeGNRZnZVcndZRG9CaWxieVVkSTJjakZyNUlXRUFvTGQ0ZC1CbkpSdThxaHBpeGN4bXdNclo1YTZScXhXVXBBMk1WRUpFN1R1cUtpSUxBdEttNTF2MDVQU1JYUWFUQW5mY2FLQ0MydWFmNUZ2b1o3TzJyUjdQZw?oc=5",
+   "matched": "Outage Today:",
+   "brand": "Microsoft"
+  },
+  {
+   "published": "2026-12-01",
+   "title": "Is ChatGPT Down? OpenAI Outage Hits Conversations and Codex as User Reports Spike for Second Straight Day",
+   "outlet": "International Business Times Australia",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCdXNGRFhLRzFEMUh5eGJHa3k5b1E4blVnSmtKUEtRQWktNEY1Y29qLXVKSmlaSVJDd19sSGlNUU1EcnVmd0RjMHpnRVpfRDIzejdtTUpDa21MNUNwSmVrN3BsRzItOXpnM0YxN1JWMGstT0ZsbnFhYjRlSm9Jdw?oc=5",
+   "matched": "Is ChatGPT Down?",
+   "brand": "OpenAI/ChatGPT"
+  },
   {
    "published": "2026-11-30",
    "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Delivery, App Login, Inbox Access, Calendar and Microsoft 365 Issues | Check Latest Downdetector Status",
@@ -417,6 +441,14 @@
    "outlet": "The Sunday Guardian",
    "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPa3BxLW8xZlZWUnZPcXdWbXY5ajlnOG5fQTlXa0YzVmRYXzA5enlaWE1sdXBlckV0WXE5UlRBTXNlcVJWQ3gwTmhic25sWkUydUhUNDZhOHM1dWlWWUs2UG50NV81OTg5c3pBS3d5Zy1TVjQwSkpKTWJ6YkQzazJKeDZaTnh5XzRXRjZJdzRjYVdocC1adENCUFB4azhGMVE0X005NXo0NGpERXZTbHNyTklhQk1VUlNDeFFBQ0lnYXVmZlh3czBaYWlrSzlNdmh4WGMtZHRhM3NXN0J4YVYzaGdmQ1VYaHRjRldYbk9fTHJqU2lLUEZkQVNRTXFHLWpFQmZIZVlwTEkzQmhpX0liV3pkb1dBRV9Fbk9VSkx3Qms1MWF1dTlfOWgzcmxjSXhoR1RNLWhwTm1sbVh2amtrbndXY183ME5zNUN3MTNSX3lwelpMNVHSAdsCQVVfeXFMUEZvQjN3Mzczd09mOWxPdlQ5UGpHVEl6SnNqTjFIM1FjSVVUaWRVcXZtMjRWYmxPSjRDa05tVndCMXcySGl0OE1vcFRjakhzN1NfbHE3LTRqUlFxZ0oyUHFYUjdhX2dNOW11YWRWVTdxSXNtb3RvVjJzcjFqMFZFVGpuMWNPWmtQckRVSmRoZm85bUlVd3lRSEl3ekw0TXpnTmZwWGY5Nk11dENuejBLRV9lS2UzVkN5MmNkNjNoYTRWSkxTaHJjNWpMUDBGM0JJamdET2hSTS01TWk1Q0l1MVU2YTh6Mm1Ob0JjOEE1SlNoOElQRTk4cEdxYUh4YzV0b3doc3J6Rk04eGZWczFDNFY3NjJ4cE5KWEJTSll1djVvZjgwZU1MdXNVVFNrUFJGOTV4bUhUYVVmcmFYRDRLQmNLd045VC1KUURlQ2phTHF3aEgtSE1mVE4yVjQ?oc=5",
    "matched": "Outage Today:",
+   "brand": "Microsoft"
+  },
+  {
+   "published": "2026-11-28",
+   "title": "Is Outlook down? Widespread outage hits Microsoft apps",
+   "outlet": "WKOW",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQ0M4X1hvUWZ1bzJoMWhEd1VaMnJzVDlpUGxjQ3ZUUlV6NjJCMGE0b2VOXzl3c2dHUW9jR3VJVlZSTktjdkRjbjNGNEJyM0VGN1owRmtPU3hBdjVBY1Vab0V0Wks1bkVsTkJtUmJpaTlzbm1La1YtU1VCVWpUNkNTUXdNOHFBdWlYNkhZVU40elN5MDdVSUJ5V201dk5zQVNLMi1hQnREYm5FaUpPRE1CdnVQRGNaQ0hpTm45bTNkYVlfaDhySHY5T0VlLVhZWnRLa1FpTg?oc=5",
+   "matched": "Is Outlook down?",
    "brand": "Microsoft"
   },
   {

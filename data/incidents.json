@@ -1,7 +1,440 @@
 {
- "generated_at": "2026-12-01T21:22:50Z",
- "count": 1131,
+ "generated_at": "2026-12-02T09:26:51Z",
+ "count": 1142,
  "incidents": [
+  {
+   "key": "twilio:8vkcf8kjgb8y",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Silent Network Authentication (SNA) Failure Increase and Gateway API (Lookup API) Failure Increase on T-Mobile in United States",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-02T09:06:04Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Verify Silent Network Auth",
+    "Lookup SIM Swap"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-02T09:06:04Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing verification failures during API transactions for Silent Network Authentication (SNA) and failure responses for Lookup API transactions on T-Mobile in the United States. Our team is actively investigating the issue. API transactions may temporarily fail over to secondary methods like SMS OTP. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/55f9xwxswkt5",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "notion:01M8TXFF0B003S1FA8XBG6D2DM",
+   "source": "notion",
+   "service": "Notion",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Database views may fail to load",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-02T08:21:00Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-02T08:21:00Z",
+     "status": "investigating",
+     "body": "Some customers may be unable to load database views and see a \u201cSomething went wrong\u201d error. We\u2019re investigating the issue and working on a fix."
+    }
+   ],
+   "url": "https://www.notion-status.com/incidents/01M8TXFF0B003S1FA8XBG6D2DM",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:98gtnlv3ss9f",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Entel Peru",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-02T07:51:46Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Latin America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-02T09:22:20Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Entel network subscribers in Peru. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T08:52:08Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Entel network subscribers in Peru. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T07:51:46Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Entel network subscribers in Peru. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/vhz6gx03xrbk",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:nebo0t3d5ylv",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Network Performance Issues in Istanbul, Turkey ",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-02T06:52:47Z",
+   "resolved_at": "2026-12-02T09:01:12Z",
+   "duration_min": 128,
+   "components": [
+    "Istanbul, Turkey - (IST)"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-02T09:01:12Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-02T07:32:51Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-02T07:18:45Z",
+     "status": "identified",
+     "body": "The issue has been identified and a fix is being implemented."
+    },
+    {
+     "at": "2026-12-02T06:52:47Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating issues with Network Performance in Istanbul, Turkey (IST).\n\nWe are working to analyze and mitigate this problem. More updates to follow shortly."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/nebo0t3d5ylv",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:5ypjlh182j89",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Claro Colombia",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-02T06:47:26Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Latin America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-02T08:11:46Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Claro network subscribers in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T06:56:30Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Claro network subscribers in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T06:47:26Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Claro network subscribers in Colombia. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/wy365lhqj8y3",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:gx7qzrz2pyqb",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Silent Network Authentication (SNA) Failure Increase on XL Axiata in Indonesia",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-02T03:59:27Z",
+   "resolved_at": "2026-12-02T07:11:01Z",
+   "duration_min": 191,
+   "components": [
+    "Verify Silent Network Auth"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-02T07:11:01Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and API transactions for Silent Network Authentication (SNA) on XL Axiata in Indonesia are operating normally."
+    },
+    {
+     "at": "2026-12-02T05:09:29Z",
+     "status": "monitoring",
+     "body": "We have observed recovery in API transactions for Silent Network Authentication (SNA) on XL Axiata in Indonesia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T04:07:49Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing verification failures during API transactions for Silent Network Authentication (SNA) on XL Axiata in Indonesia. API transactions may temporarily fail over to secondary methods like SMS OTP. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T03:59:28Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing verification failures during API transactions for Silent Network Authentication (SNA) on XL Axiata in Indonesia. Our team is actively investigating the issue. API transactions may temporarily fail over to secondary methods like SMS OTP. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/bssf3b591842",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "anthropic:fm226sc92blq",
+   "source": "anthropic",
+   "service": "Anthropic",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Delays in the arrival of purchased Claude credits",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-02T03:56:57Z",
+   "resolved_at": "2026-12-02T05:10:19Z",
+   "duration_min": 73,
+   "components": [
+    "claude.ai",
+    "Claude Console (platform.claude.com)"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-02T05:10:19Z",
+     "status": "resolved",
+     "body": "The issue affecting purchased credits on claude.ai and platform.claude.com has been resolved. Impact occurred from 17:00 PT on December 1 / 01:00 UTC on December 2 to 20:30 PT on December 1 / 04:30 UTC on December 2."
+    },
+    {
+     "at": "2026-12-02T03:56:57Z",
+     "status": "investigating",
+     "body": "We are investigating reports of delays in applying purchased credits affecting claude.ai and platform.claude.com. Some customers may remain blocked from usage after purchasing credits. We will provide an update as soon as possible."
+    }
+   ],
+   "url": "https://stspg.io/k6j638b4nthq",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "openai:01M8T24AK7PJH9Z9TBXH58SY6X",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Elevated errors with ChatGPT conversations",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-02T00:23:04Z",
+   "resolved_at": "2026-12-02T01:38:43Z",
+   "duration_min": 75,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-02T01:38:43Z",
+     "status": "resolved",
+     "body": "All affected services are operating normally again."
+    },
+    {
+     "at": "2026-12-02T00:43:42Z",
+     "status": "monitoring",
+     "body": "We\u2019ve applied a mitigation to help this issue; some errors may continue to occur. We are monitoring the issue and will continue to update."
+    },
+    {
+     "at": "2026-12-02T00:23:04Z",
+     "status": "investigating",
+     "body": "We are investigating errors affecting ChatGPT users on paid plans when starting conversations."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01M8T24AK7PJH9Z9TBXH58SY6X",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:0s1hpgsin7u8",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Elevated errors for R2 uploads in Eastern North America",
+   "severity": "major",
+   "status": "resolved",
+   "started_at": "2026-12-01T23:54:28Z",
+   "resolved_at": "2026-12-02T02:14:22Z",
+   "duration_min": 139,
+   "components": [
+    "R2"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-02T02:14:22Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-02T01:29:41Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-01T23:54:28Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating an increase in errors for Cloudflare R2. Some requests to write objects (for example PutObject and UploadPart) to buckets located in Eastern North America are failing with HTTP 500 or 503 errors, and some requests are slower than normal.  Retrying failed requests is likely to succeed. \n\nWe are working to resolve the issue and will provide an update as soon as more information is available."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/0s1hpgsin7u8",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:k3ntf546yxkt",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Sender and Short Codes to Multiple Networks in Mexico",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-01T23:36:54Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Latin America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-02T05:44:55Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Alphanumeric Sender and Short Codes to network subscribers on multiple networks in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T03:44:20Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures between a subset of Twilio Alphanumeric Senders and Short Codes to network subscribers on multiple networks in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T02:43:40Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures between a subset of Twilio Alphanumeric Sender and Short Codes to network subscribers on multiple networks in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T02:20:33Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures between a subset of Twilio Alphanumeric Senders to network subscribers on multiple networks in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T02:19:07Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures between a subset of Twilio Alphanumeric Senders to network subscribers on multiple networks in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T01:17:37Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures between a subset of Twilio Alphanumeric Senders to network subscribers on multiple networks in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T00:56:46Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Alphanumeric Sender to network subscribers on multiple networks in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-01T23:55:58Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Alphanumeric Sender to network subscribers on multiple networks in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-01T23:36:54Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Alphanumeric Sender to network subscribers on multiple networks in Mexico. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/rh86c2g8sy1b",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "github:r2ffm5ty5sfc",
+   "source": "github",
+   "service": "GitHub",
+   "category": "developer",
+   "kind": "feed",
+   "title": "Increased latency for GitHub notifications",
+   "severity": "major",
+   "status": "resolved",
+   "started_at": "2026-12-01T21:27:08Z",
+   "resolved_at": "2026-12-01T23:12:41Z",
+   "duration_min": 105,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-01T23:12:41Z",
+     "status": "resolved",
+     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+    },
+    {
+     "at": "2026-12-01T23:12:34Z",
+     "status": "investigating",
+     "body": "The issue causing increased latency for GitHub notifications has been resolved, and service has returned to normal."
+    },
+    {
+     "at": "2026-12-01T22:51:24Z",
+     "status": "investigating",
+     "body": "We identified the source of increased GitHub notifications latency and are implementing a mitigation. We will provide another update as more progress is available."
+    },
+    {
+     "at": "2026-12-01T22:07:58Z",
+     "status": "investigating",
+     "body": "We\u2019re continuing to investigate increased latency affecting GitHub notifications. Updates will be provided as we learn more."
+    },
+    {
+     "at": "2026-12-01T21:30:12Z",
+     "status": "investigating",
+     "body": "We\u2019re investigating increased latency affecting GitHub notifications. We\u2019ll share updates as we learn more."
+    },
+    {
+     "at": "2026-12-01T21:27:08Z",
+     "status": "investigating",
+     "body": "We are investigating reports of impacted performance for some GitHub services."
+    }
+   ],
+   "url": "https://stspg.io/y5qt5d0rtsxh",
+   "cause": "network",
+   "cause_basis": "provider",
+   "cause_evidence": "...The issue causing increased latency for GitHub notifications has been resolved, and s..."
+  },
   {
    "key": "cloudflare:24in41ymi5yy",
    "source": "cloudflare",
@@ -375,6 +808,11 @@
    ],
    "updates": [
     {
+     "at": "2026-12-02T00:59:20Z",
+     "status": "identified",
+     "body": "Our team continues to work with our underlying carrier on a resolution, we will keep you informed with timely updates as progress is made."
+    },
+    {
      "at": "2026-12-01T12:45:29Z",
      "status": "identified",
      "body": "We have successfully identified the root cause affecting Zoom Phone Outbound Calls for a Subset of Users in China.\n\nOur team is actively working with our underlying carrier on a resolution, we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
@@ -638,8 +1076,8 @@
    "resolved_at": "2026-11-30T23:47:49Z",
    "duration_min": 16,
    "components": [
-    "Workers",
     "Dashboard",
+    "Workers",
     "API"
    ],
    "updates": [
@@ -1695,7 +2133,7 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender ID to MTN Yemen",
+   "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to MTN Yemen",
    "severity": "minor",
    "status": "identified",
    "started_at": "2026-11-28T15:30:20Z",
@@ -1705,6 +2143,16 @@
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-02T08:34:40Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio Alphanumeric Sender Type to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T00:32:17Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio Alphanumeric Sender Type to MTN network subscribers in Yemen. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-01T20:30:49Z",
      "status": "identified",

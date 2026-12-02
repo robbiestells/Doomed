@@ -1,7 +1,116 @@
 {
- "generated_at": "2026-12-01T21:22:50Z",
- "count": 292,
+ "generated_at": "2026-12-02T09:26:55Z",
+ "count": 294,
  "events": [
+  {
+   "key": "cloudflare:0s1hpgsin7u8",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Elevated errors for R2 uploads in Eastern North America",
+   "severity": "major",
+   "status": "resolved",
+   "started_at": "2026-12-01T23:54:28Z",
+   "resolved_at": "2026-12-02T02:14:22Z",
+   "duration_min": 139,
+   "components": [
+    "R2"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-02T02:14:22Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-02T01:29:41Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-01T23:54:28Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating an increase in errors for Cloudflare R2. Some requests to write objects (for example PutObject and UploadPart) to buckets located in Eastern North America are failing with HTTP 500 or 503 errors, and some requests are slower than normal.  Retrying failed requests is likely to succeed. \n\nWe are working to resolve the issue and will provide an update as soon as more information is available."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/0s1hpgsin7u8",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "brand": "Cloudflare",
+   "sources": [
+    "status-page"
+   ],
+   "articles": 0,
+   "first_reported": "2026-12-01",
+   "last_reported": "2026-12-02",
+   "ai_link": "none",
+   "ai_evidence": null,
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
+  {
+   "key": "github:r2ffm5ty5sfc",
+   "source": "github",
+   "service": "GitHub",
+   "category": "developer",
+   "kind": "feed",
+   "title": "Increased latency for GitHub notifications",
+   "severity": "major",
+   "status": "resolved",
+   "started_at": "2026-12-01T21:27:08Z",
+   "resolved_at": "2026-12-01T23:12:41Z",
+   "duration_min": 105,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-01T23:12:41Z",
+     "status": "resolved",
+     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+    },
+    {
+     "at": "2026-12-01T23:12:34Z",
+     "status": "investigating",
+     "body": "The issue causing increased latency for GitHub notifications has been resolved, and service has returned to normal."
+    },
+    {
+     "at": "2026-12-01T22:51:24Z",
+     "status": "investigating",
+     "body": "We identified the source of increased GitHub notifications latency and are implementing a mitigation. We will provide another update as more progress is available."
+    },
+    {
+     "at": "2026-12-01T22:07:58Z",
+     "status": "investigating",
+     "body": "We\u2019re continuing to investigate increased latency affecting GitHub notifications. Updates will be provided as we learn more."
+    },
+    {
+     "at": "2026-12-01T21:30:12Z",
+     "status": "investigating",
+     "body": "We\u2019re investigating increased latency affecting GitHub notifications. We\u2019ll share updates as we learn more."
+    },
+    {
+     "at": "2026-12-01T21:27:08Z",
+     "status": "investigating",
+     "body": "We are investigating reports of impacted performance for some GitHub services."
+    }
+   ],
+   "url": "https://stspg.io/y5qt5d0rtsxh",
+   "cause": "network",
+   "cause_basis": "provider",
+   "cause_evidence": "...The issue causing increased latency for GitHub notifications has been resolved, and s...",
+   "brand": "GitHub",
+   "sources": [
+    "status-page"
+   ],
+   "articles": 0,
+   "first_reported": "2026-12-01",
+   "last_reported": "2026-12-01",
+   "ai_link": "none",
+   "ai_evidence": null,
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
   {
    "key": "coinbase:jmq31z9j8tnq",
    "source": "coinbase",
@@ -52,6 +161,39 @@
    "last_reported": "2026-12-01",
    "ai_link": "none",
    "ai_evidence": null,
+   "ai_service_affected": false,
+   "life_impact": "daily"
+  },
+  {
+   "key": "news:Apple:2026-12-01",
+   "brand": "Apple",
+   "category": "consumer-app",
+   "title": "Microsoft, Apple, AWS, JPMorgan, FBI: What a fortnight of outages reveals about AI-era risk",
+   "first_reported": "2026-12-01",
+   "last_reported": "2026-12-01",
+   "articles": 3,
+   "evidence_pages": 0,
+   "outlets": 3,
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "other_industry": false,
+   "ai_link": "speculated",
+   "ai_evidence": "Microsoft, Apple, AWS, JPMorgan, FBI: What a fortnight of outages reveals about AI-era risk",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcXctTDNWdWQyTkd5RS1ldldWczRuM0J6RmZLR0k2bl82WnhlTmJMeGlDdG5QQWI0UHVKakt4b21tRGJYaTg3bE9sa1dmejVVZEE1MzB6WHZZdFdnck5fS2VJTUNiZk5MNmtqbmpmUmFvTXpfdkx3WVEzbF90bjVlU0drUW83X3lQUHFtV2pqMVJuZlE4cDZpeFk0UnJHbi1WVlJ3dTVUZmhvd1E2T1Itc0h3bXh5REMwcVZhU3AzVVB3bzd4UHhFUXVuNzJsTGxtemxIZkxhRXZZVFNuVUpBbGV0X1h2elc1RmVGUE56Mmw3WEQxLWRUcGRNU19Td9IBgwJBVV95cUxNNmpIZmN2VW5tMFN5eU85TllMWl9pdFVtM0hlay10VW13M0pVLXhDMmdFR3drcFhPbDFZcTlUMVllMHFyV1NNM0FoUlZiN1J1Snp4ZGQ4TkZRZDh3SXc1RDdwRHZ4UkdtMHF2WnkzbEhueV9UTHhTTTJGS0tFRUllLWJyV191eGhaUmhLVmJlTF85RHUtT0otVWoyVUtQVThTalQxZnhZR2w3ckhieTh5RTFiajdFbFV2MG9XRmV4dWp3ZnpXRThLdkpfcWowRHZZZVVSMDNEVnVJZDhPcERDbWJiUHJGUHpsbXpRV2tkY0tUdUUyZXk4NEF5b3JkMjZGbjJB?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ2Z6cEZiajVrb1FVQ0pkd3JncmZCY0dmVVNwQ0l4cjFYWnlQNDZoaWxyOU54UjgzT201aFh0ajgxNi1TWHY5a2tIT293WTg1N0ZVWW5OaW53bkY3S3JmY0hUMHJkV0VBLWtrUWJBZnRTcmpPTTJKQVBabGNVZmhfNQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNnBlcEhFam02alJpbnpXWVRNS2dDc3RpSlhnRFFwUVlWWUltMGhzc1ZWUS16bHJlQlg0VGVPaE1nLUl3U1JjTnVhejdrclN5Qjd6UGUtME12Y2sxVGpNUHpsOVg3ZXlMYWVNRHFSYWpGUVJ2Q1RhWExNc19aRVdOZEtBRThWNEdmNldCUV9n?oc=5"
+   ],
+   "service": "Apple",
+   "kind": "news",
+   "severity": "reported",
+   "sources": [
+    "news"
+   ],
+   "started_at": "2026-12-01T00:00:00Z",
+   "resolved_at": null,
+   "time_precision": "day",
    "ai_service_affected": false,
    "life_impact": "daily"
   },
@@ -114,41 +256,6 @@
    "ai_evidence": null,
    "ai_service_affected": false,
    "life_impact": "work"
-  },
-  {
-   "key": "news:FAA:2026-11-28",
-   "brand": "FAA",
-   "category": "transport",
-   "title": "Duffy Blames Weather, Not FAA Outage, For Most 2026 Thanksgiving Delays",
-   "first_reported": "2026-11-28",
-   "last_reported": "2026-11-30",
-   "articles": 5,
-   "evidence_pages": 0,
-   "outlets": 2,
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null,
-   "other_industry": true,
-   "ai_link": "none",
-   "ai_evidence": null,
-   "urls": [
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeDktd2JHUGwzRWd0UTdLNGEtdEprRGxtMUhFSnVjOXJwbGJ5NjkxSmFCcTBUNlZCMDF5bTMtMGNRaGV5VEV5U0kxZlFZeHFkRldmaVdpcE93dGszbGtVZm1MMkR4QUNpZ21mdW1oTTVWWUpjejlZSkh5Y0RZZjUxZnF3b2NSU0x5ME5WRHdfTUhJTlduY0o4RW9aRnZVMW8?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1BEaV9Uenc5d0txdndFUUVNb2JYU2k5MW9Md1VPR25TSkE3ejFZVmFkb0VXWkdWTXhnTWx4QWhPN1BvWWkyNHNSMVd2M0M0MWEtY1QwME52ZlBTLXVsTVlXaGxicmlMUGhUVGZMeFE0WnlHVlZ4NE5Ud3k1cnllOGZacXpMaXI5azZwZzFjQnFtc0QtZThBOA?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOHM2aHV6bzkyVDZKUFpNZnlrV3RwUjlSVzNLNVg0OXpPSS1vQmE1U1NRdm9WXy01REZqdG9GdzZCREtBZ0V0UVVXMnNlMDRkRXNHWk04WXo0Sm5QaHlwNEl2VkRqNkFRN1RDXzFZQnlabkNpQW1lT2g0endtbFY5blFfMDRpUzFwN3pDcWlXd3VDbzJXQXoteGhhNA?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT0VEb0VpU1h3N0hkZ092VlJ2UktkWi11QXluUFpzU2l1RDVERDFYRko4Z0M5OGtWM1NhZ0M2cV8zaTZWT1FocGNNb2Q5UWlSdFVwaU1PRnBxTUFzQWM3LW5jcGdCclJJWk5tTm5JQjJabUhxdU5kZEdMM2FBUkIzbEtJdC1fNHJwWGJzNzVfd042VU9rMEstRC1zZndKcTlFS0NYb1lPaXhJR2pQbUQtSUI3MW4?oc=5",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EVVRhbmxHOXZ2WVN6N0dUQk00Unc0YkdsbXF1eDJZTFJ4cTB6VnBJMU1KdGdmLVhoMUNObmFRdUtiZVo0Q0hGc0J4OXM4OTl2WlZJUEhuemRZYUFOY2twc1BhY3k0N0tsUGNyWkxDNVBwS2NVYlNfOGZR?oc=5"
-   ],
-   "service": "FAA",
-   "kind": "news",
-   "severity": "reported",
-   "sources": [
-    "news"
-   ],
-   "started_at": "2026-11-28T00:00:00Z",
-   "resolved_at": null,
-   "time_precision": "day",
-   "ai_service_affected": false,
-   "life_impact": "daily"
   },
   {
    "key": "cloudflare:xiqj67vl5pqm",
@@ -498,10 +605,10 @@
    "category": "transport",
    "title": "'I'm going to drive': FAA outage and high fares reshape Thanksgiving travel plans",
    "first_reported": "2026-11-24",
-   "last_reported": "2026-11-26",
-   "articles": 13,
+   "last_reported": "2026-12-01",
+   "articles": 22,
    "evidence_pages": 0,
-   "outlets": 10,
+   "outlets": 15,
    "cause": "unknown",
    "cause_basis": null,
    "cause_evidence": null,
@@ -953,39 +1060,6 @@
    "life_impact": "work"
   },
   {
-   "key": "news:Cloudflare:2026-11-17",
-   "brand": "Cloudflare",
-   "category": "cdn-network",
-   "title": "Cloudflare CEO on what's behind recent tech outages",
-   "first_reported": "2026-11-17",
-   "last_reported": "2026-11-18",
-   "articles": 3,
-   "evidence_pages": 0,
-   "outlets": 3,
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null,
-   "other_industry": false,
-   "ai_link": "none",
-   "ai_evidence": null,
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PM3BrcS0tSUMySzhlN3ZQWVROT0VDWWhNRE1DNjAzZjlNaDZKbzhOSmh1UFVZdG56TFRSVFpYV3RsQkR5T2U3RFE2ekwwLXhsTFN5MUc3WUl3VHVsc05udl9mMnM?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcFJKekUyRTBfNVQ1eVhseFZKTC1YR0tCQVRsMzN6ZnZkRWh5bUV4bGNDUmwxWlpEcVRBU1dkLXFTU0NtcXFmSm54c2YxTzZZZFNxWnNacFpRWTBQWGhvNF9kR1UtdWNqXy1XWXExTHlYNGo2YUF5Z0h1U2p6eFVodDlSLTlPS0hBSjNR?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSzNVNnhEeXhzQmZYRWF5WVRBYUZKMXZJUTIyZGdWNnkyQkFpSVp3ck1IdzNkS3pkNUtBZHFwRTNSVnhwdV8zejVEYUlyTlJhVEVlRS1RSWlORmJ5TklYcUtyV1RGN0Rxbm81WHBLeHFNSUVKcWNiN3VQUEp6bzFuQl9aVHFzdmZ1?oc=5"
-   ],
-   "service": "Cloudflare",
-   "kind": "news",
-   "severity": "reported",
-   "sources": [
-    "news"
-   ],
-   "started_at": "2026-11-17T00:00:00Z",
-   "resolved_at": null,
-   "time_precision": "day",
-   "ai_service_affected": false,
-   "life_impact": "work"
-  },
-  {
    "key": "news:Apple:2026-11-17",
    "brand": "Apple",
    "category": "consumer-app",
@@ -1019,6 +1093,39 @@
    "time_precision": "day",
    "ai_service_affected": false,
    "life_impact": "daily"
+  },
+  {
+   "key": "news:Cloudflare:2026-11-17",
+   "brand": "Cloudflare",
+   "category": "cdn-network",
+   "title": "Cloudflare CEO on what's behind recent tech outages",
+   "first_reported": "2026-11-17",
+   "last_reported": "2026-11-18",
+   "articles": 3,
+   "evidence_pages": 0,
+   "outlets": 3,
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "other_industry": false,
+   "ai_link": "none",
+   "ai_evidence": null,
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PM3BrcS0tSUMySzhlN3ZQWVROT0VDWWhNRE1DNjAzZjlNaDZKbzhOSmh1UFVZdG56TFRSVFpYV3RsQkR5T2U3RFE2ekwwLXhsTFN5MUc3WUl3VHVsc05udl9mMnM?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcFJKekUyRTBfNVQ1eVhseFZKTC1YR0tCQVRsMzN6ZnZkRWh5bUV4bGNDUmwxWlpEcVRBU1dkLXFTU0NtcXFmSm54c2YxTzZZZFNxWnNacFpRWTBQWGhvNF9kR1UtdWNqXy1XWXExTHlYNGo2YUF5Z0h1U2p6eFVodDlSLTlPS0hBSjNR?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSzNVNnhEeXhzQmZYRWF5WVRBYUZKMXZJUTIyZGdWNnkyQkFpSVp3ck1IdzNkS3pkNUtBZHFwRTNSVnhwdV8zejVEYUlyTlJhVEVlRS1RSWlORmJ5TklYcUtyV1RGN0Rxbm81WHBLeHFNSUVKcWNiN3VQUEp6bzFuQl9aVHFzdmZ1?oc=5"
+   ],
+   "service": "Cloudflare",
+   "kind": "news",
+   "severity": "reported",
+   "sources": [
+    "news"
+   ],
+   "started_at": "2026-11-17T00:00:00Z",
+   "resolved_at": null,
+   "time_precision": "day",
+   "ai_service_affected": false,
+   "life_impact": "work"
   },
   {
    "key": "news:Gmail:2026-11-17",
@@ -1378,7 +1485,7 @@
     "manual",
     "news"
    ],
-   "articles": 451,
+   "articles": 483,
    "first_reported": "2026-11-12",
    "last_reported": "2026-11-14",
    "other_industry": true,
@@ -6191,6 +6298,38 @@
    "life_impact": "daily"
   },
   {
+   "key": "news:Apple:2026-07-24",
+   "brand": "Apple",
+   "category": "consumer-app",
+   "title": "AWS Outage Disrupts DoorDash, Reddit, Hulu and Apple Pay as Major Websites Go Down",
+   "first_reported": "2026-07-24",
+   "last_reported": "2026-07-26",
+   "articles": 2,
+   "evidence_pages": 1,
+   "outlets": 2,
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "other_industry": false,
+   "ai_link": "none",
+   "ai_evidence": null,
+   "urls": [
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTUdUZlhQRlNaVGs1OHJkTmFORHdtVmNjOHluNDdLSGlhLTVwc3VDazFpSjdzSnV6cjVyR3U2WXhoTHlTX19KNVdzbkpzZXMxeGgzc3VOaWpJQkNxV2w0QjdIaTdZbFhkTzRxU2hva0Y5Z0hRbGU1bWhyY2xmTm5jV0tKb2hpSGZEclhLdmRwdjh3NDZFbW14ZVZGcUZaLXBjVUxSOVZzUE9LcDJZVkE?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT1NHWjFXa0I1WGM1UzJnTnJJSlBtaVdSYVpmMk9sbzlSRThReTFKNFVjYnIxSHd5cVZJUXMzSlo2a1BWZDNkTjFYM0lhMnVJbEdlVFl6OGtrcGdGM3pJY0ZER21sV1dLXzdpNVRrYnl6YXBjM01GelRkTzVJamp4RkJsTUFsWDhNblhrNW85MUVPS2ozNkd3UHBHSlIybDdscDZHcjBvUDFHQTFNdU9OTkM4ckhZdEo2N0VoNkRWc0dkbWs?oc=5"
+   ],
+   "service": "Apple",
+   "kind": "news",
+   "severity": "reported",
+   "sources": [
+    "news"
+   ],
+   "started_at": "2026-07-24T00:00:00Z",
+   "resolved_at": null,
+   "time_precision": "day",
+   "ai_service_affected": false,
+   "life_impact": "daily"
+  },
+  {
    "key": "news:AWS:2026-07-24",
    "brand": "AWS",
    "category": "cloud",
@@ -6223,38 +6362,6 @@
    "time_precision": "day",
    "ai_service_affected": false,
    "life_impact": "work"
-  },
-  {
-   "key": "news:Apple:2026-07-24",
-   "brand": "Apple",
-   "category": "consumer-app",
-   "title": "AWS Outage Disrupts DoorDash, Reddit, Hulu and Apple Pay as Major Websites Go Down",
-   "first_reported": "2026-07-24",
-   "last_reported": "2026-07-26",
-   "articles": 2,
-   "evidence_pages": 1,
-   "outlets": 2,
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null,
-   "other_industry": false,
-   "ai_link": "none",
-   "ai_evidence": null,
-   "urls": [
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTUdUZlhQRlNaVGs1OHJkTmFORHdtVmNjOHluNDdLSGlhLTVwc3VDazFpSjdzSnV6cjVyR3U2WXhoTHlTX19KNVdzbkpzZXMxeGgzc3VOaWpJQkNxV2w0QjdIaTdZbFhkTzRxU2hva0Y5Z0hRbGU1bWhyY2xmTm5jV0tKb2hpSGZEclhLdmRwdjh3NDZFbW14ZVZGcUZaLXBjVUxSOVZzUE9LcDJZVkE?oc=5",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT1NHWjFXa0I1WGM1UzJnTnJJSlBtaVdSYVpmMk9sbzlSRThReTFKNFVjYnIxSHd5cVZJUXMzSlo2a1BWZDNkTjFYM0lhMnVJbEdlVFl6OGtrcGdGM3pJY0ZER21sV1dLXzdpNVRrYnl6YXBjM01GelRkTzVJamp4RkJsTUFsWDhNblhrNW85MUVPS2ozNkd3UHBHSlIybDdscDZHcjBvUDFHQTFNdU9OTkM4ckhZdEo2N0VoNkRWc0dkbWs?oc=5"
-   ],
-   "service": "Apple",
-   "kind": "news",
-   "severity": "reported",
-   "sources": [
-    "news"
-   ],
-   "started_at": "2026-07-24T00:00:00Z",
-   "resolved_at": null,
-   "time_precision": "day",
-   "ai_service_affected": false,
-   "life_impact": "daily"
   },
   {
    "key": "news:PlayStation:2026-07-24",

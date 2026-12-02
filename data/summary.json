@@ -1,19 +1,19 @@
 {
  "window_days": 90,
  "min_severity": "major",
- "total": 78,
- "per_week_avg": 6.07,
+ "total": 79,
+ "per_week_avg": 6.14,
  "by_service": [
   [
    "GitHub",
-   22
-  ],
-  [
-   "Discord",
-   10
+   23
   ],
   [
    "Box",
+   9
+  ],
+  [
+   "Discord",
    9
   ],
   [
@@ -21,12 +21,12 @@
    7
   ],
   [
-   "Notion",
+   "Cloudflare",
    5
   ],
   [
-   "Cloudflare",
-   4
+   "Notion",
+   5
   ],
   [
    "Dropbox",
@@ -80,11 +80,11 @@
   ],
   [
    "developer",
-   24
+   25
   ],
   [
    "consumer-app",
-   10
+   9
   ],
   [
    "cloud",
@@ -92,7 +92,7 @@
   ],
   [
    "cdn-network",
-   4
+   5
   ],
   [
    "bank",
@@ -110,7 +110,7 @@
  "by_week": [
   [
    "2026-W36",
-   2
+   1
   ],
   [
    "2026-W37",
@@ -162,7 +162,7 @@
   ],
   [
    "2026-W49",
-   1
+   3
   ]
  ],
  "by_cause": [
@@ -175,12 +175,12 @@
    27
   ],
   [
-   "capacity-overload",
+   "network",
    3
   ],
   [
-   "network",
-   2
+   "capacity-overload",
+   3
   ],
   [
    "config-change",
@@ -191,11 +191,11 @@
    2
   ]
  ],
- "cause_known_pct": 46.2,
+ "cause_known_pct": 46.8,
  "by_weekday": [
   [
    "Wed",
-   21
+   20
   ],
   [
    "Mon",
@@ -207,7 +207,7 @@
   ],
   [
    "Tue",
-   12
+   14
   ],
   [
    "Thu",
@@ -223,9 +223,9 @@
   ]
  ],
  "median_duration_min": {
-  "Coinbase": 1152,
   "Cloudflare": 133,
   "GitHub": 67,
+  "Coinbase": 1152,
   "Vercel": 81,
   "Shopify": 53,
   "Dropbox": 59,
