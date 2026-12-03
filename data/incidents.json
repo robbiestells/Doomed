@@ -1,7 +1,262 @@
 {
- "generated_at": "2026-12-03T13:52:12Z",
- "count": 1159,
+ "generated_at": "2026-12-03T19:35:51Z",
+ "count": 1166,
  "incidents": [
+  {
+   "key": "cloudflare:ocom6bohjq7l",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Network Performance Issues in Dallas and Amsterdam",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-03T18:25:29Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Amsterdam, Netherlands - (AMS)",
+    "Dallas, United States - (DFW)"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-03T18:25:29Z",
+     "status": "identified",
+     "body": "Cloudflare has identified issues with network performance in Dallas and Amsterdam region. We are working to mitigate this problem. More updates to follow shortly."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/ocom6bohjq7l",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:ynhhctd2h83b",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio Phone Numbers to Africell Angola",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-03T18:19:47Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Middle East & Africa"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-03T19:26:45Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio Phone Numbers to Africell network subscribers in Angola. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-03T18:19:47Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio Alphanumeric Sender Type to Africell network subscribers in Angola. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/q91gtmbf96rt",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:gxbmpdd7hg6q",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio Phone Numbers to Lebara Germany",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-03T18:14:48Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-03T19:22:21Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio Phone Numbers to Lebara network subscribers in Germany. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-03T18:14:48Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio Phone Numbers to Lebara network subscribers in Germany. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/8lzqflgz0vgm",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:fgdrpf1bnjh1",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio Phone Numbers to Lebara United Kingdom",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-03T16:55:14Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-03T18:14:42Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio Phone Numbers to Lebara network subscribers in the United Kingdom. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-03T17:14:16Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio Phone Numbers to Lebara network subscribers in the United Kingdom. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-03T16:55:14Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio Phone Numbers to Lebara network subscribers in the United Kingdom. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/75v7w67ks461",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:4dc3f6gcrsbt",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in France",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-03T16:01:27Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-03T19:26:32Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple networks in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-03T17:26:05Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple networks in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-03T16:25:33Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple networks in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-03T16:01:27Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Long Codes to Free Mobile network subscribers in France. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/ygwpgqbh92sw",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:2hsyny07kd5g",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Telefonica Colombia",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-03T14:34:48Z",
+   "resolved_at": "2026-12-03T17:42:30Z",
+   "duration_min": 187,
+   "components": [
+    "SMS, Latin America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-03T17:42:30Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Telefonica network subscribers in Colombia is operating normally."
+    },
+    {
+     "at": "2026-12-03T15:40:54Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Telefonica network subscribers in Colombia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-03T14:39:25Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Telefonica network subscribers in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-03T14:34:48Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Telefonica network subscribers in Colombia. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/y4t028zdbpr4",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "zoom:84spswllgdxr",
+   "source": "zoom",
+   "service": "Zoom",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Service Degradation Affecting Zoom Phone Inbound and Outbound Calls in Colombia region",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-03T14:06:39Z",
+   "resolved_at": "2026-12-03T15:47:34Z",
+   "duration_min": 100,
+   "components": [
+    "Calling (Inbound/Outbound)"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-03T15:47:34Z",
+     "status": "resolved",
+     "body": "This incident has been resolved and the affected services have been restored."
+    },
+    {
+     "at": "2026-12-03T14:29:43Z",
+     "status": "monitoring",
+     "body": "The issue affecting Zoom Phone inbound and outbound calls in Colombia region has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments."
+    },
+    {
+     "at": "2026-12-03T14:25:59Z",
+     "status": "identified",
+     "body": "We have successfully identified the root cause affecting Zoom Phone inbound and outbound calls in Colombia region.\n\nOur team is actively working with our underlying carrier on a resolution, we will keep you informed with timely updates as progress is made.\n \nThank you for your patience."
+    },
+    {
+     "at": "2026-12-03T14:06:39Z",
+     "status": "investigating",
+     "body": "We are currently investigating a service degradation affecting Zoom phone inbound and outbound calls in Colombia region.\n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
+    }
+   ],
+   "url": "https://stspg.io/1p78yn3v4n4q",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:18j2zrfpxpvm",
    "source": "twilio",
@@ -18,6 +273,16 @@
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-03T16:51:46Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Guatemala. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-03T14:46:10Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Guatemala. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-03T13:41:46Z",
      "status": "investigating",
@@ -45,6 +310,16 @@
     "PSTN"
    ],
    "updates": [
+    {
+     "at": "2026-12-03T16:27:33Z",
+     "status": "identified",
+     "body": "Our engineers have identified an issue causing some emergency calls with a registered emergency address in the US and Canada to be routed to an Emergency Call Center (ECC) rather than the local Public Safety Answering Point (PSAP). Our team is actively working to deploy a fix for this disruption. We expect to provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-03T14:27:21Z",
+     "status": "identified",
+     "body": "Our engineers have identified an issue causing some emergency calls with a registered emergency address in the US and Canada to be routed to an Emergency Call Center (ECC) rather than the local Public Safety Answering Point (PSAP). Our team is actively working to deploy a fix for this disruption. We expect to provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-03T13:26:44Z",
      "status": "identified",
@@ -211,31 +486,6 @@
     }
    ],
    "url": "https://stspg.io/k424fs40znsz",
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null
-  },
-  {
-   "key": "vercel:qmwv4z7cdkq8",
-   "source": "vercel",
-   "service": "Vercel",
-   "category": "cloud",
-   "kind": "feed",
-   "title": "Elevated errors purchasing .app and .dev domains",
-   "severity": "none",
-   "status": "resolved",
-   "started_at": "2026-12-03T10:59:04Z",
-   "resolved_at": "2026-12-01T19:00:00Z",
-   "duration_min": -2399,
-   "components": [],
-   "updates": [
-    {
-     "at": "2026-12-01T19:00:00Z",
-     "status": "resolved",
-     "body": "Between December 1st, 19:00 UTC and December 2nd, 05:00 UTC, customers may have experienced failed purchases of .app and .dev domains. This issue has been resolved. Customers can retry any domain purchases that failed during this time."
-    }
-   ],
-   "url": "https://stspg.io/0ml4wy8vyppr",
    "cause": "unknown",
    "cause_basis": null,
    "cause_evidence": null
@@ -424,14 +674,19 @@
    "kind": "feed",
    "title": "Network Performance Issues in Dallas\u2013Fort Worth",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-02T18:57:36Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-03T19:11:51Z",
+   "duration_min": 1454,
    "components": [
     "Network"
    ],
    "updates": [
+    {
+     "at": "2026-12-03T19:11:51Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
     {
      "at": "2026-12-02T19:48:04Z",
      "status": "monitoring",
@@ -1340,6 +1595,31 @@
    "cause_evidence": null
   },
   {
+   "key": "vercel:qmwv4z7cdkq8",
+   "source": "vercel",
+   "service": "Vercel",
+   "category": "cloud",
+   "kind": "feed",
+   "title": "Elevated errors purchasing .app, .dev and .com domains",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-01T19:00:00Z",
+   "resolved_at": "2026-12-01T19:00:00Z",
+   "duration_min": 0,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-01T19:00:00Z",
+     "status": "resolved",
+     "body": "Between December 1st, 19:00 UTC and December 2nd, 05:00 UTC, customers may have experienced failed purchases of .app, .dev and .com domains. This issue has been resolved. Customers can retry any domain purchases that failed during this time."
+    }
+   ],
+   "url": "https://stspg.io/0ml4wy8vyppr",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
    "key": "github:6j7gctcffjyj",
    "source": "github",
    "service": "GitHub",
@@ -1906,8 +2186,8 @@
    "resolved_at": "2026-11-30T23:47:49Z",
    "duration_min": 16,
    "components": [
-    "Dashboard",
     "Workers",
+    "Dashboard",
     "API"
    ],
    "updates": [
@@ -2813,7 +3093,7 @@
     {
      "at": "2026-11-29T03:48:17Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On November 29, 2026, between 03:01 UTC and 03:32 UTC, GitHub Actions was degraded. During this time, 5% of workflow runs failed to start within 5 minutes and 2% of workflow runs failed with an infrastructure error. <br /><br />A node within one of our Redis clusters responsible for orchestrating workflow runs became unresponsive, causing failures to in-flight workflow runs. Recovery began after failing over the node, which allowed workflow runs to resume around 3:32 UTC. We are working with our service provider to investigate what caused this node to become unresponsive and identify how to prevent this failure scenario from reoccurring.  <br /><br />We are working on long term improvements to move data required for in-flight workflow runs to more durable storage to improve our resiliency and speed to failover when a cache node becomes unavailable."
     },
     {
      "at": "2026-11-29T03:42:13Z",
