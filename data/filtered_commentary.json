@@ -401,8 +401,32 @@
    "matched": "How to "
   }
  ],
- "evidence_only_count": 104,
+ "evidence_only_count": 109,
  "evidence_only": [
+  {
+   "published": "2026-12-03",
+   "title": "Is Delta down today? A brief IT outage delayed early flights Thursday, and Delta says systems are restored",
+   "outlet": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeUV6VE9lcGk3QVBPT1lQY3YzQ1pZSVcxQWV3X3p5YWZHMHViNHNVRTQwdXB0b1J1QTRHU01kcV9UUjdYeG1SVEVBQXBsVGtRbE5DRXJHWnc5ZkUtVWNMeURPb1hKV2piSm95RnhBLWJmaUxHbWlhYzFyWUZQeGZLNHNSOFhYR2JtQ0JVV0lkekhwNkZCRFNvaTYwZ0E4RW80WlZTRTRXODFvQU1BWHNmaQ?oc=5",
+   "matched": "down today?",
+   "brand": "Delta"
+  },
+  {
+   "published": "2026-12-02",
+   "title": "Wells Fargo Outage Today: Is Wells Fargo Down in the US? Users Report Online Banking, Mobile App Login, Account Balance, Payment and Transaction Issues | Check Latest Downdetector Status",
+   "outlet": "The Sunday Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNRmxSdEpQUFF2MTJzRkx6OGF2bnlaSkNMUDZyRkNhTzgzLWVPVVRFZWo4X2VrSkVmRXJNVHM2SEJOb0VrSDZkbHlZWkJqNTNmZjBxRGlOU1hTNmd0My04b1BkTUd4RWRHYm5kblNzTmtpRU5Pd2JZLUNRQ0ZIOWlCMmM2U0JNbDVPT2huZmJ1ZG1QNGhSS0IyWkNQYUxwcXpPV2RET1Y1cWFqdmJrWjI2WnUtOVNvdkxrZ3h3SWtXeVZBaVczeTdibnhMdUxSQXlqNFJvYVNFYjRlX2Z4WUowUVMwdUlUZVBwU1NEVzVQanpUcjhzcndfbFJDcXJBXzVuWUhQbEdfUURWTXVFTmhqX01WQ2pVTDBSQU5CNGRQMjFkWldiQmxoOUNSR0NabkFtZHhuYkUxdjZFbTc0aW1EYWRrbE9aS2x0Wi1R0gHQAkFVX3lxTE9SbFV0b0dsa2RMcjRrNkstUUY2V05IdFlFTDZNNlFaYXBKZFhtM2RDVDRIeGtqbDNrQXFlU01DOG43ZmtlWW0wVjgweWd3R2p4Ty1UYTcwN3I1RE9xMVhrYXdqRWpUV0dCRkdIOTFkUW15WVVEdkFvY3YyX0NHM0Y0YUpLdFZxRUlhM0hqaE90MXdMM0RveWZhcUtkVEZIQV9EWU9DcXUyR2hqUjNhdF9NbTMxb0VIaU9EMmlOV0F5WjFSYUNRQ1JIQ1UxQkp5Nm03RXpLMHd5QTJQa0dyOEF4WnR5VXBLdWhyMlBYSkZ5VmQ0bHNpdk0zR0d6M0hLREFNVlpMN3pQc1N6NDRBcXd5MGxZLVlqM1RkRURSZHRPME84R3ktRnJFR043dnNSNWh0bU1MUDVGZ0pwcXhVNWE3THVZUHdTWVlyeHpsVWwzLQ?oc=5",
+   "matched": "Outage Today:",
+   "brand": "Wells Fargo"
+  },
+  {
+   "published": "2026-12-02",
+   "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Sending, Receiving, Login, Inbox Loading and Microsoft 365 Issues | Check Latest Downdetector Status",
+   "outlet": "The Sunday Guardian",
+   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPSGFiZGtVX1kxeW4tRV9ZVW1WQXpJOXhwR2trTWktTURVX2ppM09CaVZKSGYzWkx1R1d3eDdsQkhJU2xSSGt1MGRXY1ZKUHhUenB6aVoyZ1RxbmQ1T21TZVN0YmdEMU9JcnBNN09rbEVNUWttbzY4SDJycFNRVl9PYUNHeE10VWUydUtHTGhiLXZrZWQyekxFVFk2VHljWjVod19PcDZRZkxkLXN1b2JmUHMzbDRSUnhrTXZmaXh2U1dHMGxkWkhWLUx4SS1tRG95Z2FrcHFiVVN4ZFlPSDVRc3BWdFZqaUszTXJIQXpPN2lxNlpPV0hsR01jeGt4Mko1TFBRRVhObEpfUmRLZ0JWR3UtLVJyejlBUkxNX0FJTlU1TVdWNHljRDVnTUQ4TTJ5QmQ5QUZvbGFMdk84Ulc4blIzbW0zUdIBxgJBVV95cUxPSGFiZGtVX1kxeW4tRV9ZVW1WQXpJOXhwR2trTWktTURVX2ppM09CaVZKSGYzWkx1R1d3eDdsQkhJU2xSSGt1MGRXY1ZKUHhUenB6aVoyZ1RxbmQ1T21TZVN0YmdEMU9JcnBNN09rbEVNUWttbzY4SDJycFNRVl9PYUNHeE10VWUydUtHTGhiLXZrZWQyekxFVFk2VHljWjVod19PcDZRZkxkLXN1b2JmUHMzbDRSUnhrTXZmaXh2U1dHMGxkWkhWLUx4SS1tRG95Z2FrcHFiVVN4ZFlPSDVRc3BWdFZqaUszTXJIQXpPN2lxNlpPV0hsR01jeGt4Mko1TFBRRVhObEpfUmRLZ0JWR3UtLVJyejlBUkxNX0FJTlU1TVdWNHljRDVnTUQ4TTJ5QmQ5QUZvbGFMdk84Ulc4blIzbW0zUQ?oc=5",
+   "matched": "Outage Today:",
+   "brand": "Microsoft"
+  },
   {
    "published": "2026-12-01",
    "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Delivery, Login, Inbox Loading, Sending and Receiving Messages and Calendar Issues | Check Latest Downdetector Status",
@@ -413,9 +437,25 @@
   },
   {
    "published": "2026-12-01",
+   "title": "Microsoft Outlook Outage Today: Is Outlook Down in the US? Users Report Email Delivery, Login, Inbox Loading, Sending and Receiving Messages and Calendar Issues | Check Latest Downdetector Status",
+   "outlet": "The Sunday Guardian",
+   "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQR0hoU1FrSEplbmtQWmtBWk1RMTZpTVQxQk15ckVOSThBQUtFdVE2Y2tTZ0N2V3lOd1NyQVl6U0k5QXBsSkRrNktJZ3ZyZDdTQWt0azVwcjZZOURSS294Q0tOcmlUS19RbFlfX3lWNU5JbGNUMGwyM2kzNEhuWjdNZk1LS0hkMEdSeUdISHZ5Z0dNYmxaSFp1S2JuUHZ2ZngyOFNRRC1uRHZyMDVmbGVMTXJYdzFHbzdzZk9EXzlXZFFvNVhtbkFHbEVLS0pkZ3FIRG9HWVY4NnBXenJGSkJqQ3EwbV8wN1NiZHJOTVFmV3gybzRFRzJFbXc2SC10MzZiZ0ZsbFNiS1hId1lOZDNJRGVXSE85M0lzOWl1ZVZFR1ZfUWM2Yi1DWHdxRE1KakZrdE1tUWI2T2M1ckV0d0lYRHJHaHd3Zmdyc19LdTFONThENm1LVmY40gHcAkFVX3lxTE9lZTJMSjNIVkNDSHlGUi1ZMnJpa0tLdjZyT3ptT1JXeFpvWUNEVnc4UTBRSDVPWjVhNUhqaVBFOTdsQ1NfOUM0RmVUZnRXbTdJZ3dhR01ESFhFMmliSGNMTk5SUnJNa2JXcnV0WUlyeFlRU2ZiYXZ3VnZtRnpBZUJjVmplRGo2cjI4S1JuSG81aXJ6bmZzY3pOMHN6MGd3UWFaR1kwdG9ZUXY3b3E5SFlzcmJrRF9fT29qNlF4N0d6cU12NFN5cDc5b0Zkel9wU3VUc3I0VklXV2FvRXBGVl9qWm5yVWoxVEs0MlNVUnEtLTN0SFcxY2luS2J4TGFZcThZSE5uSUR3a2lrQ1Q5V2tKV0tEWWlEQ2s1WGlNSFJUZWlVVjYyYXgzU1B6bXlOSjJ6UHZkbFdUMTU1LUFTYm1vaTZqNUV3T1lLQ0FoS0w3NHFBOVVFZTk5eGZyaA?oc=5",
+   "matched": "Outage Today:",
+   "brand": "Microsoft"
+  },
+  {
+   "published": "2026-12-01",
    "title": "Microsoft 365 Outage Today: Is Microsoft 365 Down in the US? Users Report Outlook, Word, Excel, PowerPoint, Teams, OneDrive and SharePoint Issues | Check Latest Downdetector Status",
    "outlet": "The Sunday Guardian",
    "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPZEVFNHBWQTNJTTliTVEySlhQMmhqaXhHYWc2SE9xUmlIeTB1VWNQZkZQaW5PMjV1U2Z6dVFLeHlDV2t1Y3JrSXJMSE80Zjl5aHVaelMxb2o5cW1EWXlFMl9mMHRWX0pvYkdMRGhUNWZ2a0FwT2dWU0ZpR3NnQVo4eVdaNHB0cUd5cVFPUnFuamhqSGhvaFVWdXVoQk1FNW4wUVlOZ2F4Y0xFbDZiMVFCcnJLWlNsbEZCT2oyVUl6ZnJwSDFvU2xHZHZBbGk3SGdLeGNRZnZVcndZRG9CaWxieVVkSTJjakZyNUlXRUFvTGQ0ZC1CbkpSdThxaHBpeGN4bXdNclo1YTZScXhXVXBBMk1WRUpFN1R1cUtpSUxBdEttNTF2MDVQU1JYUWFUQW5mY2FLQ0MydWFmNUZ2b1o3TzJyUjdQZ9IBxgJBVV95cUxPZEVFNHBWQTNJTTliTVEySlhQMmhqaXhHYWc2SE9xUmlIeTB1VWNQZkZQaW5PMjV1U2Z6dVFLeHlDV2t1Y3JrSXJMSE80Zjl5aHVaelMxb2o5cW1EWXlFMl9mMHRWX0pvYkdMRGhUNWZ2a0FwT2dWU0ZpR3NnQVo4eVdaNHB0cUd5cVFPUnFuamhqSGhvaFVWdXVoQk1FNW4wUVlOZ2F4Y0xFbDZiMVFCcnJLWlNsbEZCT2oyVUl6ZnJwSDFvU2xHZHZBbGk3SGdLeGNRZnZVcndZRG9CaWxieVVkSTJjakZyNUlXRUFvTGQ0ZC1CbkpSdThxaHBpeGN4bXdNclo1YTZScXhXVXBBMk1WRUpFN1R1cUtpSUxBdEttNTF2MDVQU1JYUWFUQW5mY2FLQ0MydWFmNUZ2b1o3TzJyUjdQZw?oc=5",
+   "matched": "Outage Today:",
+   "brand": "Microsoft"
+  },
+  {
+   "published": "2026-12-01",
+   "title": "Microsoft 365 Outage Today: Is Microsoft 365 Down in the US? Users Report Outlook, Word, Excel, PowerPoint, Teams, OneDrive and SharePoint Issues | Check Latest Downdetector Status",
+   "outlet": "The Sunday Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPSEJFM2RCcUtmclVqeFZGa2hPUUJiaUNBOG82ZlVkZ3czaXoxN1VjVmZqUUh3bkp4Q0d4TVJsRUxIZ3RnN2tmcllHRm8xcUdFLVh5T2VicjhndmNZY3J1MEx0Y19XaEZLNFNSNXhWcDlCSTV4by1KcFBablN0M2x4N1c1MkpaMjZ4RU1TY29vWjZ6bF9sY2xTaWk2b2VTa1BXV0RCdGxQaGhaZ296NmFrOTdkRTNTS0dTa2JVbGFyaDZTb1ZwWFpiLTJRbk4yRmItOHFyQWlIcVdYbE5IRFZodGp0elBzdF9OM1VWOHBXdjhFTVhNNF9NOGhfNXliQzR6TFlEbG1ZaXNydnZ0Q2VwMXpMZy1jaGZmSC0tSzZqdGFVcnRYN09oMWtuYlVyTmFuMUV0QlFzZ0RoZ0QzalY2b9IBxgJBVV95cUxPZEVFNHBWQTNJTTliTVEySlhQMmhqaXhHYWc2SE9xUmlIeTB1VWNQZkZQaW5PMjV1U2Z6dVFLeHlDV2t1Y3JrSXJMSE80Zjl5aHVaelMxb2o5cW1EWXlFMl9mMHRWX0pvYkdMRGhUNWZ2a0FwT2dWU0ZpR3NnQVo4eVdaNHB0cUd5cVFPUnFuamhqSGhvaFVWdXVoQk1FNW4wUVlOZ2F4Y0xFbDZiMVFCcnJLWlNsbEZCT2oyVUl6ZnJwSDFvU2xHZHZBbGk3SGdLeGNRZnZVcndZRG9CaWxieVVkSTJjakZyNUlXRUFvTGQ0ZC1CbkpSdThxaHBpeGN4bXdNclo1YTZScXhXVXBBMk1WRUpFN1R1cUtpSUxBdEttNTF2MDVQU1JYUWFUQW5mY2FLQ0MydWFmNUZ2b1o3TzJyUjdQZw?oc=5",
    "matched": "Outage Today:",
    "brand": "Microsoft"
   },

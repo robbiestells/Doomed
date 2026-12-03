@@ -1,7 +1,153 @@
 {
- "generated_at": "2026-12-02T17:31:21Z",
- "count": 295,
+ "generated_at": "2026-12-03T13:52:16Z",
+ "count": 300,
  "events": [
+  {
+   "key": "github:1hp0szvgfvx1",
+   "source": "github",
+   "service": "GitHub",
+   "category": "developer",
+   "kind": "feed",
+   "title": "Disruption with some GitHub services",
+   "severity": "critical",
+   "status": "resolved",
+   "started_at": "2026-12-03T11:29:40Z",
+   "resolved_at": "2026-12-03T11:57:58Z",
+   "duration_min": 28,
+   "components": [
+    "Copilot AI Model Providers"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-03T11:57:58Z",
+     "status": "resolved",
+     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+    },
+    {
+     "at": "2026-12-03T11:56:03Z",
+     "status": "monitoring",
+     "body": "The degradation affecting Copilot AI Model Providers has been mitigated. We are monitoring to ensure stability."
+    },
+    {
+     "at": "2026-12-03T11:53:53Z",
+     "status": "investigating",
+     "body": "Error rates affecting MAI Code 2 have declined significantly and are now near normal. We\u2019re continuing to monitor for sustained recovery."
+    },
+    {
+     "at": "2026-12-03T11:49:50Z",
+     "status": "investigating",
+     "body": "Copilot AI Model Providers is experiencing degraded performance. We are continuing to investigate."
+    },
+    {
+     "at": "2026-12-03T11:43:11Z",
+     "status": "investigating",
+     "body": "Copilot AI Model Providers is experiencing degraded availability. We are continuing to investigate."
+    },
+    {
+     "at": "2026-12-03T11:39:20Z",
+     "status": "investigating",
+     "body": "We are investigating elevated error rates affecting GitHub Copilot requests using the MAI Code 2 model. Initial findings suggest that high volumes of uncached input tokens are contributing to capacity constraints and request failures. Our engineering team is actively working on mitigations to reduce the impact and restore service reliability. We will provide further updates as our investigation progresses."
+    },
+    {
+     "at": "2026-12-03T11:29:40Z",
+     "status": "investigating",
+     "body": "We are investigating reports of degraded availability for Copilot AI Model Providers"
+    }
+   ],
+   "url": "https://stspg.io/44r0zc0cdyxh",
+   "cause": "capacity-overload",
+   "cause_basis": "provider",
+   "cause_evidence": "...umes of uncached input tokens are contributing to capacity constraints and request failures. Our engineering...",
+   "brand": "GitHub",
+   "sources": [
+    "status-page"
+   ],
+   "articles": 0,
+   "first_reported": "2026-12-03",
+   "last_reported": "2026-12-03",
+   "ai_link": "none",
+   "ai_evidence": null,
+   "ai_service_affected": true,
+   "life_impact": "work"
+  },
+  {
+   "key": "dropbox:kt1s6jh7c03p",
+   "source": "dropbox",
+   "service": "Dropbox",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Replay is not working as expected for some users",
+   "severity": "critical",
+   "status": "resolved",
+   "started_at": "2026-12-03T11:08:56Z",
+   "resolved_at": "2026-12-03T12:02:50Z",
+   "duration_min": 53,
+   "components": [
+    "Replay"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-03T12:02:50Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-03T11:08:56Z",
+     "status": "investigating",
+     "body": "We are currently investigating this issue."
+    }
+   ],
+   "url": "https://stspg.io/k424fs40znsz",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "brand": null,
+   "sources": [
+    "status-page"
+   ],
+   "articles": 0,
+   "first_reported": "2026-12-03",
+   "last_reported": "2026-12-03",
+   "ai_link": "none",
+   "ai_evidence": null,
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
+  {
+   "key": "news:Delta:2026-12-03",
+   "brand": "Delta",
+   "category": "transport",
+   "title": "Delta Air Lines flights grounded again nationwide after technical outage",
+   "first_reported": "2026-12-03",
+   "last_reported": "2026-12-03",
+   "articles": 8,
+   "evidence_pages": 1,
+   "outlets": 7,
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "other_industry": true,
+   "ai_link": "none",
+   "ai_evidence": null,
+   "urls": [
+    "https://news.google.com/rss/articles/CBMimwJBVV95cUxNdUNOOFdWSnp3dW5ualF3S05Fak5GNm1YY2YyYUFsRzRRcElfMGcxOGhZTm4wTXhmQTVoQ01KazVudGF4UHhoOWRNUlBUc1VpLWJKYS1GQm1qSEs4ZVNyblMtazQ0WktvRW5aQkIxbDh0SlF1SG9hUnVYSEZ6UHdKLXJFTHBid0VocE9pMzdMNEZNNUVnM1R6dmFUTmNLczd6VzJ4R29VTElUendZRTNQSFg3QVFHWjQ5NGtQbkxveGViNzlLOVh0QXJNVmc2OXRqVkdmS1ZJUnFuMjVEZmNkRmhkQ3Bval9EOUtkaG1ZRE9RVnZNYXoycXhTc1NtWVZVLXJoOFU4NV9XZS1vdzhUX2RtWi1xaDVOMUVJ0gGgAkFVX3lxTE5ld1dKQi1lQ2VBYWNnaU5pMWVsbW92Qk82ODFrbU55VDlENHNQVlBJT25qR3VvWEQ2cExab3M5dWFMaWR3VWM2VDJISEJ6VHFibXc2WFVzUkdoZmEzT2lna3ZTSFhPcDN6d3BBV2x6ZUdRM19RSEJKZnpGcnd3UHRYY3FUMklrVVRzdXR0OERJWUlUWXNNMnpxMjZ3QmRFSkxVclRGX0tkMzZMWHZaUjFYVjdLY003Z3RvSHRuWHM3YXNsc0wwTEQzSDAzZEFfa1J1N1JSZi1hV3cySzBERlJseTRiRWRwMy1odGhoWlpQUVJkRUpQQXNxenZEV2ZQZXhVSHFXRFBqSXYtd1NXYXczU19kZlV2ZkwtNXhIX3dEYQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbll5WnB5V0dzM0pGRVU1azBDamRjVmlyNlhUZmFxRjdNbzZmREhURFc4c0lJeXprWWdVdXd1Q2htT1VrZDVGUUJFQm5SWGhJWlF1VHhEZUZGOHhXV3I4eTZTWUhkV05GdllKaS0wTTRRQk1rOElRZ2gyUkVRenoyNnluUzE3amVlYWxVRmhmZw?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbFBEbFlSR29tQ094VEpBc2V2MjJtQWZELUN5UGxEb3N2dmFTRV8yWXhUU3B5RmFFTGxUaVVHdElDWVV2c0tMTzYyZmRldlFuR1BhbU12Ul9LRHBMY01QOU10NVNQMUZDRE9MUml4WEdpbGRpaG0yV1lvQzBQS0hxdTNFWWdmS2lEb09ESkRCM0xocVZvQnF3Smx3QdIBrwFBVV95cUxNdnc2RjBPUmhhblRsdU1HdlFFelRlQ3ZvMi1LNHJWeTdQNFZvVVVvYklGbUdRbWlhLTZxRUNwbGxzamVmT2NjNjM0bWY5X01INFU5WHo5Q2RhLUJpQ1RRdURLejhpTUNyYVFzYVNYekZ2ZjRiQVRJOFcxbld1TlduR3kxdzk1RHVPLUVrSThGMDNMYVN0TURLd3ZmZ2JLVzM0c29YcXpLYjktMVFuc1I4?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdW9Zd3ZWdy1fTkRzamNsV3RQaDgtaTQ2M3B1b3ZtRG96aWM5anFBV3ZCZzlVaDVPaHF0dlNuNjY3V2xrTXU0d3NYZU40TGpmN0wwTTN0Z1JBREJzM0MtRWxLam0yVC1MNWtOc3dFa0dYNDNIdk5aZmJ4Z2JFTkVTUUlGU2l5RUdWdFVMcVM1ODFOVm90U283Y2oxb29feHVVZDBV?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQmNSZFJITlFKQ1l0VlhUTXB1SjRZamtwc05hU3Nkbm5Za3B1cEJQWGZhMWg4U1d2aEd5VFhFZ0xxVDVhWWVIMkZUMHdBa2dfZmdtTGZSVGVteDV3Wm1nSG1zQ282V1BoVVdmVEN3VzlSa1NCVXFkRms1ZU9iU2xFYUY3RUFVZ9IBiwFBVV95cUxNTVRtQXNnay1fYTU5SFY3XzBLcElNYlBxYXFiZUxLMzY0Y2JyRWRJRy01a0ZYX1hYbVA2SHJMSkRFenh0MmJ3ZFBrb3VDTExlZ2R5al9PYlJWTVZjWXJrY1FzX0RGdHl2T3lqUE1PZDY2Qmg1cElPR3lZYXEyQ0hmdEJoMF90OXFhNldF?oc=5"
+   ],
+   "service": "Delta",
+   "kind": "news",
+   "severity": "reported",
+   "sources": [
+    "news"
+   ],
+   "started_at": "2026-12-03T00:00:00Z",
+   "resolved_at": null,
+   "time_precision": "day",
+   "ai_service_affected": false,
+   "life_impact": "daily"
+  },
   {
    "key": "github:121bhnw0ptrb",
    "source": "github",
@@ -10,16 +156,72 @@
    "kind": "feed",
    "title": "Incident with Webhooks and Actions",
    "severity": "critical",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-02T16:26:01Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-02T20:51:24Z",
+   "duration_min": 265,
    "components": [
     "Webhooks",
     "Issues",
+    "Pull Requests",
     "Actions"
    ],
    "updates": [
+    {
+     "at": "2026-12-02T20:51:24Z",
+     "status": "resolved",
+     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+    },
+    {
+     "at": "2026-12-02T20:31:19Z",
+     "status": "investigating",
+     "body": "Notifications are now recovering and we are processing the backlog of delayed notifications. Other affected services, including GitHub Actions, have recovered. Some workflow-triggering events from earlier in the incident were not processed and may need to be repeated by pushing a new commit, updating the pull request, or re-running the workflow. We will provide another update within 30 minutes."
+    },
+    {
+     "at": "2026-12-02T19:52:27Z",
+     "status": "investigating",
+     "body": "GitHub Actions has fully recovered, and most other affected services are recovering. Notifications are still delayed, and we are gradually restoring notification processing. Some workflow-triggering events from earlier in the incident were not processed and may need to be repeated by pushing a new commit, updating the pull request, or re-running the workflow. We will provide another update within 30 minutes."
+    },
+    {
+     "at": "2026-12-02T19:25:31Z",
+     "status": "investigating",
+     "body": "Most affected services have recovered, including GitHub Actions, webhooks, code scanning, Issues, Projects, pull requests and dashboards. Notifications are still impacted and we are actively working on recovery. Some workflow-triggering events, including push and pull request events, were not processed during the incident and cannot be replayed automatically. Customers may need to repeat the triggering action by pushing a new commit, updating the pull request, or manually re-running the workflow where applicable. We will provide another update within 30 minutes."
+    },
+    {
+     "at": "2026-12-02T19:12:37Z",
+     "status": "monitoring",
+     "body": "The degradation affecting Actions, Issues and Pull Requests has been mitigated. We are monitoring to ensure stability."
+    },
+    {
+     "at": "2026-12-02T19:08:18Z",
+     "status": "investigating",
+     "body": "Webhooks is operating normally."
+    },
+    {
+     "at": "2026-12-02T18:48:04Z",
+     "status": "investigating",
+     "body": "Webhook deliveries have recovered. We are continuing to recover GitHub Actions and Notifications, and some lower-priority Actions processing remains temporarily paused to speed up recovery, so some workflow runs may be delayed. Issues, Projects, pull requests and dashboards may show delayed updates while background work catches up. We will provide another update within 30 minutes."
+    },
+    {
+     "at": "2026-12-02T18:23:31Z",
+     "status": "investigating",
+     "body": "We identified a cascading failure that caused delays across GitHub Actions, Notifications, webhooks, Issues, Projects, pull requests and Slack integration, and we have applied a mitigation. We are gradually allowing traffic back and are seeing recovery. Paused background work will be processed as service recovers, so some delays may continue while it catches up. We will share an estimated time to resolution as soon as we have one."
+    },
+    {
+     "at": "2026-12-02T18:13:04Z",
+     "status": "investigating",
+     "body": "We are adding capacity to address the underlying cause of delays affecting GitHub Actions, Notifications, webhooks, Issues, Projects, pull requests and Slack integration. Some background work has been temporarily paused to prevent loss and will be processed once service recovers, so you may see delays before it catches up. Some Actions workflow runs may still be delayed or fail to start. We will provide another update within 30 minutes."
+    },
+    {
+     "at": "2026-12-02T17:42:06Z",
+     "status": "investigating",
+     "body": "Pull Requests is experiencing degraded performance. We are continuing to investigate."
+    },
+    {
+     "at": "2026-12-02T17:38:15Z",
+     "status": "investigating",
+     "body": "We are deploying a fix for delays affecting GitHub Actions, webhooks, Notifications, Issues, Projects and personal access token creation. Some Actions workflow runs may still be delayed or fail to start, and search results in Issues and Projects may be out of date. Impact to GitHub Enterprise Cloud with Data Residency has been mitigated. We will provide another update within 30 minutes."
+    },
     {
      "at": "2026-12-02T17:02:06Z",
      "status": "investigating",
@@ -52,9 +254,9 @@
     }
    ],
    "url": "https://stspg.io/1vhl5mtky7g3",
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null,
+   "cause": "capacity-overload",
+   "cause_basis": "provider",
+   "cause_evidence": "...We are adding capacity to address the underlying cause of delays affecti...",
    "brand": "GitHub",
    "sources": [
     "status-page"
@@ -66,6 +268,94 @@
    "ai_evidence": null,
    "ai_service_affected": false,
    "life_impact": "work"
+  },
+  {
+   "key": "onepassword:yxqxn0xztgc1",
+   "source": "onepassword",
+   "service": "1Password",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Elevated latency and timeouts on Events API",
+   "severity": "major",
+   "status": "resolved",
+   "started_at": "2026-12-02T16:22:09Z",
+   "resolved_at": "2026-12-03T01:08:16Z",
+   "duration_min": 526,
+   "components": [
+    "Events API and Reporting"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-03T01:08:16Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-02T20:49:49Z",
+     "status": "monitoring",
+     "body": "The issue has been mitigated and we are seeing signs of recovery but will continue to monitor."
+    },
+    {
+     "at": "2026-12-02T16:53:53Z",
+     "status": "identified",
+     "body": "Our infrastructure provider has identified the issue and are working towards a fix."
+    },
+    {
+     "at": "2026-12-02T16:22:09Z",
+     "status": "investigating",
+     "body": "We are investigating an issue causing increased latency and intermittent failures when retrieving events through the 1Password Events API. Customers using reporting and/or the Events API may experience delays or failed requests. We are working with our infrastructure provider to restore normal service."
+    }
+   ],
+   "url": "https://stspg.io/md3jcv788mdg",
+   "cause": "network",
+   "cause_basis": "provider",
+   "cause_evidence": "...We are investigating an issue causing increased latency and intermittent failures when retrieving events...",
+   "brand": null,
+   "sources": [
+    "status-page"
+   ],
+   "articles": 0,
+   "first_reported": "2026-12-02",
+   "last_reported": "2026-12-03",
+   "ai_link": "none",
+   "ai_evidence": null,
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
+  {
+   "key": "news:Wells Fargo:2026-12-02",
+   "brand": "Wells Fargo",
+   "category": "bank",
+   "title": "Banking outage hits Wells Fargo as customers report losing access to their money",
+   "first_reported": "2026-12-02",
+   "last_reported": "2026-12-02",
+   "articles": 5,
+   "evidence_pages": 1,
+   "outlets": 5,
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "other_industry": true,
+   "ai_link": "none",
+   "ai_evidence": null,
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOVFqSTFSSWdwTmVEMjVTR1ZyRTN5MEVCXzRYbVJuYVByaGp4aWNDUjNmVGlVZ3BoUE10VFpGNzUwUnZJT2JzSGRFYVJ6V0xYZmhRMldHWWE3Yk1qSUdoY0pIVV9nTDJLaV9QMkJObmJKLTEzQTUtOFRSbldqWXcxTk4tMm1ua1haeWFReFhKUDJ4OElWUG40WUlpWWk3NmhNNWJBLVBZMHZRdkh6NGFmQ0JtcHVqQ25TNmQ5RnpudEhTTDA?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNkRaRWhHQ0MxS21vMnRJaFJWTmwxTWZYTzN5U0NoVXlhdUxjOTFWc0RYd3NSUUwzTUExNGRBNER0QTB2N1JGNTg0LWJRaGNIVjloaWE1N2NVVDdvSUtjb3VyMFdKT3F5VnNub2ZfMm1PWkxMUWFEMTFUbDdPcVRScVhtMkU5dkNVS21FY1dhbUVHbUVTcGN1VUlNNlZjWGJpRHc4T1NXbzdVdTQyN3FidDNnQmZoLUFnUFBCVmVPazEyc1gxRXfSAcsBQVVfeXFMUDZ1b2ZJS1pFenZFNURVbVVNTkFTSFhnNUstSndlbE9nUlJyOFZhRFl4R3kxQWtUTTlqQW5sVms1cE01SDRodkpTVGRtTVBfSW45VGRweG9URGJ5UmlJaW1aRUptNlJMYWt4V3E0cTBHVHNFaWREdlJTdl9fd1VJX3BzNlc2V0U5QnNndkUzN3R3N2xFdGhBVy1WNzdmU0lZOHFOMzFTWnpvdldITHotQ0JtdEZFS2hodmV1LWllZTJVcXc2blBrczVVTVU?oc=5",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNGZvU25zMDhsejBBb2EtU1VqekZWWm5hTVhYY3VvREZZOHJqZXFFMXQ5Sk9iYlNWOUtvRlBzekdEQ3YtYVFRSWJXUjlOVjNMUFNzTjQwM3lva0h5Xy10a1AzMUdsbVdlRHBNaF80UGRheHFSZm8zZ29wbEthdE94ZU9KYnVYeEJUTGdwSVBxUlBLSUtDbHdIN1hMYW90SkxwX294bm5fRWhhUGxFQUZSRFlnUEhpUWoyOTlpcDhEeFpXaUVxU1ZUX19ucW56Q01NNERfYg?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT05iTWlfaXF0a1ptNmpscHNfRTJ2dzFFZm5BRG9XUDVrMlNIcGxxYUlweF9HSnl1T3pKMHIyNC1jWFhyV21yYlNXVGQwY3I3QlFqT05VSXdLYkM5dG1KbTBXMV9ZbkZxLV9HX0ZVM0Z3aW02YWdfVVVHT3MzYkpUWUI3VHZxTWVaU3c?oc=5",
+    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeGE1NEhGeTZIcTZ0RFZBZjRhZUtnZ2xhNXFxRzF5eVd3UEZVcV9IU3VEUlFqdGFvcm1kcVpvMkNta1dBbmIyTHBPTFpQRjFEUnhGbWdXZWJnQlJrbm5JckNiVW5KOHJtbTRwbE1PUG04MkJaUVlXanZabmxXNlJnRmxYZmlQZTNVRWxzR185RVBNQm10aWRhVFZzM1VCSzRnUk5UeDNiTktsUnIzc0NJNFJGNFpPOXVyUUdLZDRTMEZEeXhUNmk4MThXMjQyZ1h4TWNHcDRaMHh6bkJwY3JIY0RZLTZlSGhRTlFWcGxlQW45dknSAfgBQVVfeXFMUFVOaWlUWlVmZmU1WEJpRnY5cG9NbktZSWtEOHFWQnQtdjNjUjZZemg3S2ZEUjUwMS1hb2Mtb2pINVVKakVjMWRubFZuQmNJVmplZ21kNXBxQVFLU181Y2pHR2stQjJTNVJYOENtUGowRlg0SkxfUzI0ZUF5UjBrOGJXVHQ0dXlUT1hwWXZoLThmWnZNNkpHdjNFVXQ1Ni1pSTEyTnIyWHpSSVVPaDY4S2x0OUdBRkd4M2lqQl8zREk1SDJrTi10S0NoY2pOSDFKVldueFlZazVZTlJOX0pJV09uN0RFd1VXb3JwTVIyVUhIelFseHVSek8?oc=5"
+   ],
+   "service": "Wells Fargo",
+   "kind": "news",
+   "severity": "reported",
+   "sources": [
+    "news"
+   ],
+   "started_at": "2026-12-02T00:00:00Z",
+   "resolved_at": null,
+   "time_precision": "day",
+   "ai_service_affected": false,
+   "life_impact": "daily"
   },
   {
    "key": "cloudflare:0s1hpgsin7u8",
@@ -668,12 +958,12 @@
    "key": "news:FAA:2026-11-24",
    "brand": "FAA",
    "category": "transport",
-   "title": "'I'm going to drive': FAA outage and high fares reshape Thanksgiving travel plans",
+   "title": "FAA aviation outage disrupts 20,000 US flights as router failure suspected",
    "first_reported": "2026-11-24",
-   "last_reported": "2026-12-01",
-   "articles": 22,
+   "last_reported": "2026-12-02",
+   "articles": 25,
    "evidence_pages": 0,
-   "outlets": 15,
+   "outlets": 18,
    "cause": "unknown",
    "cause_basis": null,
    "cause_evidence": null,
@@ -1125,6 +1415,39 @@
    "life_impact": "work"
   },
   {
+   "key": "news:Cloudflare:2026-11-17",
+   "brand": "Cloudflare",
+   "category": "cdn-network",
+   "title": "Cloudflare CEO on what's behind recent tech outages",
+   "first_reported": "2026-11-17",
+   "last_reported": "2026-11-18",
+   "articles": 3,
+   "evidence_pages": 0,
+   "outlets": 3,
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "other_industry": false,
+   "ai_link": "none",
+   "ai_evidence": null,
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PM3BrcS0tSUMySzhlN3ZQWVROT0VDWWhNRE1DNjAzZjlNaDZKbzhOSmh1UFVZdG56TFRSVFpYV3RsQkR5T2U3RFE2ekwwLXhsTFN5MUc3WUl3VHVsc05udl9mMnM?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcFJKekUyRTBfNVQ1eVhseFZKTC1YR0tCQVRsMzN6ZnZkRWh5bUV4bGNDUmwxWlpEcVRBU1dkLXFTU0NtcXFmSm54c2YxTzZZZFNxWnNacFpRWTBQWGhvNF9kR1UtdWNqXy1XWXExTHlYNGo2YUF5Z0h1U2p6eFVodDlSLTlPS0hBSjNR?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSzNVNnhEeXhzQmZYRWF5WVRBYUZKMXZJUTIyZGdWNnkyQkFpSVp3ck1IdzNkS3pkNUtBZHFwRTNSVnhwdV8zejVEYUlyTlJhVEVlRS1RSWlORmJ5TklYcUtyV1RGN0Rxbm81WHBLeHFNSUVKcWNiN3VQUEp6bzFuQl9aVHFzdmZ1?oc=5"
+   ],
+   "service": "Cloudflare",
+   "kind": "news",
+   "severity": "reported",
+   "sources": [
+    "news"
+   ],
+   "started_at": "2026-11-17T00:00:00Z",
+   "resolved_at": null,
+   "time_precision": "day",
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
+  {
    "key": "news:Apple:2026-11-17",
    "brand": "Apple",
    "category": "consumer-app",
@@ -1158,39 +1481,6 @@
    "time_precision": "day",
    "ai_service_affected": false,
    "life_impact": "daily"
-  },
-  {
-   "key": "news:Cloudflare:2026-11-17",
-   "brand": "Cloudflare",
-   "category": "cdn-network",
-   "title": "Cloudflare CEO on what's behind recent tech outages",
-   "first_reported": "2026-11-17",
-   "last_reported": "2026-11-18",
-   "articles": 3,
-   "evidence_pages": 0,
-   "outlets": 3,
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null,
-   "other_industry": false,
-   "ai_link": "none",
-   "ai_evidence": null,
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PM3BrcS0tSUMySzhlN3ZQWVROT0VDWWhNRE1DNjAzZjlNaDZKbzhOSmh1UFVZdG56TFRSVFpYV3RsQkR5T2U3RFE2ekwwLXhsTFN5MUc3WUl3VHVsc05udl9mMnM?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcFJKekUyRTBfNVQ1eVhseFZKTC1YR0tCQVRsMzN6ZnZkRWh5bUV4bGNDUmwxWlpEcVRBU1dkLXFTU0NtcXFmSm54c2YxTzZZZFNxWnNacFpRWTBQWGhvNF9kR1UtdWNqXy1XWXExTHlYNGo2YUF5Z0h1U2p6eFVodDlSLTlPS0hBSjNR?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSzNVNnhEeXhzQmZYRWF5WVRBYUZKMXZJUTIyZGdWNnkyQkFpSVp3ck1IdzNkS3pkNUtBZHFwRTNSVnhwdV8zejVEYUlyTlJhVEVlRS1RSWlORmJ5TklYcUtyV1RGN0Rxbm81WHBLeHFNSUVKcWNiN3VQUEp6bzFuQl9aVHFzdmZ1?oc=5"
-   ],
-   "service": "Cloudflare",
-   "kind": "news",
-   "severity": "reported",
-   "sources": [
-    "news"
-   ],
-   "started_at": "2026-11-17T00:00:00Z",
-   "resolved_at": null,
-   "time_precision": "day",
-   "ai_service_affected": false,
-   "life_impact": "work"
   },
   {
    "key": "news:Gmail:2026-11-17",
@@ -1550,7 +1840,7 @@
     "manual",
     "news"
    ],
-   "articles": 483,
+   "articles": 511,
    "first_reported": "2026-11-12",
    "last_reported": "2026-11-14",
    "other_industry": true,

@@ -1,12 +1,12 @@
 {
  "window_days": 90,
  "min_severity": "major",
- "total": 79,
- "per_week_avg": 6.14,
+ "total": 82,
+ "per_week_avg": 6.38,
  "by_service": [
   [
    "GitHub",
-   24
+   25
   ],
   [
    "Box",
@@ -30,11 +30,11 @@
   ],
   [
    "Dropbox",
-   3
+   4
   ],
   [
    "1Password",
-   3
+   4
   ],
   [
    "Asana",
@@ -76,11 +76,11 @@
  "by_category": [
   [
    "saas",
-   28
+   30
   ],
   [
    "developer",
-   26
+   27
   ],
   [
    "consumer-app",
@@ -158,7 +158,7 @@
   ],
   [
    "2026-W49",
-   4
+   7
   ]
  ],
  "by_cause": [
@@ -171,12 +171,12 @@
    27
   ],
   [
-   "network",
-   3
+   "capacity-overload",
+   5
   ],
   [
-   "capacity-overload",
-   3
+   "network",
+   4
   ],
   [
    "config-change",
@@ -187,11 +187,11 @@
    2
   ]
  ],
- "cause_known_pct": 46.8,
+ "cause_known_pct": 48.8,
  "by_weekday": [
   [
    "Wed",
-   21
+   22
   ],
   [
    "Mon",
@@ -207,7 +207,7 @@
   ],
   [
    "Thu",
-   10
+   12
   ],
   [
    "Sat",
@@ -219,14 +219,14 @@
   ]
  ],
  "median_duration_min": {
-  "Cloudflare": 133,
   "GitHub": 67,
+  "Dropbox": 59,
+  "1Password": 526,
+  "Cloudflare": 133,
   "Coinbase": 1152,
   "Vercel": 81,
   "Shopify": 53,
-  "Dropbox": 59,
   "Box": 74,
-  "1Password": 56,
   "Notion": 160,
   "Discord": 83,
   "npm": 110,
