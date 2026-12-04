@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T19:45:07Z",
+ "generated_at": "2026-12-04T19:54:39Z",
  "count": 1183,
  "incidents": [
   {
@@ -109,14 +109,19 @@
    "kind": "feed",
    "title": "Elevated R2 latency for North America region",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-04T15:36:29Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-04T19:54:18Z",
+   "duration_min": 257,
    "components": [
     "R2"
    ],
    "updates": [
+    {
+     "at": "2026-12-04T19:54:18Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
     {
      "at": "2026-12-04T19:15:19Z",
      "status": "monitoring",
@@ -141,7 +146,7 @@
    "kind": "feed",
    "title": "SMS Delivery Failures from Twilio to Telefonica Peru",
    "severity": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started_at": "2026-12-04T14:30:40Z",
    "resolved_at": null,
    "duration_min": null,
@@ -149,6 +154,11 @@
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-04T19:47:06Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Telefonica network subscribers in Peru and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-04T19:42:29Z",
      "status": "identified",
@@ -447,7 +457,7 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to SingTel Singapore",
+   "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore",
    "severity": "minor",
    "status": "identified",
    "started_at": "2026-12-04T08:07:50Z",
@@ -457,6 +467,11 @@
     "Voice, APAC"
    ],
    "updates": [
+    {
+     "at": "2026-12-04T19:46:10Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Singapore. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-04T15:45:39Z",
      "status": "identified",

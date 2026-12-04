@@ -1,6 +1,20 @@
 {
- "dropped_count": 57,
+ "dropped_count": 59,
  "dropped": [
+  {
+   "published": "2026-12-03",
+   "title": "Opinion: Microsoft outage exposed vulnerability in NC government",
+   "outlet": "The Johnstonian News",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUDNKLW0zejUwOG84MmVvNWFIUjhuWlhGWElJbV9mam5vYkNJSGJuS2dPUTlqbzR2ZTk3dmttb0h5ZTNZcURrcTM5WnZmN29sMTRoQVJ4T1E2THd0V2FTY1NZNi11ZnlwLTFvY3VYbWJEaUdwckVJUC1FUHRJX0tRejFtdWdEUk1xcmxEZjBFbGRSTTFnZjNvOG5IeU5LdmFMYmRIMUV6QWo0Ynl0WEx3YUNR?oc=5",
+   "matched": "Opinion"
+  },
+  {
+   "published": "2026-12-03",
+   "title": "Why does Delta keep having outages? Delta's major IT failures from 2016 to December 3",
+   "outlet": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcm5XWDRKMy10OGFXUVczQmpPUkJfVU1jSmo2WTRzTEF5R3ZFaEQzOXl6dmZBWWxuTkJ5LVRrQU93U3VYLWpTdTI3bnA1QWd1RXJNeFVOeHNCbWtNNmxDZVJqeGpVVUhlZEJHQ0hZaS0yc09Oc3dZXzRoR2lLQ0tGLTMxRGFkcmF2eTIzbHBJcmhXMktUUDcySEI2Y000Y1I1STR0U2x1Y0h6aDdVQk12OWF3?oc=5",
+   "matched": "Why do"
+  },
   {
    "published": "2026-11-26",
    "title": "Could everything be broken? Grounded jets, bank trouble, Microsoft outage, AI chaos make some wonder",
@@ -401,8 +415,16 @@
    "matched": "How to "
   }
  ],
- "evidence_only_count": 109,
+ "evidence_only_count": 111,
  "evidence_only": [
+  {
+   "published": "2026-12-03",
+   "title": "Microsoft Copilot Outage Today: Is Microsoft Copilot Down in the US? Users Report AI Chat, Login, Response Generation, Access and Service Issues | Check Latest Downdetector Status",
+   "outlet": "The Sunday Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNQ3Q5T2VGTXhiZHlGQjhQOEdEU3kxTGxQWUwwRGwyWjNYS1RRZDNpbU9MQ1lPUW11WnlCaDZyZVBCODVKSXA1Yk9UeGhQcU53S2dfVlFidm9ST2d2dzgzVEJVRlBTUm96OEhEV1NVS002djFuQkEtT3Qwck52VUlTVGtoZEtqektBRGozSVh3Unp5QmVGNUVQLWdvVWlJSEhyUUZCS0lJTnZVRXVUbXc2c0Rfbm5SeUlIRFQ0bzFtZHRnSC1kek9VZXhNOE5FU1hNdERyTW03YUh4RVhWT3NSdzh5Mzh5VTkxa21hOXZZTlQ3bTM0THlWcW8yTzJISHJUWVNTZ0dyaHoxQ3BSN3VuWlNJWE9OcFdETk1KRnVQVzNBQlU4NVBCTjM2VVpnblA0dUhKNk83cERnMXdyUnJDTkpR0gHHAkFVX3lxTE9TWk5ZYmJaUnBaMGQ1UzZoTjdfVzBBUFFRZjE0cmp0ZUJfQ3pVTjBzRmZvZU9PVGdSM0dOa2dfd3hLUjdabUM3REVvSVZiMmp0eHZXY3d5STl1TW1IcFZzd0I2aHRPbWJYc0hLNVZTUWNVYlhfemllT1p4cmNIQ3VLeVpuWWpLVWZSN0x4VFAzaFdXaDZOdzh3NnFwdzdLbDFNVjVOVWREakJBNnV0bDBER0hnMldZRnduaklQVk0yQWllazhhRndLelF1WGMtbkF4NDJHWjA5MW9odV9yM0JZNnVKTjFxTzBZWHpJeS11b3lfZGZnZDVuV2IxQmNxTDBnT2hEX1BUaUhjTWZ1cnpxR1dzRy12WGRqMUtFMnA1YkJNTGxLU2NBWGJISmpNWmpCMHI3UXlsQUJDZ0ZfRDJYdExzRy1Edw?oc=5",
+   "matched": "Outage Today:",
+   "brand": "Microsoft"
+  },
   {
    "published": "2026-12-03",
    "title": "Is Delta down today? A brief IT outage delayed early flights Thursday, and Delta says systems are restored",
@@ -410,6 +432,14 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeUV6VE9lcGk3QVBPT1lQY3YzQ1pZSVcxQWV3X3p5YWZHMHViNHNVRTQwdXB0b1J1QTRHU01kcV9UUjdYeG1SVEVBQXBsVGtRbE5DRXJHWnc5ZkUtVWNMeURPb1hKV2piSm95RnhBLWJmaUxHbWlhYzFyWUZQeGZLNHNSOFhYR2JtQ0JVV0lkekhwNkZCRFNvaTYwZ0E4RW80WlZTRTRXODFvQU1BWHNmaQ?oc=5",
    "matched": "down today?",
    "brand": "Delta"
+  },
+  {
+   "published": "2026-12-02",
+   "title": "Wells Fargo Outage Today: Is Wells Fargo Down in the US? Users Report Online Banking, Mobile App Login, Account Balance, Payment and Transaction Issues | Check Latest Downdetector Status",
+   "outlet": "The Sunday Guardian",
+   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPUmxVdG9HbGtkTHI0azZLLVFGNldOSHRZRUw2TTZRWmFwSmRYbTNkQ1Q0SHhramwza0FxZVNNQzhuN2ZrZVltMFY4MHlnd0dqeE8tVGE3MDdyNURPcTFYa2F3akVqVFdHQkZHSDkxZFFteVlVRHZBb2N2Ml9DRzNGNGFKS3RWcUVJYTNIamhPdDF3TDNEb3lmYXFLZFRGSEFfRFlPQ3F1MkdoalIzYXRfTW0zMW9FSGlPRDJpTldBeVoxUmFDUUNSSENVMUJKeTZtN0V6SzB3eUEyUGtHcjhBeFp0eVVwS3VocjJQWEpGeVZkNGxzaXZNM0dHejNIS0RBTVZaTDd6UHNTejQ0QXF3eTBsWS1ZajNUZEVEUmR0TzBPOEd5LUZyRUdON3ZzUjVodG1NTFA1RmdKcHF4VTVhN0x1WVB3U1lZcnh6bFVsMy3SAdACQVVfeXFMT1JsVXRvR2xrZExyNGs2Sy1RRjZXTkh0WUVMNk02UVphcEpkWG0zZENUNEh4a2psM2tBcWVTTUM4bjdma2VZbTBWODB5Z3dHanhPLVRhNzA3cjVET3ExWGthd2pFalRXR0JGR0g5MWRRbXlZVUR2QW9jdjJfQ0czRjRhSkt0VnFFSWEzSGpoT3Qxd0wzRG95ZmFxS2RURkhBX0RZT0NxdTJHaGpSM2F0X01tMzFvRUhpT0QyaU5XQXlaMVJhQ1FDUkhDVTFCSnk2bTdFekswd3lBMlBrR3I4QXhadHlVcEt1aHIyUFhKRnlWZDRsc2l2TTNHR3ozSEtEQU1WWkw3elBzU3o0NEFxd3kwbFktWWozVGRFRFJkdE8wTzhHeS1GckVHTjd2c1I1aHRtTUxQNUZnSnBxeFU1YTdMdVlQd1NZWXJ4emxVbDMt?oc=5",
+   "matched": "Outage Today:",
+   "brand": "Wells Fargo"
   },
   {
    "published": "2026-12-02",
