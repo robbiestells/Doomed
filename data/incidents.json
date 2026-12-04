@@ -1,7 +1,235 @@
 {
- "generated_at": "2026-12-03T19:35:51Z",
- "count": 1166,
+ "generated_at": "2026-12-04T10:18:07Z",
+ "count": 1174,
  "incidents": [
+  {
+   "key": "cloudflare:2t8v134lo6g8",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Network Performance Issues in Helsinki",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-04T21:07:00Z",
+   "resolved_at": "2026-12-04T22:59:00Z",
+   "duration_min": 112,
+   "components": [
+    "Helsinki, Finland - (HEL)"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-04T22:59:00Z",
+     "status": "resolved",
+     "body": "Cloudflare identified an issue that affected network performance at our Helsinki facility between 21:07 and 22:59 UTC on December 03, 2026. During this time, customers may have experienced increased latency for traffic handled by this facility. \n\nThis incident has been resolved."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/2t8v134lo6g8",
+   "cause": "network",
+   "cause_basis": "provider",
+   "cause_evidence": "...is time, customers may have experienced increased latency for traffic handled by this facility.   This inci..."
+  },
+  {
+   "key": "twilio:ls3zq9qjht8s",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Errors Loading Flex Insights",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-04T09:12:12Z",
+   "resolved_at": "2026-12-04T10:13:07Z",
+   "duration_min": 60,
+   "components": [
+    "Flex Insights"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-04T10:13:07Z",
+     "status": "resolved",
+     "body": "The errors loading Flex Insights has been resolved and is operating normally at this time."
+    },
+    {
+     "at": "2026-12-04T09:43:20Z",
+     "status": "monitoring",
+     "body": "Flex Insights is now operating normally. We will continue to monitor for system stability. We'll provide another update in 30 minutes or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T09:12:12Z",
+     "status": "investigating",
+     "body": "Customers may currently experience errors when attempting to load Flex Insights. Our team is actively investigating this issue to restore normal service. We expect to provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/pq6c22ql2hxl",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "zoom:sj6cgwyt5p5r",
+   "source": "zoom",
+   "service": "Zoom",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Service Degradation Affecting Zoom Billing and Payments Pages.",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-04T09:00:54Z",
+   "resolved_at": "2026-12-04T09:56:39Z",
+   "duration_min": 55,
+   "components": [
+    "Web Portal",
+    "Zoom Subscriptions"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-04T09:56:39Z",
+     "status": "resolved",
+     "body": "This incident has been resolved and the affected services have been restored."
+    },
+    {
+     "at": "2026-12-04T09:46:50Z",
+     "status": "monitoring",
+     "body": "The issue affecting loading and entry of new credit card information on landing pages has been resolved.\n\nOur team will continue to monitor the situation closely and keep you informed of any further developments."
+    },
+    {
+     "at": "2026-12-04T09:00:55Z",
+     "status": "identified",
+     "body": "We have identified a service degradation affecting Zoom Billing and Payments pages.\n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
+    }
+   ],
+   "url": "https://stspg.io/9njbq9flk6d0",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:8mbm0yphhrq3",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-04T08:07:50Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Voice, APAC"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-04T09:11:25Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Singapore. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T08:08:51Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Singapore. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T08:07:51Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Singapore. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/zk748tk2rjhs",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "github:v78mpshn6902",
+   "source": "github",
+   "service": "GitHub",
+   "category": "developer",
+   "kind": "feed",
+   "title": "Incident with Actions",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-04T01:00:28Z",
+   "resolved_at": "2026-12-04T02:30:11Z",
+   "duration_min": 89,
+   "components": [
+    "Actions"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-04T02:30:11Z",
+     "status": "resolved",
+     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+    },
+    {
+     "at": "2026-12-04T01:37:57Z",
+     "status": "monitoring",
+     "body": "All service have recovered and are operational. Users may observe stale Actions logs while the system processes a backlog."
+    },
+    {
+     "at": "2026-12-04T01:37:23Z",
+     "status": "monitoring",
+     "body": "The degradation has been mitigated. We are monitoring to ensure stability."
+    },
+    {
+     "at": "2026-12-04T01:31:01Z",
+     "status": "investigating",
+     "body": "The degradation affecting Actions has been mitigated. We are monitoring to ensure stability."
+    },
+    {
+     "at": "2026-12-04T01:30:25Z",
+     "status": "investigating",
+     "body": "Actions and Copilot Mission Control have recovered and are operational. Users may observe stale logs while the system processes a backlog."
+    },
+    {
+     "at": "2026-12-04T01:06:24Z",
+     "status": "investigating",
+     "body": "We are observing sporadic errors and timeouts accessing some GitHub services. We are also observing delays starting about 2% of Actions runs. We are investigating."
+    },
+    {
+     "at": "2026-12-04T01:00:28Z",
+     "status": "investigating",
+     "body": "We are investigating reports of degraded performance for Actions"
+    }
+   ],
+   "url": "https://stspg.io/ty2lj8g7ps5q",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:d9zakjmbx6h6",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Issues with Sending Email on recent workers paid accounts",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-03T20:51:38Z",
+   "resolved_at": "2026-12-03T20:58:33Z",
+   "duration_min": 6,
+   "components": [
+    "Workers"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-03T20:58:33Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-03T20:51:38Z",
+     "status": "investigating",
+     "body": "Cloudflare is  investigating issues with enabling email sending on accounts which are newly upgraded to workers paid starting 11:30UTC"
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/d9zakjmbx6h6",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "cloudflare:ocom6bohjq7l",
    "source": "cloudflare",
@@ -10,15 +238,25 @@
    "kind": "feed",
    "title": "Network Performance Issues in Dallas and Amsterdam",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-03T18:25:29Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-04T01:56:17Z",
+   "duration_min": 450,
    "components": [
     "Amsterdam, Netherlands - (AMS)",
     "Dallas, United States - (DFW)"
    ],
    "updates": [
+    {
+     "at": "2026-12-04T01:56:17Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-03T20:34:18Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
     {
      "at": "2026-12-03T18:25:29Z",
      "status": "identified",
@@ -36,16 +274,31 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "SMS Delivery Delays from Twilio Phone Numbers to Africell Angola",
+   "title": "SMS Delivery Delays from Twilio Alphanumeric Sender Type to Africell Angola",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-03T18:19:47Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-04T00:10:31Z",
+   "duration_min": 350,
    "components": [
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-04T00:10:31Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio Alphanumeric Sender Type to Africell network subscribers in Angola is operating normally."
+    },
+    {
+     "at": "2026-12-03T22:06:27Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio Alphanumeric Sender Type to Africell network subscribers in Angola and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-03T21:08:33Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio Alphanumeric Sender Type to Africell network subscribers in Angola. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-03T19:26:45Z",
      "status": "investigating",
@@ -68,9 +321,9 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "SMS Delivery Delays from Twilio Phone Numbers to Lebara Germany",
+   "title": "SMS Delivery Delays from Twilio to Lebara Germany",
    "severity": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started_at": "2026-12-03T18:14:48Z",
    "resolved_at": null,
    "duration_min": null,
@@ -78,6 +331,36 @@
     "SMS, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-04T07:52:07Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in Germany and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T05:50:23Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in Germany and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T03:45:48Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lebara network subscribers in Germany. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-03T23:39:46Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio Phone Numbers to Lebara network subscribers in Germany. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-03T21:38:55Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio Phone Numbers to Lebara network subscribers in Germany. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-03T20:38:27Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio Phone Numbers to Lebara network subscribers in Germany. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-03T19:22:21Z",
      "status": "investigating",
@@ -95,14 +378,41 @@
    "cause_evidence": null
   },
   {
+   "key": "cloudflare:pjdo8v7olx8x",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Elevated R2 and Stream Error Rates in Tel Aviv",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-03T17:45:00Z",
+   "resolved_at": "2026-12-03T19:05:00Z",
+   "duration_min": 80,
+   "components": [
+    "R2"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-03T19:05:00Z",
+     "status": "resolved",
+     "body": "Cloudflare identified an issue that affected R2 and Stream in the Tel Aviv region between 17:45 and 19:05 UTC on December 3, 2026. During this time, customers may have experienced elevated error rates. \n\nThis incident has been resolved."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/pjdo8v7olx8x",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
    "key": "twilio:fgdrpf1bnjh1",
    "source": "twilio",
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "SMS Delivery Delays from Twilio Phone Numbers to Lebara United Kingdom",
+   "title": "SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom",
    "severity": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started_at": "2026-12-03T16:55:14Z",
    "resolved_at": null,
    "duration_min": null,
@@ -110,6 +420,26 @@
     "SMS, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-04T07:51:22Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in the United Kingdom and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T05:50:57Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in the United Kingdom and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T00:28:23Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio to Lebara network subscribers in the United Kingdom. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-03T20:19:52Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio Phone Numbers to Lebara network subscribers in the United Kingdom. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-03T18:14:42Z",
      "status": "identified",
@@ -139,14 +469,29 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in France",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-03T16:01:27Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-04T03:32:16Z",
+   "duration_min": 690,
    "components": [
     "SMS, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-04T03:32:16Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from a subset of Twilio Long Codes to network subscribers on affected networks in France is operating normally."
+    },
+    {
+     "at": "2026-12-04T01:34:43Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to network subscribers on multiple networks in France and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-03T23:26:56Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple networks in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-03T19:26:32Z",
      "status": "identified",
@@ -265,14 +610,29 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to Tigo Guatemala",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-03T13:41:46Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-04T01:46:57Z",
+   "duration_min": 725,
    "components": [
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-04T01:46:57Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Tigo network subscribers in Guatemala is operating normally."
+    },
+    {
+     "at": "2026-12-03T21:44:37Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Guatemala and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-03T19:43:51Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Guatemala and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-03T16:51:46Z",
      "status": "investigating",
@@ -302,14 +662,29 @@
    "kind": "feed",
    "title": "Routing Issues with Emergency Calls in the US and Canada",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-03T13:26:44Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-04T04:45:26Z",
+   "duration_min": 918,
    "components": [
     "PSTN"
    ],
    "updates": [
+    {
+     "at": "2026-12-04T04:45:26Z",
+     "status": "resolved",
+     "body": "We've detected that the fix has been deployed for the issue causing some emergency calls in the US and Canada to be routed to an Emergency Call Center (ECC) instead of the local Public Safety Answering Point (PSAP). Emergency calls are now routing as expected."
+    },
+    {
+     "at": "2026-12-04T04:23:13Z",
+     "status": "identified",
+     "body": "Our engineers have identified an issue causing some emergency calls with a registered emergency address in the US and Canada to be routed to an Emergency Call Center (ECC) rather than the local Public Safety Answering Point (PSAP). Our team is actively working to deploy a fix for this disruption. We expect to provide another update in 16 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-03T20:24:24Z",
+     "status": "identified",
+     "body": "Our engineers have identified an issue causing some emergency calls with a registered emergency address in the US and Canada to be routed to an Emergency Call Center (ECC) rather than the local Public Safety Answering Point (PSAP). Our team is actively working to deploy a fix for this disruption. We expect to provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-03T16:27:33Z",
      "status": "identified",
@@ -327,9 +702,9 @@
     }
    ],
    "url": "https://stspg.io/zr93qdpxsrng",
-   "cause": "software-change",
+   "cause": "config-change",
    "cause_basis": "provider",
-   "cause_evidence": "...ing Point (PSAP). Our team is actively working to deploy a fix for this disruption. We expect to provide a..."
+   "cause_evidence": "...y Answering Point (PSAP). Emergency calls are now routing as expected...."
   },
   {
    "key": "twilio:m81xp3xxn1pn",
@@ -879,7 +1254,7 @@
     {
      "at": "2026-12-02T12:53:24Z",
      "status": "resolved",
-     "body": "On December 2, 2026, between 12:18 UTC and 12:34 UTC, we experienced elevated error rates affecting requests to the MAI-Code-2 model, resulting in intermittent request failures for some GitHub Copilot users.<br />Our investigation identified elevated error rates associated with request throttling by an upstream service provider, resulting in HTTP 503 errors for some requests.<br />Error rates subsequently returned to normal levels, and service availability was restored. After monitoring the recovery and confirming service stability, the incident was mitigated at approximately 12:53 UTC and we marked the incident as resolved.<br />We are continuing to investigate the underlying cause of the throttling and will use our findings to identify opportunities to improve service reliability and prevent similar disruptions."
+     "body": "On December 2, 2026, between approximately 12:18 and 12:36 UTC, the Copilot service experienced degradation due to an infrastructure issue that affected the MAI Code 2 model. During this period, an average of 47% of MAI Code 2 requests failed, peaking at about 67%. No other models were affected.<br />The issue resolved at 12:53 UTC without intervention as the infrastructure recovered. GitHub is working with our provider to identify the cause and improve the resilience of the service to prevent similar incidents in the future."
     },
     {
      "at": "2026-12-02T12:53:13Z",
@@ -903,9 +1278,9 @@
     }
    ],
    "url": "https://stspg.io/pf9wn8kj0jh1",
-   "cause": "third-party",
-   "cause_basis": "provider",
-   "cause_evidence": "...or rates associated with request throttling by an upstream service provider, resulting in HTTP 503 errors fo..."
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
   },
   {
    "key": "twilio:hl1ycc4dr9p5",
@@ -2186,8 +2561,8 @@
    "resolved_at": "2026-11-30T23:47:49Z",
    "duration_min": 16,
    "components": [
-    "Workers",
     "Dashboard",
+    "Workers",
     "API"
    ],
    "updates": [
@@ -7427,7 +7802,6 @@
     "Mobile Application",
     "API",
     "Paper",
-    "Passwords",
     "Dash",
     "Protect",
     "Replay",
@@ -17453,6 +17827,263 @@
     }
    ],
    "url": "https://stspg.io/rvxhkk8p5ql2",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:q0wmp98qd05h",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-11-02T05:41:31Z",
+   "resolved_at": "2026-12-04T06:43:22Z",
+   "duration_min": 46141,
+   "components": [
+    "Voice, APAC"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-04T06:43:22Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and voice calls from a subset of Twilio Philippines Phone Numbers to network subscribers on affected networks in the Philippines are operating normally."
+    },
+    {
+     "at": "2026-12-04T06:41:37Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-03T15:03:32Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-02T14:58:35Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-01T16:42:32Z",
+     "status": "identified",
+     "body": "We are continuing to work on a fix for this issue."
+    },
+    {
+     "at": "2026-12-01T14:57:20Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-30T14:56:41Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-29T14:55:46Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-28T14:55:16Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-27T14:42:36Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-26T14:41:38Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-25T14:40:56Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-24T14:40:33Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-23T14:40:11Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-22T14:32:13Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-21T14:31:25Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-20T14:30:03Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-19T14:26:21Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-18T14:25:45Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-17T14:25:14Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-16T14:24:28Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-15T14:24:10Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-14T14:23:44Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Phone Numbers to network subscribers in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-13T14:17:55Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-12T14:17:31Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-11T14:17:10Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-10T14:10:43Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-09T14:10:12Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-08T14:09:34Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-07T14:08:05Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-06T14:07:42Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-05T22:07:02Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-05T14:06:30Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Phone Numbers to network subscribers in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-05T10:06:01Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-05T08:01:58Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Phone Numbers to network subscribers in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-05T06:57:22Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Phone Numbers to network subscribers in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-04T20:18:05Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from a subset of Twilio Philippines Phone Numbers to network subscribers in the Philippines and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-04T12:12:18Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-04T08:11:37Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-04T06:08:29Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-03T15:06:44Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-02T23:04:20Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-02T14:58:42Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-02T08:49:10Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-02T06:43:59Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Phone Numbers to network subscribers in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-02T05:42:40Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-11-02T05:41:31Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Philippines Phone Numbers to network subscribers on multiple networks in the Philippines. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/tbsjgc4grpsw",
    "cause": "unknown",
    "cause_basis": null,
    "cause_evidence": null
@@ -44024,7 +44655,6 @@
     "Mobile Application",
     "API",
     "Paper",
-    "Passwords",
     "Dash",
     "Replay",
     "DocSend",
@@ -44228,7 +44858,6 @@
     "Mobile Application",
     "API",
     "Paper",
-    "Passwords",
     "Dash",
     "Replay",
     "DocSend",
