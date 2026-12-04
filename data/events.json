@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T10:18:08Z",
+ "generated_at": "2026-12-04T19:45:07Z",
  "count": 300,
  "events": [
   {
@@ -2081,7 +2081,7 @@
     {
      "at": "2026-11-10T00:05:52Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On November 9, 2026, between 22:47 UTC and 23:46 UTC, the Copilot service was degraded, and users experienced elevated error rates when using several GPT models. GPT-5.3 Codex, GPT-5.6 Luna, and GPT-5.6 Sol were the most affected models. On average, the error rate was 12.89% and peaked at 55.24% of requests to these models. Other GPT models, including GPT-6.1 Sol and GPT-6 Luna, also had elevated errors at lower rates. Models from other providers were not affected. This was due to an outage at one of our upstream model providers.<br /><br />The incident was mitigated when the upstream provider recovered.<br /><br />We are working to improve how Copilot routes around a failing model endpoint. This includes retrying more effectively during partial outages, moving traffic (including long-lived sessions) to healthy endpoints faster, making Fusion avoid degraded models, and adding redundant serving paths for models that rely on a single endpoint. These changes will reduce the impact of issues like this one in the future."
     },
     {
      "at": "2026-11-09T23:59:44Z",
@@ -2117,7 +2117,7 @@
    "url": "https://stspg.io/t5gqmprtrdf2",
    "cause": "third-party",
    "cause_basis": "provider",
-   "cause_evidence": "...products and IDE surfaces due to an issue with an upstream model provider. We recommend choosing another mod...",
+   "cause_evidence": "...affected. This was due to an outage at one of our upstream model providers.<br /><br />The incident was miti...",
    "brand": "GitHub",
    "sources": [
     "status-page"

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T10:18:07Z",
- "count": 1174,
+ "generated_at": "2026-12-04T19:45:07Z",
+ "count": 1183,
  "incidents": [
   {
    "key": "cloudflare:2t8v134lo6g8",
@@ -28,6 +28,343 @@
    "cause": "network",
    "cause_basis": "provider",
    "cause_evidence": "...is time, customers may have experienced increased latency for traffic handled by this facility.   This inci..."
+  },
+  {
+   "key": "openai:01M917EE0Y1DMFPWYC5PNV4KP1",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Intermittent errors starting and resuming Codex Cloud tasks",
+   "severity": "none",
+   "status": "monitoring",
+   "started_at": "2026-12-04T19:10:39Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-04T19:40:22Z",
+     "status": "monitoring",
+     "body": "Codex Cloud is currently operating normally. We\u2019re monitoring for a recurrence of the intermittent errors that affected starting and resuming cloud tasks. We\u2019re also working on changes to reduce the likelihood and impact of a recurrence."
+    },
+    {
+     "at": "2026-12-04T19:10:39Z",
+     "status": "investigating",
+     "body": "We\u2019re investigating intermittent errors when starting or resuming Codex Cloud tasks."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01M917EE0Y1DMFPWYC5PNV4KP1",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:3zvcs99dx6pg",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to Telekom Germany",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-04T15:57:27Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-04T19:11:27Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to Telekom network subscribers in Germany and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T17:10:29Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to Telekom network subscribers in Germany and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T16:15:22Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Telekom network subscribers in Germany. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T15:57:27Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Telekom network subscribers in Germany. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/0gqfwlwxl9bx",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:9g6zesv79jq6",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Elevated R2 latency for North America region",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-04T15:36:29Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "R2"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-04T19:15:19Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-04T15:36:29Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating an issue resulting in elevated R2 upstream latency affecting the North America region (WNAM/ENAM). Users may experience increased response times when interacting with R2 storage in this location."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/9g6zesv79jq6",
+   "cause": "network",
+   "cause_basis": "provider",
+   "cause_evidence": "...gating an issue resulting in elevated R2 upstream latency affecting the North America region (WNAM/ENAM). U..."
+  },
+  {
+   "key": "twilio:83bjmhsq2yj4",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Failures from Twilio to Telefonica Peru",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-04T14:30:40Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Latin America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-04T19:42:29Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from Twilio to Telefonica network subscribers in Peru. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T18:41:57Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from Twilio to Telefonica network subscribers in Peru. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T17:39:42Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Telefonica network subscribers in Peru. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T17:33:26Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Telefonica network subscribers in Peru. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T15:32:55Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Telefonica network subscribers in Peru. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T14:30:40Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Telefonica network subscribers in Peru. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/32l2pd73fvbx",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:yj5rhgrbppbq",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to Bouygues Telecom France",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-04T13:40:18Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-04T16:52:07Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Bouygues Telecom network subscribers in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T15:38:20Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Bouygues Telecom network subscribers in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour, 13 minutes or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T14:50:21Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from Twilio Long Codes to Bouygues Telecom network subscribers in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T13:49:05Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from Twilio Long Codes to Bouygues Telecom network subscribers in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T13:40:18Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery failures from Twilio Long Codes to Bouygues Telecom network subscribers in France. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/jl4kw0ykdndh",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:d8gph0w0uzdx",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Cloudflare Observability Dashboard / API",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-04T12:52:37Z",
+   "resolved_at": "2026-12-04T15:29:24Z",
+   "duration_min": 156,
+   "components": [
+    "Dashboard",
+    "API"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-04T15:29:24Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-04T12:52:37Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating issues with Cloudflare Observability product and related APIs. \nThese issues do not affect the serving of cached files via the Cloudflare CDN, other security features at the Cloudflare Edge, or Workers functionality. \nCustomers using the Observability pages on the Dashboard / Cloudflare APIs are impacted as requests might fail and/or errors may be displayed."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/d8gph0w0uzdx",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:y8gwjx9vrtcm",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Programmable Messaging API Errors and Latency",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-04T11:51:19Z",
+   "resolved_at": "2026-12-04T12:09:49Z",
+   "duration_min": 18,
+   "components": [
+    "Programmable Messaging API"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-04T12:09:49Z",
+     "status": "resolved",
+     "body": "Our engineers have mitigated the issue and are monitoring system performance. Programmable Messaging API performance has returned to normal levels."
+    },
+    {
+     "at": "2026-12-04T11:51:19Z",
+     "status": "investigating",
+     "body": "We are investigating an issue with the Programmable Messaging API due to a third-party provider. Users may experience elevated API latency when sending messages. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/dlt5sdzfkc4m",
+   "cause": "network",
+   "cause_basis": "provider",
+   "cause_evidence": "...party provider. Users may experience elevated API latency when sending messages. We will provide another up..."
+  },
+  {
+   "key": "twilio:v01wg42xzlds",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Lebara France",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-04T10:42:30Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-04T17:52:24Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lebara network subscribers in France. Our team is actively investigating this issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T13:43:30Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lebara network subscribers in France. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T11:42:54Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lebara network subscribers in France. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T10:42:30Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lebara network subscribers in France. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/3xfd1mpn58h1",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:7a387ufsxmo3",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Network Performance Issues in Western North America",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-04T10:30:00Z",
+   "resolved_at": "2026-12-04T10:45:00Z",
+   "duration_min": 15,
+   "components": [
+    "Network"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-04T10:45:00Z",
+     "status": "resolved",
+     "body": "Cloudflare is aware of, and has resolved, issues with network performance in Western North America. This was caused by maintenance in our Portland, Oregon data center."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/7a387ufsxmo3",
+   "cause": "hardware-datacenter",
+   "cause_basis": "provider",
+   "cause_evidence": "...was caused by maintenance in our Portland, Oregon data center...."
   },
   {
    "key": "twilio:ls3zq9qjht8s",
@@ -72,7 +409,7 @@
    "service": "Zoom",
    "category": "saas",
    "kind": "feed",
-   "title": "Service Degradation Affecting Zoom Billing and Payments Pages.",
+   "title": "Service Degradation Affecting Zoom Billing and Payments Pages",
    "severity": "minor",
    "status": "resolved",
    "started_at": "2026-12-04T09:00:54Z",
@@ -110,7 +447,7 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore",
+   "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to SingTel Singapore",
    "severity": "minor",
    "status": "identified",
    "started_at": "2026-12-04T08:07:50Z",
@@ -120,6 +457,26 @@
     "Voice, APAC"
    ],
    "updates": [
+    {
+     "at": "2026-12-04T15:45:39Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Singapore. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T13:40:09Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Singapore. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T12:38:59Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to SingTel network subscribers in Singapore. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T11:25:59Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Singapore. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-04T09:11:25Z",
      "status": "identified",
@@ -323,14 +680,24 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to Lebara Germany",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-03T18:14:48Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-04T12:52:08Z",
+   "duration_min": 1117,
    "components": [
     "SMS, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-04T12:52:08Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Lebara network subscribers in Germany is operating normally."
+    },
+    {
+     "at": "2026-12-04T11:57:59Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in Germany and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-04T07:52:07Z",
      "status": "monitoring",
@@ -412,14 +779,24 @@
    "kind": "feed",
    "title": "SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-03T16:55:14Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-04T13:40:54Z",
+   "duration_min": 1245,
    "components": [
     "SMS, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-04T13:40:54Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Lebara network subscribers in the United Kingdom is operating normally."
+    },
+    {
+     "at": "2026-12-04T12:06:29Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in the United Kingdom and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-04T07:51:22Z",
      "status": "monitoring",
@@ -15585,7 +15962,7 @@
     {
      "at": "2026-11-10T00:05:52Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On November 9, 2026, between 22:47 UTC and 23:46 UTC, the Copilot service was degraded, and users experienced elevated error rates when using several GPT models. GPT-5.3 Codex, GPT-5.6 Luna, and GPT-5.6 Sol were the most affected models. On average, the error rate was 12.89% and peaked at 55.24% of requests to these models. Other GPT models, including GPT-6.1 Sol and GPT-6 Luna, also had elevated errors at lower rates. Models from other providers were not affected. This was due to an outage at one of our upstream model providers.<br /><br />The incident was mitigated when the upstream provider recovered.<br /><br />We are working to improve how Copilot routes around a failing model endpoint. This includes retrying more effectively during partial outages, moving traffic (including long-lived sessions) to healthy endpoints faster, making Fusion avoid degraded models, and adding redundant serving paths for models that rely on a single endpoint. These changes will reduce the impact of issues like this one in the future."
     },
     {
      "at": "2026-11-09T23:59:44Z",
@@ -15621,7 +15998,7 @@
    "url": "https://stspg.io/t5gqmprtrdf2",
    "cause": "third-party",
    "cause_basis": "provider",
-   "cause_evidence": "...products and IDE surfaces due to an issue with an upstream model provider. We recommend choosing another mod..."
+   "cause_evidence": "...affected. This was due to an outage at one of our upstream model providers.<br /><br />The incident was miti..."
   },
   {
    "key": "openai:01M7193DWYRFWQM5W6E3VZ7TM7",
