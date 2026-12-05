@@ -1,7 +1,218 @@
 {
- "generated_at": "2026-12-04T19:54:39Z",
- "count": 1183,
+ "generated_at": "2026-12-05T02:29:46Z",
+ "count": 1188,
  "incidents": [
+  {
+   "key": "coinbase:jflf3qr8qjvn",
+   "source": "coinbase",
+   "service": "Coinbase",
+   "category": "bank",
+   "kind": "feed",
+   "title": "Delayed Sends - Ethereum and Base Networks",
+   "severity": "none",
+   "status": "investigating",
+   "started_at": "2026-12-05T01:25:01Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-05T01:25:01Z",
+     "status": "investigating",
+     "body": "Some users may experience delayed sends on the Ethereum, and Base networks. Receives, Buys, sells, and fiat withdrawals/deposits remain unaffected. We're working on this issue and will provide updates as soon as possible. Your funds are safe."
+    }
+   ],
+   "url": "https://stspg.io/d3h0jssbh8zv",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:662d5018vbn2",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Voice API Errors Modifying Calls",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-04T23:10:05Z",
+   "resolved_at": "2026-12-05T00:39:23Z",
+   "duration_min": 89,
+   "components": [
+    "PSTN"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-05T00:39:23Z",
+     "status": "resolved",
+     "body": "We have monitored and resolved the issue with the Voice API. All services are now operating normally at this time."
+    },
+    {
+     "at": "2026-12-04T23:36:54Z",
+     "status": "monitoring",
+     "body": "Our engineers have mitigated the issue and are monitoring system performance. Call modifications through the REST API are returning to normal. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T23:25:54Z",
+     "status": "identified",
+     "body": "We have identified an issue where a subset of calls encounter errors when modifying in-progress calls through the REST API. This is affecting call update requests that include TwiML, while other Voice Calls API actions such as creating, fetching, and ending calls are operating normally. Customers may see HTTP 500 responses or timeouts when attempting these call modifications. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T23:10:06Z",
+     "status": "investigating",
+     "body": "We are investigating an issue with Programmable Voice. Users may experience errors when modifying voice calls. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/97xhbf0s3vyf",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "openai:01M91KSA0G2CSC3N9HSRBXSWJC",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Elevated error rates in the Agents API",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-04T22:46:18Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-05T00:29:23Z",
+     "status": "monitoring",
+     "body": "We\u2019ve applied a mitigation and error rates in the Agents API have decreased. We\u2019re monitoring to make sure the improvement holds."
+    },
+    {
+     "at": "2026-12-04T23:47:18Z",
+     "status": "investigating",
+     "body": "We\u2019re continuing to investigate elevated error rates in the Agents API. We\u2019ll update as we know more."
+    },
+    {
+     "at": "2026-12-04T23:16:30Z",
+     "status": "investigating",
+     "body": "We\u2019re continuing to investigate elevated error rates in the Agents API. We\u2019ll update as we know more."
+    },
+    {
+     "at": "2026-12-04T22:46:18Z",
+     "status": "investigating",
+     "body": "We\u2019re investigating elevated error rates affecting requests to the Agents API."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:8xps7rlanp4j",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Workers for Platforms deploy errors in Wrangler",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-04T22:39:46Z",
+   "resolved_at": "2026-12-04T23:39:46Z",
+   "duration_min": 59,
+   "components": [
+    "Workers"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-04T23:39:46Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-04T23:33:51Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-04T22:39:46Z",
+     "status": "identified",
+     "body": "Cloudflare has identified an issue impacting new Workers for Platforms scripts being deployed through Wrangler. We are working to mitigate the issue."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/8xps7rlanp4j",
+   "cause": "software-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...impacting new Workers for Platforms scripts being deployed through Wrangler. We are working to mitigate the..."
+  },
+  {
+   "key": "twilio:sxlg5n9zm5n4",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Voice Call Failures between a Subset of Twilio Phone Numbers and Multiple Networks in Romania",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-04T21:57:28Z",
+   "resolved_at": "2026-12-05T02:09:32Z",
+   "duration_min": 252,
+   "components": [
+    "Voice, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-05T02:09:32Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Romania are operating normally."
+    },
+    {
+     "at": "2026-12-05T01:57:08Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Romania and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T23:56:35Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Romania and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T23:40:10Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Romania. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T23:24:08Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Romania. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T23:08:48Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Phone Numbers to network subscribers in Romania. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T22:18:32Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Phone Numbers to network subscribers in Romania. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 49 minutes or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T22:07:26Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Mobile Numbers to network subscribers in Romania. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-04T21:57:28Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Mobile Numbers to network subscribers in Romania. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/zc4pqvvgk91v",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "cloudflare:2t8v134lo6g8",
    "source": "cloudflare",
@@ -67,14 +278,19 @@
    "kind": "feed",
    "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to Telekom Germany",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-04T15:57:27Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-04T23:00:21Z",
+   "duration_min": 422,
    "components": [
     "SMS, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-04T23:00:21Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from a subset of Twilio Long Codes to Telekom network subscribers in Germany is operating normally."
+    },
     {
      "at": "2026-12-04T19:11:27Z",
      "status": "monitoring",
@@ -146,14 +362,24 @@
    "kind": "feed",
    "title": "SMS Delivery Failures from Twilio to Telefonica Peru",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-04T14:30:40Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-04T22:03:30Z",
+   "duration_min": 452,
    "components": [
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-04T22:03:30Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Telefonica network subscribers in Peru is operating normally."
+    },
+    {
+     "at": "2026-12-04T21:47:37Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Telefonica network subscribers in Peru and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-04T19:47:06Z",
      "status": "monitoring",
@@ -211,6 +437,11 @@
     "SMS, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-04T20:53:10Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Bouygues Telecom network subscribers in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-04T16:52:07Z",
      "status": "identified",
@@ -315,14 +546,24 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to Lebara France",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-04T10:42:30Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-04T23:50:34Z",
+   "duration_min": 788,
    "components": [
     "SMS, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-04T23:50:34Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Lebara network subscribers in France is operating normally."
+    },
+    {
+     "at": "2026-12-04T21:47:58Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Lebara network subscribers in France and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-04T17:52:24Z",
      "status": "investigating",
@@ -6135,7 +6376,7 @@
     {
      "at": "2026-11-25T12:03:55Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On November 25, 2026, from 11:34 to 11:54 UTC, GitHub Copilot users experienced increased errors when using MAI Code 2. On average, 15.6% of requests failed, with a peak of 33.3%. Errors returned to normal by 11:55 UTC. Other models were not affected.<br /><br />Similar MAI Code 2 error spikes occurred at 08:41\u201309:05, 12:29\u201312:39, and 15:49\u201316:09 UTC. These were separate periods and are not included in the incident figures above.<br /><br />Bursts of anomalous traffic sent prompts that couldn't use cached data, overloading available processing capacity and causing requests to fail. Since this incident, we've added guardrails to handle anomalous usage, increased capacity, and adjusted capacity planning to leave more headroom. We're also adding alerts so we can catch this kind of overload sooner."
     },
     {
      "at": "2026-11-25T11:58:52Z",
@@ -6149,9 +6390,9 @@
     }
    ],
    "url": "https://stspg.io/djn1brd9cmzj",
-   "cause": "third-party",
+   "cause": "capacity-overload",
    "cause_basis": "provider",
-   "cause_evidence": "...and IDE surfaces. This is due to an issue with an upstream model provider. While we work with them to resolv..."
+   "cause_evidence": "...affic sent prompts that couldn't use cached data, overloading available processing capacity and causing requ..."
   },
   {
    "key": "openai:01M898HVZGXFV2XC4775CG9GF8",
