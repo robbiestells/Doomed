@@ -1,7 +1,153 @@
 {
- "generated_at": "2026-12-05T12:08:28Z",
- "count": 1190,
+ "generated_at": "2026-12-05T19:31:15Z",
+ "count": 1194,
  "incidents": [
+  {
+   "key": "coinbase:h0k232jxtfhh",
+   "source": "coinbase",
+   "service": "Coinbase",
+   "category": "bank",
+   "kind": "feed",
+   "title": "Degraded Performance - EFT Deposits",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-05T17:34:08Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "EFT (Canada)"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-05T17:34:08Z",
+     "status": "investigating",
+     "body": "Some users may be unable to complete EFT deposits. EFT withdrawals are not impacted. Our team is investigating and will provide an update shortly. Your funds are safe."
+    }
+   ],
+   "url": "https://stspg.io/0tshst6p4z70",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:hy3lj647bygg",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Elevated R2 error rates in Dar es Salaam",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-05T15:58:01Z",
+   "resolved_at": "2026-12-05T16:13:01Z",
+   "duration_min": 14,
+   "components": [
+    "Dar es Salaam, Tanzania - (DAR)",
+    "R2"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-05T16:13:01Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-05T16:07:39Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-05T15:58:01Z",
+     "status": "investigating",
+     "body": "Requests to R2 in Dar es Salaam (DAR) may experience higher error rates."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/hy3lj647bygg",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:u03uuo520xhp",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-05T14:08:13Z",
+   "resolved_at": "2026-12-05T16:55:59Z",
+   "duration_min": 167,
+   "components": [
+    "Pages",
+    "Workers Builds",
+    "Workflows"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-05T16:55:59Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-05T14:50:54Z",
+     "status": "investigating",
+     "body": "We are seeing increased latency and errors for Workflows in the Western North America region (WNAM). Additionally, some users of Pages and Workers Builds may experience errors when starting builds.\n\nWe are still investigating this issue."
+    },
+    {
+     "at": "2026-12-05T14:08:13Z",
+     "status": "investigating",
+     "body": "We are seeing Increased latency and errors for Workflows in Western North America region (WNAM).\nWe are currently investigating this issue."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/u03uuo520xhp",
+   "cause": "network",
+   "cause_basis": "provider",
+   "cause_evidence": "...We are seeing increased latency and errors for Workflows in the Western North Ame..."
+  },
+  {
+   "key": "twilio:6bh4gmrdvv6c",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to MTN Nigeria",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-05T13:24:51Z",
+   "resolved_at": "2026-12-05T16:52:49Z",
+   "duration_min": 207,
+   "components": [
+    "SMS, Middle East & Africa"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-05T16:52:49Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to MTN network subscribers in Nigeria is operating normally."
+    },
+    {
+     "at": "2026-12-05T14:50:16Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to MTN network subscribers in Nigeria and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-05T13:48:08Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Nigeria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-05T13:24:51Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Nigeria. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/yl0jw8bnkpqj",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:ycwqz0sbrgzm",
    "source": "twilio",
@@ -18,6 +164,16 @@
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-05T16:29:33Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Telefonica network subscribers in Peru and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-05T12:22:50Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Telefonica network subscribers in Peru and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-05T10:21:54Z",
      "status": "monitoring",
@@ -175,13 +331,18 @@
    "category": "ai",
    "kind": "feed",
    "title": "Elevated error rates in the Agents API",
-   "severity": "minor",
-   "status": "monitoring",
+   "severity": "major",
+   "status": "resolved",
    "started_at": "2026-12-04T22:46:18Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-05T19:20:24Z",
+   "duration_min": 1234,
    "components": [],
    "updates": [
+    {
+     "at": "2026-12-05T19:20:24Z",
+     "status": "resolved",
+     "body": "All affected services are operating normally again as of 4:30 PM PST 12/4. We\u2019re sorry for the disruption, and we appreciate your patience."
+    },
     {
      "at": "2026-12-05T00:29:23Z",
      "status": "monitoring",

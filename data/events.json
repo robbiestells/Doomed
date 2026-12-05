@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T12:08:28Z",
+ "generated_at": "2026-12-05T19:31:20Z",
  "count": 300,
  "events": [
   {
@@ -117,10 +117,10 @@
    "key": "news:Delta:2026-12-03",
    "brand": "Delta",
    "category": "transport",
-   "title": "Delta Airlines Hit By Tech Outage, \u2018Small Number\u2019 of Flights Delayed",
+   "title": "Delta Air Lines\u2019 second outage has travelers bracing for worse",
    "first_reported": "2026-12-03",
    "last_reported": "2026-12-04",
-   "articles": 26,
+   "articles": 27,
    "evidence_pages": 1,
    "outlets": 24,
    "cause": "software-change",
@@ -961,9 +961,9 @@
    "title": "FAA aviation outage disrupts 20,000 US flights as router failure suspected",
    "first_reported": "2026-11-24",
    "last_reported": "2026-12-02",
-   "articles": 27,
+   "articles": 28,
    "evidence_pages": 0,
-   "outlets": 18,
+   "outlets": 19,
    "cause": "unknown",
    "cause_basis": null,
    "cause_evidence": null,
@@ -1839,7 +1839,7 @@
     "manual",
     "news"
    ],
-   "articles": 527,
+   "articles": 533,
    "first_reported": "2026-11-12",
    "last_reported": "2026-11-14",
    "other_industry": true,

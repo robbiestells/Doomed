@@ -1,6 +1,12 @@
 {
- "count": 47,
+ "count": 48,
  "events": [
+  {
+   "key": "openai:01M91KSA0G2CSC3N9HSRBXSWJC",
+   "service": "OpenAI",
+   "title": "Elevated error rates in the Agents API",
+   "first_reported": "2026-12-04"
+  },
   {
    "key": "openai:01M8Q3A3E2TK4QGQPWT2TBS7YZ",
    "service": "OpenAI",
