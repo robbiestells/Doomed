@@ -1,7 +1,96 @@
 {
- "generated_at": "2026-12-05T02:29:46Z",
- "count": 1188,
+ "generated_at": "2026-12-05T12:08:28Z",
+ "count": 1190,
  "incidents": [
+  {
+   "key": "twilio:ycwqz0sbrgzm",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Failures from Twilio to Telefonica Peru",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-05T03:51:41Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Latin America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-05T10:21:54Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Telefonica network subscribers in Peru and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-05T10:03:53Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from Twilio to Telefonica network subscribers in Peru. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-05T07:57:59Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from Twilio to Telefonica network subscribers in Peru. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-05T06:56:09Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from Twilio to Telefonica network subscribers in Peru. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-05T06:54:10Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery failures from Twilio to Telefonica network subscribers in Peru. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-05T04:53:42Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery failures from Twilio to Telefonica network subscribers in Peru. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-05T03:51:41Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery failures from Twilio to Telefonica network subscribers in Peru. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/w9hw7qv8zs8r",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "zoom:9ngjwvlryh3r",
+   "source": "zoom",
+   "service": "Zoom",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Service Degradation Affecting Zoom AI Suite Website",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-05T02:44:01Z",
+   "resolved_at": "2026-12-05T03:01:38Z",
+   "duration_min": 17,
+   "components": [
+    "Zoom AICW"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-05T03:01:38Z",
+     "status": "resolved",
+     "body": "This incident has been resolved and the affected services have been restored."
+    },
+    {
+     "at": "2026-12-05T02:44:01Z",
+     "status": "monitoring",
+     "body": "On December 05, 2026, Between 02:14 UTC - 02:40 UTC, users might have experienced issue with accessing Zoom AI Suite Website. The issue has been successfully resolved.\n\nOur team will continue to monitor the situation closely and keep you informed of any further developments."
+    }
+   ],
+   "url": "https://stspg.io/zh2dyzz43jt4",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "coinbase:jflf3qr8qjvn",
    "source": "coinbase",
@@ -10,12 +99,22 @@
    "kind": "feed",
    "title": "Delayed Sends - Ethereum and Base Networks",
    "severity": "none",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-05T01:25:01Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-05T02:51:53Z",
+   "duration_min": 86,
    "components": [],
    "updates": [
+    {
+     "at": "2026-12-05T02:51:53Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-05T02:51:49Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
     {
      "at": "2026-12-05T01:25:01Z",
      "status": "investigating",
@@ -438,6 +537,11 @@
    ],
    "updates": [
     {
+     "at": "2026-12-05T04:53:48Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Bouygues Telecom network subscribers in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
+    {
      "at": "2026-12-04T20:53:10Z",
      "status": "identified",
      "body": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Bouygues Telecom network subscribers in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
@@ -700,14 +804,29 @@
    "kind": "feed",
    "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-04T08:07:50Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-05T06:03:25Z",
+   "duration_min": 1315,
    "components": [
     "Voice, APAC"
    ],
    "updates": [
+    {
+     "at": "2026-12-05T06:03:25Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and voice calls from Twilio Phone Numbers to network subscribers in Singapore are operating normally."
+    },
+    {
+     "at": "2026-12-05T05:59:24Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Singapore and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-05T03:46:39Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to SingTel network subscribers in Singapore. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-04T19:46:10Z",
      "status": "identified",
