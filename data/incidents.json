@@ -1,7 +1,99 @@
 {
- "generated_at": "2026-12-05T20:37:52Z",
- "count": 1194,
+ "generated_at": "2026-12-06T02:24:09Z",
+ "count": 1197,
  "incidents": [
+  {
+   "key": "openai:01M94FTRJS73YW2AP7XEB4WSES",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Delayed sign-in verification in ChatGPT",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-06T01:34:55Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-06T01:34:55Z",
+     "status": "identified",
+     "body": "We have identified that some users may have trouble signing in to ChatGPT because push notifications for multi-factor authentication are delayed or fail to arrive.\n\nWe are working on implementing a mitigation."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01M94FTRJS73YW2AP7XEB4WSES",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "openai:01M944191D1M1Z7RX5S060K8Y5",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Elevated errors in ChatGPT conversations",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-05T22:08:45Z",
+   "resolved_at": "2026-12-06T01:29:11Z",
+   "duration_min": 200,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-06T01:29:11Z",
+     "status": "resolved",
+     "body": "All affected services are operating normally again. We\u2019re sorry for the disruption, and we appreciate your patience."
+    },
+    {
+     "at": "2026-12-05T22:25:43Z",
+     "status": "monitoring",
+     "body": "Error rates for ChatGPT conversations have decreased after mitigation. We\u2019re monitoring to make sure the improvement holds."
+    },
+    {
+     "at": "2026-12-05T22:08:45Z",
+     "status": "investigating",
+     "body": "We\u2019re investigating elevated error rates affecting some ChatGPT conversations."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01M944191D1M1Z7RX5S060K8Y5",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:nkg8k3b47m44",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Elevated R2 errors for buckets in Western North America",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-05T21:28:34Z",
+   "resolved_at": "2026-12-05T22:13:57Z",
+   "duration_min": 45,
+   "components": [
+    "R2"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-05T22:13:57Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-05T21:28:34Z",
+     "status": "investigating",
+     "body": "We are investigating an issue where requests to R2 buckets in Western North America may experience elevated error rates."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/nkg8k3b47m44",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "coinbase:h0k232jxtfhh",
    "source": "coinbase",
@@ -156,14 +248,19 @@
    "kind": "feed",
    "title": "SMS Delivery Failures from Twilio to Telefonica Peru",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-05T03:51:41Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-05T22:48:24Z",
+   "duration_min": 1136,
    "components": [
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-05T22:48:24Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Telefonica network subscribers in Peru is operating normally."
+    },
     {
      "at": "2026-12-05T16:29:33Z",
      "status": "monitoring",
@@ -697,6 +794,11 @@
     "SMS, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-05T20:54:28Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Bouygues Telecom network subscribers in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-05T04:53:48Z",
      "status": "identified",
