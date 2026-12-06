@@ -1,7 +1,78 @@
 {
- "generated_at": "2026-12-06T02:24:09Z",
- "count": 1197,
+ "generated_at": "2026-12-06T12:05:47Z",
+ "count": 1199,
  "incidents": [
+  {
+   "key": "coinbase:5mkcx5vmpgky",
+   "source": "coinbase",
+   "service": "Coinbase",
+   "category": "bank",
+   "kind": "feed",
+   "title": "Bank Payment Unavailable - Interac (Canada)",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-06T09:24:21Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Coinbase - Website",
+    "Coinbase - Mobile",
+    "Interac (Canada)"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-06T10:41:12Z",
+     "status": "monitoring",
+     "body": "Interac deposits and withdrawals in Canada have been restored and are operating normally. We are monitoring the situation to ensure full stability. We will provide a further update shortly."
+    },
+    {
+     "at": "2026-12-06T09:24:21Z",
+     "status": "investigating",
+     "body": "We are aware that some customers in Canada may be unable to deposit or withdraw using Interac at this time. Our team is investigating this issue and will provide an update shortly. Your funds are safe."
+    }
+   ],
+   "url": "https://stspg.io/2rvl09c3fs6r",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:qbqc2fjrr010",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Issue Preventing Account-Related Emails",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-06T06:14:04Z",
+   "resolved_at": "2026-12-06T07:50:54Z",
+   "duration_min": 96,
+   "components": [
+    "Other"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-06T07:50:54Z",
+     "status": "resolved",
+     "body": "Our engineers have monitored the fix and confirmed that the issue preventing account-related emails such as password resets, signup confirmations, and user invitations from being sent is resolved. All email delivery services are now operating normally. Thank you for your patience."
+    },
+    {
+     "at": "2026-12-06T07:10:47Z",
+     "status": "investigating",
+     "body": "We are currently experiencing an issue preventing account-related emails such as password resets, signup confirmations, and user invitations from being sent. Our team is investigating and working to restore delivery.We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-06T06:14:04Z",
+     "status": "investigating",
+     "body": "We are currently experiencing an issue preventing account-related emails such as password resets, signup confirmations, and user invitations from being sent. Our team is investigating and working to restore delivery.We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/wjy8zzlkhn04",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "openai:01M94FTRJS73YW2AP7XEB4WSES",
    "source": "openai",
@@ -10,12 +81,22 @@
    "kind": "feed",
    "title": "Delayed sign-in verification in ChatGPT",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-06T01:34:55Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-06T02:58:59Z",
+   "duration_min": 84,
    "components": [],
    "updates": [
+    {
+     "at": "2026-12-06T03:50:40Z",
+     "status": "resolved",
+     "body": "All affected services are operating normally again. We\u2019re sorry for the disruption, and we appreciate your patience."
+    },
+    {
+     "at": "2026-12-06T02:58:59Z",
+     "status": "resolved",
+     "body": "All affected services are operating normally again. We\u2019re sorry for the disruption, and we appreciate your patience."
+    },
     {
      "at": "2026-12-06T01:34:55Z",
      "status": "identified",
