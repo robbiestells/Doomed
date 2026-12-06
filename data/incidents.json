@@ -1,7 +1,44 @@
 {
- "generated_at": "2026-12-06T12:05:47Z",
- "count": 1199,
+ "generated_at": "2026-12-06T19:30:04Z",
+ "count": 1200,
  "incidents": [
+  {
+   "key": "cloudflare:o8s8o1hjhjmi",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Elevated R2 errors in Tel Aviv region",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-06T19:09:01Z",
+   "resolved_at": "2026-12-06T19:25:05Z",
+   "duration_min": 16,
+   "components": [
+    "R2"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-06T19:25:05Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-06T19:19:36Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-06T19:09:01Z",
+     "status": "investigating",
+     "body": "We are investigating an issue where requests to R2 in Tel Aviv region might experience elevated error rates."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/o8s8o1hjhjmi",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "coinbase:5mkcx5vmpgky",
    "source": "coinbase",
@@ -10,16 +47,21 @@
    "kind": "feed",
    "title": "Bank Payment Unavailable - Interac (Canada)",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-06T09:24:21Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-06T13:57:22Z",
+   "duration_min": 273,
    "components": [
     "Coinbase - Website",
     "Coinbase - Mobile",
     "Interac (Canada)"
    ],
    "updates": [
+    {
+     "at": "2026-12-06T13:57:22Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
     {
      "at": "2026-12-06T10:41:12Z",
      "status": "monitoring",
@@ -4196,7 +4238,7 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt",
+   "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt",
    "severity": "minor",
    "status": "identified",
    "started_at": "2026-11-30T13:45:49Z",
@@ -4206,6 +4248,21 @@
     "Voice, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-06T18:31:18Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-06T16:30:44Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-06T15:29:01Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-01T16:37:27Z",
      "status": "identified",

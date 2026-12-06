@@ -1,10 +1,10 @@
 first_reported,last_reported,service,category,title,severity,cause,cause_basis,ai_link,ai_service_affected,ai_evidence,articles,sources,key
 2026-12-03,2026-12-03,GitHub,developer,Disruption with some GitHub services,critical,capacity-overload,provider,none,True,,0,status-page,github:1hp0szvgfvx1
 2026-12-03,2026-12-03,Dropbox,saas,Replay is not working as expected for some users,critical,unknown,,none,False,,0,status-page,dropbox:kt1s6jh7c03p
-2026-12-03,2026-12-04,Delta,transport,Delta Air Lines’ second outage has travelers bracing for worse,reported,software-change,press,none,False,,27,news,news:Delta:2026-12-03
+2026-12-03,2026-12-05,Delta,transport,Delta Air Lines’ second outage has travelers bracing for worse,reported,software-change,press,none,False,,32,news,news:Delta:2026-12-03
 2026-12-02,2026-12-02,GitHub,developer,Incident with Webhooks and Actions,critical,capacity-overload,provider,none,False,,0,status-page,github:121bhnw0ptrb
 2026-12-02,2026-12-03,1Password,saas,Elevated latency and timeouts on Events API,major,network,provider,none,False,,0,status-page,onepassword:yxqxn0xztgc1
-2026-12-02,2026-12-02,Wells Fargo,bank,Banking outage hits Wells Fargo as customers report losing access to their money,reported,unknown,,none,False,,7,news,news:Wells Fargo:2026-12-02
+2026-12-02,2026-12-03,Wells Fargo,bank,Banking outage hits Wells Fargo as customers report losing access to their money,reported,capacity-overload,press,none,False,,8,news,news:Wells Fargo:2026-12-02
 2026-12-01,2026-12-02,Cloudflare,cdn-network,Elevated errors for R2 uploads in Eastern North America,major,unknown,,none,False,,0,status-page,cloudflare:0s1hpgsin7u8
 2026-12-01,2026-12-01,GitHub,developer,Increased latency for GitHub notifications,major,network,provider,none,False,,0,status-page,github:r2ffm5ty5sfc
 2026-12-01,2026-12-01,Coinbase,bank,Paused Sends/Receives - Cosmos (ATOM),major,unknown,,none,False,,0,status-page,coinbase:jmq31z9j8tnq
@@ -32,9 +32,9 @@ first_reported,last_reported,service,category,title,severity,cause,cause_basis,a
 2026-11-16,2026-11-25,United Airlines,transport,1.5-hour-long system outage forces United Airlines to delay departing flights,reported,unknown,,none,False,,126,news,news:United Airlines:2026-11-16
 2026-11-15,2026-11-16,AWS,cloud,AWS Restores Services in US-EAST-1 After Hours-Long Outage Disrupts Cloud Operations,reported,unknown,,none,False,,7,news,news:AWS:2026-11-15
 2026-11-13,2026-11-13,GitHub,developer,Incident with Pull Requests,major,config-change,provider,none,False,,0,status-page,github:1xzmt89vv61l
-2026-11-13,2026-11-22,FAA,transport,FAA ground stop sparks cyberattack questions. Here’s what officials are saying,reported,network,press,none,False,,15,news,news:FAA:2026-11-13
 2026-11-13,2026-11-15,Google Cloud,cloud,CNA938 Rewind - Google Cloud outage exposes risks: Are banks too dependent on Big Tech?,reported,unknown,,none,False,,4,news,news:Google Cloud:2026-11-13
-2026-11-12,2026-11-14,Microsoft 365 / Outlook,saas,"Outlook, Teams, Copilot outage; secure-connection process overwhelmed on servers",critical,software-change,override,cited-cause,True,Microsoft president warns of ongoing tech outages due to AI security threats,533,manual|news,manual:2026-11-12-microsoft-365
+2026-11-13,2026-11-22,FAA,transport,FAA ground stop sparks cyberattack questions. Here’s what officials are saying,reported,network,press,none,False,,15,news,news:FAA:2026-11-13
+2026-11-12,2026-11-14,Microsoft 365 / Outlook,saas,"Outlook, Teams, Copilot outage; secure-connection process overwhelmed on servers",critical,software-change,override,cited-cause,True,Microsoft president warns of ongoing tech outages due to AI security threats,534,manual|news,manual:2026-11-12-microsoft-365
 2026-11-11,2026-11-11,GitHub,developer,"Impact across multiple GitHub products including Actions, Pages, and Copilot products.",critical,software-change,provider,none,True,,0,status-page,github:dvy0t3mvh1lg
 2026-11-10,2026-11-10,Notion,saas,Some Notion Agent sessions may hang or stop updating,major,unknown,,none,False,,0,status-page,notion:01M73GD2431C577QYYH7W6TMNQ
 2026-11-10,2026-11-10,GitHub,developer,Incident with Git Operations and Pull Requests,critical,capacity-overload,provider,none,False,,0,status-page,github:hnf21m9jkl3c

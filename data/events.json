@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T12:05:48Z",
+ "generated_at": "2026-12-06T19:30:09Z",
  "count": 300,
  "events": [
   {
@@ -119,10 +119,10 @@
    "category": "transport",
    "title": "Delta Air Lines\u2019 second outage has travelers bracing for worse",
    "first_reported": "2026-12-03",
-   "last_reported": "2026-12-04",
-   "articles": 27,
+   "last_reported": "2026-12-05",
+   "articles": 32,
    "evidence_pages": 1,
-   "outlets": 24,
+   "outlets": 29,
    "cause": "software-change",
    "cause_basis": "press",
    "cause_evidence": "...Delta Airlines release statement after reports of outage...",
@@ -130,11 +130,11 @@
    "ai_link": "none",
    "ai_evidence": null,
    "urls": [
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wYVZ2Q0JCWFByNVVrYlROVll2bFBRSGpmaVBLdWJCSTBET1hkZDl1VlZVNy1fLXlaZ0xhZVdmZzFsQTk5Z3RzUm5KWkNwWjZHbWNvaGxpbV9wRm1HNC1VX3JxcmFiRDdhd0wzaDBNbDRJYTBqekNEYThB?oc=5",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYWJ3elVPODZHbk5Gd1FIXzN0VFY4eHJBZERzNzlGSG41aGtTY1I5QWJMSDQwQ2JYOHVDamhRbVE4bEdVYkc1WllIQ1JCRktaTXI1QVpnel84MklvRi1TeTVORU5oUG5VRmsyRnloa29uU243bUNIbnM5YlNuSU5ISnJpTTJPS1o1?oc=5",
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBlVTVOUUIwMnB1UnY4MVl3bGxwNVdXSExvbUxsODFybzZBLVhmZl9UQVh2cFVzRVlRd09LTkZmMGE0clktZGRSbUZDRVE4OVl4Q1JDaVZBczloV0c3T2wtQ1FCaw?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE94enR3U05HMUpib3dHXzZZUEZVOFhWbFJjZ2xtRmpTdFFYOWtjV3VRakUxOUtSQ25QZmNsNnBOOWRyaHZUYUplLUFPZ2hFTDUzUFNZSEJzNVBXUmNLZHVVTzVINjBSZDM4M3E2QlVqdThkMWN4eDR5YXM1NTljSjg?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SN1VzMGVqTnY5emNGSWliSTJrdTRCeFJnNlcxMVRYNkJicTBGMndrNVQ0R1paQXRMSnNrNjJBdGRFYlZFS1VqdGt4bmJsWXdyN1NseFE3WnpIY1hDelF5aDNlZ1JkcnJ6dnQwQnVpcmdMd2VjREE?oc=5",
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5VFBnT3gtbzhKYTg2TGFmbWhYdWZzTlcwSlB4TmRoM3BpZGV0Qm9DOUJWVnZpZTRFR0RXeDY5dUR5NTJCNWotM1kxS1VhajFyN1VsTkZobThqUnRIU2lidVNyWQ?oc=5"
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SN1VzMGVqTnY5emNGSWliSTJrdTRCeFJnNlcxMVRYNkJicTBGMndrNVQ0R1paQXRMSnNrNjJBdGRFYlZFS1VqdGt4bmJsWXdyN1NseFE3WnpIY1hDelF5aDNlZ1JkcnJ6dnQwQnVpcmdMd2VjREE?oc=5"
    ],
    "service": "Delta",
    "kind": "news",
@@ -328,13 +328,13 @@
    "category": "bank",
    "title": "Banking outage hits Wells Fargo as customers report losing access to their money",
    "first_reported": "2026-12-02",
-   "last_reported": "2026-12-02",
-   "articles": 7,
+   "last_reported": "2026-12-03",
+   "articles": 8,
    "evidence_pages": 2,
-   "outlets": 5,
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null,
+   "outlets": 6,
+   "cause": "capacity-overload",
+   "cause_basis": "press",
+   "cause_evidence": "...Wells Fargo online banking outage reports surge as customers face login issues...",
    "other_industry": true,
    "ai_link": "none",
    "ai_evidence": null,
@@ -1746,6 +1746,40 @@
    "life_impact": "work"
   },
   {
+   "key": "news:Google Cloud:2026-11-13",
+   "brand": "Google Cloud",
+   "category": "cloud",
+   "title": "CNA938 Rewind - Google Cloud outage exposes risks: Are banks too dependent on Big Tech?",
+   "first_reported": "2026-11-13",
+   "last_reported": "2026-11-15",
+   "articles": 4,
+   "evidence_pages": 0,
+   "outlets": 4,
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "other_industry": true,
+   "ai_link": "none",
+   "ai_evidence": null,
+   "urls": [
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWUhzY1FUQ29IUDVLZkpQdFlJcktHdnVjWm0yX2F3NFl5LVBvcGhxYm9NZUo2U3dWMEFfeWhrQ1JXZE53ZHlnSGZ6QlBuWnBRYkhMbW91cFdtUDBNWFkzN2djVUszdllFdHFieHNLZEJ0ZUJCOHJHZm9nN3dwcl9qYUxyenVuWUM2MUVCZEpvZTl3SUszUWU3ZmJvZVFzYTdMUDdpVEhlWFRpdHJfWFZMNGJnZDJPS0FHbno2MTJNUlUtY3hqSEE?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRFAxeHZCMWVFMXZTbVVJUXJfeWVVQmtCT1ZRdkpoZHN1NmpzM1l1ZGlZOWM3V0ZmMm5XNmpFX0FIdXpJenR6QngyUGZWUWFjc3FDbjVsMWJTcy1OeHBVNS1zYUQwZTFsdWN6cXJ6N0tLRGUta1hDb0VmUExPNG1lczJ5V0FHRlBWenBnWDJRRFNrZFVQTUJFdklZSXRSbE1YSUFGTWZMemdtRnM2R3lLQUV2NlN2WGxXVU5jZXZVd0RTUUhjZ3c?oc=5",
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNXdsOE44SVo3SFRwOEJWSEdWS0wtUTd0VlZCS2w5X1p5UFN5eWU0b3NXSk9JLXJuaEJ5X0JrWE5XWUxWX0tKOWtWOWFGYVhwSzY2ZThfRGdWellpWjZlSDQ1RWh2eWhkV09MTy1XX2x3bnlQRUp0M2lLR1l6bG4xMktQU2dVT1gxOUtLcW9DLU9VNG1WSkdBU1VUU29zS2VTTjJ1Tl9lSnZFMDZ5d0Q0T1JqV1NYNlgzMjlPN0hoMk1ydG9QdlBSdFFXTEQ5WTFGdkVFd21wVG9QdFZNbFl2Ny1hTHfSAegBQVVfeXFMUGkxUXlrRUNMcFBrNGc4UnM2MlZEWDRtY2FBVTZJU3FaaG1PSXBqQ29wWkdBSmFHS0NVWmRONDViYjlfTzZFSXhHemY4WEhwRVBjcVRHMjNzSWxsTFZqemZrUEItc1F2ZzRtVEI0TnVmUDA3azZ3eDVqSWt1WS1DZktCdGZiTFMyckJ4THlwRGt6VEZvaTB5VFFOaGFqZm5KY2hDQXBDMnViV3FNNVlybHJiTk1ITEc1eEtJUnlMcUM5Z2s5akNfTUhNSENSVW5fRkVrTlBodVhDTDB3MXZkTGFSQjlyUjVsYg?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE05Qk9QamNNejJiaDE1QVJCQlgzTzh2eE9mSm9Md2M3Z2EzUEFXRW1hUG5DcENPZS1LUkgwbG8xLWR5NEhDZnFESHF2QkJXMWVnLWlxOHFqRnhYOThETlptck04cWxha0ptLVQ4eFNnTF91WGhoeUI1X0dB?oc=5"
+   ],
+   "service": "Google Cloud",
+   "kind": "news",
+   "severity": "reported",
+   "sources": [
+    "news"
+   ],
+   "started_at": "2026-11-13T00:00:00Z",
+   "resolved_at": null,
+   "time_precision": "day",
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
+  {
    "key": "news:FAA:2026-11-13",
    "brand": "FAA",
    "category": "transport",
@@ -1781,40 +1815,6 @@
    "life_impact": "daily"
   },
   {
-   "key": "news:Google Cloud:2026-11-13",
-   "brand": "Google Cloud",
-   "category": "cloud",
-   "title": "CNA938 Rewind - Google Cloud outage exposes risks: Are banks too dependent on Big Tech?",
-   "first_reported": "2026-11-13",
-   "last_reported": "2026-11-15",
-   "articles": 4,
-   "evidence_pages": 0,
-   "outlets": 4,
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null,
-   "other_industry": true,
-   "ai_link": "none",
-   "ai_evidence": null,
-   "urls": [
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWUhzY1FUQ29IUDVLZkpQdFlJcktHdnVjWm0yX2F3NFl5LVBvcGhxYm9NZUo2U3dWMEFfeWhrQ1JXZE53ZHlnSGZ6QlBuWnBRYkhMbW91cFdtUDBNWFkzN2djVUszdllFdHFieHNLZEJ0ZUJCOHJHZm9nN3dwcl9qYUxyenVuWUM2MUVCZEpvZTl3SUszUWU3ZmJvZVFzYTdMUDdpVEhlWFRpdHJfWFZMNGJnZDJPS0FHbno2MTJNUlUtY3hqSEE?oc=5",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRFAxeHZCMWVFMXZTbVVJUXJfeWVVQmtCT1ZRdkpoZHN1NmpzM1l1ZGlZOWM3V0ZmMm5XNmpFX0FIdXpJenR6QngyUGZWUWFjc3FDbjVsMWJTcy1OeHBVNS1zYUQwZTFsdWN6cXJ6N0tLRGUta1hDb0VmUExPNG1lczJ5V0FHRlBWenBnWDJRRFNrZFVQTUJFdklZSXRSbE1YSUFGTWZMemdtRnM2R3lLQUV2NlN2WGxXVU5jZXZVd0RTUUhjZ3c?oc=5",
-    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNXdsOE44SVo3SFRwOEJWSEdWS0wtUTd0VlZCS2w5X1p5UFN5eWU0b3NXSk9JLXJuaEJ5X0JrWE5XWUxWX0tKOWtWOWFGYVhwSzY2ZThfRGdWellpWjZlSDQ1RWh2eWhkV09MTy1XX2x3bnlQRUp0M2lLR1l6bG4xMktQU2dVT1gxOUtLcW9DLU9VNG1WSkdBU1VUU29zS2VTTjJ1Tl9lSnZFMDZ5d0Q0T1JqV1NYNlgzMjlPN0hoMk1ydG9QdlBSdFFXTEQ5WTFGdkVFd21wVG9QdFZNbFl2Ny1hTHfSAegBQVVfeXFMUGkxUXlrRUNMcFBrNGc4UnM2MlZEWDRtY2FBVTZJU3FaaG1PSXBqQ29wWkdBSmFHS0NVWmRONDViYjlfTzZFSXhHemY4WEhwRVBjcVRHMjNzSWxsTFZqemZrUEItc1F2ZzRtVEI0TnVmUDA3azZ3eDVqSWt1WS1DZktCdGZiTFMyckJ4THlwRGt6VEZvaTB5VFFOaGFqZm5KY2hDQXBDMnViV3FNNVlybHJiTk1ITEc1eEtJUnlMcUM5Z2s5akNfTUhNSENSVW5fRkVrTlBodVhDTDB3MXZkTGFSQjlyUjVsYg?oc=5",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE05Qk9QamNNejJiaDE1QVJCQlgzTzh2eE9mSm9Md2M3Z2EzUEFXRW1hUG5DcENPZS1LUkgwbG8xLWR5NEhDZnFESHF2QkJXMWVnLWlxOHFqRnhYOThETlptck04cWxha0ptLVQ4eFNnTF91WGhoeUI1X0dB?oc=5"
-   ],
-   "service": "Google Cloud",
-   "kind": "news",
-   "severity": "reported",
-   "sources": [
-    "news"
-   ],
-   "started_at": "2026-11-13T00:00:00Z",
-   "resolved_at": null,
-   "time_precision": "day",
-   "ai_service_affected": false,
-   "life_impact": "work"
-  },
-  {
    "key": "manual:2026-11-12-microsoft-365",
    "service": "Microsoft 365 / Outlook",
    "category": "saas",
@@ -1839,7 +1839,7 @@
     "manual",
     "news"
    ],
-   "articles": 533,
+   "articles": 534,
    "first_reported": "2026-11-12",
    "last_reported": "2026-11-14",
    "other_industry": true,
