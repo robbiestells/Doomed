@@ -1,6 +1,12 @@
 {
- "count": 48,
+ "count": 49,
  "events": [
+  {
+   "key": "anthropic:ghh37vs48662",
+   "service": "Anthropic",
+   "title": "Elevated errors for multiple models",
+   "first_reported": "2026-12-07"
+  },
   {
    "key": "openai:01M91KSA0G2CSC3N9HSRBXSWJC",
    "service": "OpenAI",

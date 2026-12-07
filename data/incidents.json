@@ -1,7 +1,225 @@
 {
- "generated_at": "2026-12-07T02:38:01Z",
- "count": 1200,
+ "generated_at": "2026-12-07T13:42:47Z",
+ "count": 1206,
  "incidents": [
+  {
+   "key": "twilio:z3r4n1dpy4rk",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "New Requests Submitted via Exclusive Number Order Form Not Appearing in Zendesk Queues",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-07T13:28:34Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "PHONE NUMBERS"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-07T13:28:34Z",
+     "status": "investigating",
+     "body": "We are currently experiencing an issue affecting the Exclusive Number Order submission workflow. Newly created Exclusive Number requests submitted through the form are not appearing in our support queues, which may result in delayed processing or response times for new submissions.\nOur engineering team is actively investigating the root cause. We will provide our next update in 60 minutes or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/b0jtf2vjtzkn",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:s98xd8b3wjx5",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to BSNL India",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-07T12:12:07Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, APAC"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-07T13:20:27Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to BSNL network subscribers in India. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-07T12:18:15Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to BSNL network subscribers in India. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-07T12:12:07Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to BSNL network subscribers in India. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/qdwkwhd02lw4",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:h15xwj648p3d",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Airtel Nigeria",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-07T11:42:22Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Middle East & Africa"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-07T12:45:01Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel network subscribers in Nigeria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-07T11:44:36Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel network subscribers in Nigeria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-07T11:42:22Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel network subscribers in Nigeria. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/nw3dgnssxp1j",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "anthropic:ghh37vs48662",
+   "source": "anthropic",
+   "service": "Anthropic",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Elevated errors for multiple models",
+   "severity": "critical",
+   "status": "resolved",
+   "started_at": "2026-12-07T07:30:15Z",
+   "resolved_at": "2026-12-07T08:21:35Z",
+   "duration_min": 51,
+   "components": [
+    "claude.ai",
+    "Claude API (api.anthropic.com)",
+    "Claude Code",
+    "Claude Cowork"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-07T08:21:35Z",
+     "status": "resolved",
+     "body": "The issue affecting claude.ai, the Claude API, Claude Code, and Claude Cowork has been resolved. Impact occurred from 23:16 PT on December 6 / 07:16 UTC on December 7 to 00:09 PT / 08:09 UTC on December 7."
+    },
+    {
+     "at": "2026-12-07T08:03:20Z",
+     "status": "identified",
+     "body": "We have identified the cause of elevated errors on requests to multiple Claude models, most models have recovered. We will provide an update as soon as possible."
+    },
+    {
+     "at": "2026-12-07T07:30:16Z",
+     "status": "investigating",
+     "body": "We are currently investigating this issue."
+    }
+   ],
+   "url": "https://stspg.io/cqvbn61lxbwh",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:yfds4v5qxn2s",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Voice Call Failures and Post Dial Delay From a Subset of Twilio Phone Numbers to T-Mobile United States",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-07T07:22:30Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Voice, North America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-07T13:31:45Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from a Subset of Twilio Phone Numbers to T-Mobile network subscribers in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-07T10:43:32Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures and post dial delay from Twilio Phone Numbers to T-Mobile network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-07T08:42:08Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures and post dial delay from a Subset of Twilio Phone Numbers to network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-07T07:36:46Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures and post dial delay from Twilio Phone Numbers to network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-07T07:22:31Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing voice call failures and post dial delay from Twilio Phone Numbers to network subscribers in the United States. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/9zcnpyrkjgdq",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "openai:01M9771AXPCZWVY3RR7NRE11N6",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Elevated errors with ChatGPT conversations",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-07T02:58:56Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-07T03:01:35Z",
+     "status": "monitoring",
+     "body": "We\u2019ve applied a mitigation and are monitoring the affected services to confirm recovery."
+    },
+    {
+     "at": "2026-12-07T02:58:56Z",
+     "status": "identified",
+     "body": "We have identified that users are experiencing elevated errors for the impacted services.\n\nWe are working on implementing a mitigation."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01M9771AXPCZWVY3RR7NRE11N6",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "cloudflare:o8s8o1hjhjmi",
    "source": "cloudflare",
@@ -909,7 +1127,7 @@
    "kind": "feed",
    "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to Bouygues Telecom France",
    "severity": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started_at": "2026-12-04T13:40:18Z",
    "resolved_at": null,
    "duration_min": null,
@@ -917,6 +1135,11 @@
     "SMS, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-07T12:27:54Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to Bouygues Telecom network subscribers in France and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-06T20:55:29Z",
      "status": "identified",
@@ -3271,7 +3494,7 @@
     {
      "at": "2026-12-01T16:59:04Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On December 1, 2026, between approximately 14:00 UTC and 16:50 UTC, some users intermittently experienced errors when accessing or using Copilot Connectors (public preview). A failure in GitHub\u2019s request-routing infrastructure prevented some requests from reaching Copilot Connectors. Service recovered as the underlying infrastructure degradation was mitigated. We are working to improve our end-to-end monitoring to detect similar routing failures sooner."
     },
     {
      "at": "2026-12-01T16:55:36Z",
@@ -3290,9 +3513,9 @@
     }
    ],
    "url": "https://stspg.io/g5s9k33j80fq",
-   "cause": "third-party",
+   "cause": "config-change",
    "cause_basis": "provider",
-   "cause_evidence": "...lic preview). We are investigating issues with an upstream provider and exploring paths to mitigation...."
+   "cause_evidence": "...s (public preview). A failure in GitHub\u2019s request-routing infrastructure prevented some requests from reach..."
   },
   {
    "key": "openai:01M8S0Z6V5Y4DN225ZCHTWNE3Z",
@@ -4253,6 +4476,11 @@
     "Voice, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-07T06:32:22Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-06T22:31:46Z",
      "status": "identified",
