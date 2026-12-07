@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T20:38:59Z",
+ "generated_at": "2026-12-07T02:38:01Z",
  "count": 1200,
  "incidents": [
   {
@@ -917,6 +917,11 @@
     "SMS, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-06T20:55:29Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Bouygues Telecom network subscribers in France. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-05T20:54:28Z",
      "status": "identified",
@@ -4248,6 +4253,11 @@
     "Voice, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-06T22:31:46Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-06T18:31:18Z",
      "status": "identified",
