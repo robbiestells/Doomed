@@ -1,14 +1,41 @@
 {
- "generated_at": "2026-12-08T00:47:55Z",
- "count": 1216,
+ "generated_at": "2026-12-08T03:35:39Z",
+ "count": 1217,
  "incidents": [
+  {
+   "key": "twilio:dhy0sqdl07fs",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Voice Call Failures from Vivo Brazil to a Subset of Twilio Brazil Phone Numbers",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-08T02:22:19Z",
+   "resolved_at": "2026-12-08T02:22:19Z",
+   "duration_min": 0,
+   "components": [
+    "Voice, Latin America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-08T02:22:19Z",
+     "status": "resolved",
+     "body": "Twilio customers may have experienced voice call failures from Vivo network subscribers to Twilio Phone Numbers in Rio De Janeiro Brazil last 16th of November 09:50 PST until 19th of November 10:50 UTC. The issue has now been resolved."
+    }
+   ],
+   "url": "https://stspg.io/3b8gxhmbdzjb",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:p0jm5bbqmk93",
    "source": "twilio",
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Messaging Bulk Event Processing Issues",
+   "title": "Bulk Messaging Event Stream Issues",
    "severity": "minor",
    "status": "investigating",
    "started_at": "2026-12-08T00:05:51Z",
@@ -18,6 +45,11 @@
     "Other"
    ],
    "updates": [
+    {
+     "at": "2026-12-08T01:06:48Z",
+     "status": "investigating",
+     "body": "We are investigating an issue with Messaging Bulk. Users may experience duplicate lifecycle events and delayed processing of new lifecycle events in event streams. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-08T00:05:51Z",
      "status": "investigating",
@@ -45,6 +77,11 @@
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-08T02:29:50Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery failures from Twilio to Natcom network subscribers in Haiti. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-08T00:24:15Z",
      "status": "investigating",
@@ -350,6 +387,11 @@
     "Voice, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-08T02:46:14Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Romania. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-08T00:44:20Z",
      "status": "identified",
