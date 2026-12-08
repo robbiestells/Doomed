@@ -1,7 +1,176 @@
 {
- "generated_at": "2026-12-08T03:35:39Z",
- "count": 1217,
+ "generated_at": "2026-12-08T15:36:48Z",
+ "count": 1222,
  "incidents": [
+  {
+   "key": "twilio:q55gr9tqd0ny",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Airtel Tigo Ghana",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-08T13:49:06Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Middle East & Africa"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-08T14:49:42Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel Tigo network subscribers in Ghana. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-08T13:49:06Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel Tigo network subscribers in Ghana. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/qzrgmlrfn8fr",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:5v6pt74jndgz",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Issues with Twilio Console Invitations and Organization Domain Listing Pages",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-08T12:52:54Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Console"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-08T15:25:47Z",
+     "status": "monitoring",
+     "body": "Users who previously experienced errors or failures when sending or managing invitations, or when viewing and loading organization domain listing pages, should now find these services operating normally. We are continuing to monitor system stability and will provide another update within one hour, or sooner if additional information becomes available."
+    },
+    {
+     "at": "2026-12-08T13:49:20Z",
+     "status": "investigating",
+     "body": "We are still investigating an issue affecting the Twilio Console user interface. Users may experience errors or failures when attempting to send or manage invitations and when viewing or loading organization domain listing pages. Our engineering team is actively working to determine the root cause and restore normal functionality. We will provide an update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-08T12:59:02Z",
+     "status": "investigating",
+     "body": "We are currently investigating an issue affecting the Twilio Console user interface. Users may experience errors or failures when attempting to send or manage invitations and when viewing or loading organization domain listing pages. Our engineering team is actively working to determine the root cause and restore normal functionality. We will provide an update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-08T12:52:54Z",
+     "status": "investigating",
+     "body": "Our monitoring systems have detected a potential issue with notification emails not being sent out. Our engineers have been alerted and are investigating. We will provide an update when we have more details."
+    }
+   ],
+   "url": "https://stspg.io/h93jgm9hdr87",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "hubspot:yrnwzd2cb6br",
+   "source": "hubspot",
+   "service": "HubSpot",
+   "category": "saas",
+   "kind": "feed",
+   "title": "CRM Search is unavailable for some customers",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-08T11:53:06Z",
+   "resolved_at": "2026-12-08T12:51:49Z",
+   "duration_min": 58,
+   "components": [
+    "CRM"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-08T12:51:49Z",
+     "status": "resolved",
+     "body": "CRM Search is now fully accessible. We've identified and addressed the root cause of the issue. The incident has been fully resolved and CRM Search should be working properly. No data was lost."
+    },
+    {
+     "at": "2026-12-08T12:15:36Z",
+     "status": "monitoring",
+     "body": "We've addressed the issue that caused CRM Search to be unavailable since 6:28 AM EST (UTC -05:00) on Dec 8, 2026. We're monitoring performance closely to ensure the tools recover properly. Only customers hosted in Europe are currently impacted. We will be back with an update within 30 minutes."
+    },
+    {
+     "at": "2026-12-08T11:53:06Z",
+     "status": "investigating",
+     "body": "CRM Search isn't available right now. We're investigating what's causing this issue and will update this page when we have more information. Only customers hosted in Europe are currently impacted. We will be back with an update within 30 minutes."
+    }
+   ],
+   "url": "https://stspg.io/94bd7zjpz0l5",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:s2g82n3biqra",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Elevated latency and 5xx errors in Auckland",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-08T07:16:00Z",
+   "resolved_at": "2026-12-08T07:43:00Z",
+   "duration_min": 27,
+   "components": [
+    "Network",
+    "Auckland, New Zealand - (AKL)"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-08T07:43:00Z",
+     "status": "resolved",
+     "body": "Between 07:16-07:43 UTC customers reaching Auckland, NZ may have experienced increased latency and elevated number of 5xx errors due to congestion."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/s2g82n3biqra",
+   "cause": "network",
+   "cause_basis": "provider",
+   "cause_evidence": "...ching Auckland, NZ may have experienced increased latency and elevated number of 5xx errors due to congesti..."
+  },
+  {
+   "key": "openai:01M9A77Y1ESXC8R0B0SV7Q3M8F",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Elevated errors with ChatGPT conversations",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-08T07:00:16Z",
+   "resolved_at": "2026-12-08T07:04:31Z",
+   "duration_min": 4,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-08T07:04:31Z",
+     "status": "resolved",
+     "body": "All affected services are operating normally again. We\u2019re sorry for the disruption, and we appreciate your patience."
+    },
+    {
+     "at": "2026-12-08T07:00:16Z",
+     "status": "identified",
+     "body": "We have identified that users are experiencing elevated errors for the impacted services.\n\nWe are working on implementing a mitigation."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:dhy0sqdl07fs",
    "source": "twilio",
@@ -35,9 +204,9 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Bulk Messaging Event Stream Issues",
+   "title": "Bulk Messaging Lifecycle Event Issues",
    "severity": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started_at": "2026-12-08T00:05:51Z",
    "resolved_at": null,
    "duration_min": null,
@@ -45,6 +214,11 @@
     "Other"
    ],
    "updates": [
+    {
+     "at": "2026-12-08T04:58:41Z",
+     "status": "monitoring",
+     "body": "Our monitoring shows overall improvement in duplicate event sending and are we continuing to observe timely delivery of new lifecycle events. We will continue monitoring the issue to ensure a full recovery."
+    },
     {
      "at": "2026-12-08T01:06:48Z",
      "status": "investigating",
@@ -69,14 +243,34 @@
    "kind": "feed",
    "title": "SMS Delivery Failures from Twilio to Natcom Haiti",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-07T23:23:43Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-08T12:24:43Z",
+   "duration_min": 781,
    "components": [
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-08T12:24:43Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Natcom network subscribers in Haiti is operating normally."
+    },
+    {
+     "at": "2026-12-08T08:46:44Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Natcom network subscribers in Haiti and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-08T06:46:09Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Natcom network subscribers in Haiti and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-08T06:30:20Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery failures from Twilio to Natcom network subscribers in Haiti. Our team is actively investigating this issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-08T02:29:50Z",
      "status": "investigating",
@@ -379,14 +573,24 @@
    "kind": "feed",
    "title": "Voice Call Failures from Twilio Phone Numbers to Romania",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-07T14:41:14Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-08T06:13:02Z",
+   "duration_min": 931,
    "components": [
     "Voice, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-08T06:13:02Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and voice calls from Twilio Phone Numbers to network subscribers in Romania are operating normally."
+    },
+    {
+     "at": "2026-12-08T06:12:40Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Romania and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-08T02:46:14Z",
      "status": "identified",
@@ -436,14 +640,29 @@
    "kind": "feed",
    "title": "New Requests Submitted via Exclusive Number Order Form Not Appearing in Zendesk Queues",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-07T14:28:16Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-08T05:51:42Z",
+   "duration_min": 923,
    "components": [
     "PHONE NUMBERS"
    ],
    "updates": [
+    {
+     "at": "2026-12-08T05:51:42Z",
+     "status": "resolved",
+     "body": "We've detected that the fix for the issue affecting the Exclusive Number Order submission workflow has been successfully implemented. New requests submitted through the form are now appearing in our support queues as expected."
+    },
+    {
+     "at": "2026-12-08T05:26:26Z",
+     "status": "monitoring",
+     "body": "We've detected that a fix has been implemented for the issue affecting the Exclusive Number Order submission workflow. New requests submitted through the form are now appearing in our support queues as expected, and we are monitoring to ensure continued stability. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-08T05:03:46Z",
+     "status": "investigating",
+     "body": "We continue to experience an issue affecting the Exclusive Number Order submission workflow. Newly created Exclusive Number requests submitted through the form are not appearing in our support queues, which may result in delayed processing or response times for new submissions. Our engineering team is actively investigating the root cause. We will provide our next update in 16 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-07T20:27:44Z",
      "status": "investigating",
@@ -4418,8 +4637,8 @@
    "resolved_at": "2026-11-30T23:47:49Z",
    "duration_min": 16,
    "components": [
-    "Dashboard",
     "Workers",
+    "Dashboard",
     "API"
    ],
    "updates": [
@@ -8225,7 +8444,7 @@
     {
      "at": "2026-11-24T14:14:05Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On November 24, 2026, from 13:09 to 14:04 UTC, GitHub Copilot users experienced increased errors when using MAI Code 2. On average, 30.59% of requests failed, with a peak of 61.0%. Errors returned to normal by 14:04 UTC. Other models were not affected.<br /><br />A burst of anomalous traffic sent prompts that couldn\u2019t use cached data, overloading available processing capacity and causing requests to fail. Since this incident, we\u2019ve added guardrails to handle anomalous usage, increased capacity, and adjusted capacity planning to leave more headroom. We\u2019re also adding alerts so we can catch this kind of overload sooner."
     },
     {
      "at": "2026-11-24T14:05:23Z",
@@ -8254,9 +8473,9 @@
     }
    ],
    "url": "https://stspg.io/d5wbprv122kh",
-   "cause": "third-party",
+   "cause": "capacity-overload",
    "cause_basis": "provider",
-   "cause_evidence": "...The issues with our upstream model provider have been resolved, and MAI Code 2..."
+   "cause_evidence": "...affic sent prompts that couldn\u2019t use cached data, overloading available processing capacity and causing requ..."
   },
   {
    "key": "cloudflare:x5ma22sji8wi",
