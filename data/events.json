@@ -1,7 +1,76 @@
 {
- "generated_at": "2026-12-07T13:42:48Z",
- "count": 300,
+ "generated_at": "2026-12-08T00:48:01Z",
+ "count": 301,
  "events": [
+  {
+   "key": "github:53t083fsgv4t",
+   "source": "github",
+   "service": "GitHub",
+   "category": "developer",
+   "kind": "feed",
+   "title": "Disruption with GitHub Actions",
+   "severity": "critical",
+   "status": "resolved",
+   "started_at": "2026-12-07T19:29:21Z",
+   "resolved_at": "2026-12-07T20:09:21Z",
+   "duration_min": 40,
+   "components": [
+    "Actions",
+    "Pages"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-07T20:09:21Z",
+     "status": "resolved",
+     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+    },
+    {
+     "at": "2026-12-07T19:58:12Z",
+     "status": "monitoring",
+     "body": "The issue affecting GitHub Actions and GitHub Pages on GitHub.com has been mitigated, and services have returned to normal operation. We are continuing to monitor to confirm stability before resolving the incident."
+    },
+    {
+     "at": "2026-12-07T19:56:00Z",
+     "status": "monitoring",
+     "body": "The degradation affecting Actions and Pages has been mitigated. We are monitoring to ensure stability."
+    },
+    {
+     "at": "2026-12-07T19:42:18Z",
+     "status": "investigating",
+     "body": "We have applied mitigations for the GitHub Actions and GitHub Pages disruption on GitHub.com and are observing recovery. Users may still see delays while we work through the remaining backlog. We will share another update as recovery progresses."
+    },
+    {
+     "at": "2026-12-07T19:33:27Z",
+     "status": "investigating",
+     "body": "Pages is experiencing degraded performance. We are continuing to investigate."
+    },
+    {
+     "at": "2026-12-07T19:32:19Z",
+     "status": "investigating",
+     "body": "We are investigating an issue affecting GitHub Actions on GitHub.com. Users may experience failures or delays when queueing and running workflows. We are actively working to resolve the issue and will provide an update as soon as more information is available."
+    },
+    {
+     "at": "2026-12-07T19:29:21Z",
+     "status": "investigating",
+     "body": "We are investigating reports of degraded availability for Actions"
+    }
+   ],
+   "url": "https://stspg.io/cnznxb68y8n8",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "brand": "GitHub",
+   "sources": [
+    "status-page"
+   ],
+   "articles": 0,
+   "first_reported": "2026-12-07",
+   "last_reported": "2026-12-07",
+   "ai_link": "none",
+   "ai_evidence": null,
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
   {
    "key": "github:1hp0szvgfvx1",
    "source": "github",
@@ -117,10 +186,10 @@
    "key": "news:Delta:2026-12-03",
    "brand": "Delta",
    "category": "transport",
-   "title": "Delta Air Lines\u2019 second outage has travelers bracing for worse",
+   "title": "Delta Airlines release statement after reports of outage",
    "first_reported": "2026-12-03",
    "last_reported": "2026-12-05",
-   "articles": 32,
+   "articles": 33,
    "evidence_pages": 1,
    "outlets": 29,
    "cause": "software-change",
@@ -326,12 +395,12 @@
    "key": "news:Wells Fargo:2026-12-02",
    "brand": "Wells Fargo",
    "category": "bank",
-   "title": "Banking outage hits Wells Fargo as customers report losing access to their money",
+   "title": "Wells Fargo online banking outage reports surge as customers face login issues",
    "first_reported": "2026-12-02",
    "last_reported": "2026-12-03",
-   "articles": 8,
+   "articles": 9,
    "evidence_pages": 2,
-   "outlets": 6,
+   "outlets": 7,
    "cause": "capacity-overload",
    "cause_basis": "press",
    "cause_evidence": "...Wells Fargo online banking outage reports surge as customers face login issues...",
@@ -958,12 +1027,12 @@
    "key": "news:FAA:2026-11-24",
    "brand": "FAA",
    "category": "transport",
-   "title": "FAA aviation outage disrupts 20,000 US flights as router failure suspected",
+   "title": "Thanksgiving flyers face fresh tech jitters after FAA and airline outages",
    "first_reported": "2026-11-24",
    "last_reported": "2026-12-02",
-   "articles": 28,
+   "articles": 31,
    "evidence_pages": 0,
-   "outlets": 19,
+   "outlets": 22,
    "cause": "unknown",
    "cause_basis": null,
    "cause_evidence": null,
@@ -1414,6 +1483,39 @@
    "life_impact": "work"
   },
   {
+   "key": "news:Cloudflare:2026-11-17",
+   "brand": "Cloudflare",
+   "category": "cdn-network",
+   "title": "Cloudflare CEO on what's behind recent tech outages",
+   "first_reported": "2026-11-17",
+   "last_reported": "2026-11-18",
+   "articles": 3,
+   "evidence_pages": 0,
+   "outlets": 3,
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "other_industry": false,
+   "ai_link": "none",
+   "ai_evidence": null,
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PM3BrcS0tSUMySzhlN3ZQWVROT0VDWWhNRE1DNjAzZjlNaDZKbzhOSmh1UFVZdG56TFRSVFpYV3RsQkR5T2U3RFE2ekwwLXhsTFN5MUc3WUl3VHVsc05udl9mMnM?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcFJKekUyRTBfNVQ1eVhseFZKTC1YR0tCQVRsMzN6ZnZkRWh5bUV4bGNDUmwxWlpEcVRBU1dkLXFTU0NtcXFmSm54c2YxTzZZZFNxWnNacFpRWTBQWGhvNF9kR1UtdWNqXy1XWXExTHlYNGo2YUF5Z0h1U2p6eFVodDlSLTlPS0hBSjNR?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSzNVNnhEeXhzQmZYRWF5WVRBYUZKMXZJUTIyZGdWNnkyQkFpSVp3ck1IdzNkS3pkNUtBZHFwRTNSVnhwdV8zejVEYUlyTlJhVEVlRS1RSWlORmJ5TklYcUtyV1RGN0Rxbm81WHBLeHFNSUVKcWNiN3VQUEp6bzFuQl9aVHFzdmZ1?oc=5"
+   ],
+   "service": "Cloudflare",
+   "kind": "news",
+   "severity": "reported",
+   "sources": [
+    "news"
+   ],
+   "started_at": "2026-11-17T00:00:00Z",
+   "resolved_at": null,
+   "time_precision": "day",
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
+  {
    "key": "news:Apple:2026-11-17",
    "brand": "Apple",
    "category": "consumer-app",
@@ -1447,39 +1549,6 @@
    "time_precision": "day",
    "ai_service_affected": false,
    "life_impact": "daily"
-  },
-  {
-   "key": "news:Cloudflare:2026-11-17",
-   "brand": "Cloudflare",
-   "category": "cdn-network",
-   "title": "Cloudflare CEO on what's behind recent tech outages",
-   "first_reported": "2026-11-17",
-   "last_reported": "2026-11-18",
-   "articles": 3,
-   "evidence_pages": 0,
-   "outlets": 3,
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null,
-   "other_industry": false,
-   "ai_link": "none",
-   "ai_evidence": null,
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PM3BrcS0tSUMySzhlN3ZQWVROT0VDWWhNRE1DNjAzZjlNaDZKbzhOSmh1UFVZdG56TFRSVFpYV3RsQkR5T2U3RFE2ekwwLXhsTFN5MUc3WUl3VHVsc05udl9mMnM?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcFJKekUyRTBfNVQ1eVhseFZKTC1YR0tCQVRsMzN6ZnZkRWh5bUV4bGNDUmwxWlpEcVRBU1dkLXFTU0NtcXFmSm54c2YxTzZZZFNxWnNacFpRWTBQWGhvNF9kR1UtdWNqXy1XWXExTHlYNGo2YUF5Z0h1U2p6eFVodDlSLTlPS0hBSjNR?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSzNVNnhEeXhzQmZYRWF5WVRBYUZKMXZJUTIyZGdWNnkyQkFpSVp3ck1IdzNkS3pkNUtBZHFwRTNSVnhwdV8zejVEYUlyTlJhVEVlRS1RSWlORmJ5TklYcUtyV1RGN0Rxbm81WHBLeHFNSUVKcWNiN3VQUEp6bzFuQl9aVHFzdmZ1?oc=5"
-   ],
-   "service": "Cloudflare",
-   "kind": "news",
-   "severity": "reported",
-   "sources": [
-    "news"
-   ],
-   "started_at": "2026-11-17T00:00:00Z",
-   "resolved_at": null,
-   "time_precision": "day",
-   "ai_service_affected": false,
-   "life_impact": "work"
   },
   {
    "key": "news:Gmail:2026-11-17",
@@ -1839,7 +1908,7 @@
     "manual",
     "news"
    ],
-   "articles": 534,
+   "articles": 544,
    "first_reported": "2026-11-12",
    "last_reported": "2026-11-14",
    "other_industry": true,

@@ -1,12 +1,12 @@
 {
  "window_days": 90,
  "min_severity": "major",
- "total": 82,
- "per_week_avg": 6.38,
+ "total": 83,
+ "per_week_avg": 6.46,
  "by_service": [
   [
    "GitHub",
-   25
+   26
   ],
   [
    "Box",
@@ -80,7 +80,7 @@
   ],
   [
    "developer",
-   27
+   28
   ],
   [
    "consumer-app",
@@ -159,12 +159,16 @@
   [
    "2026-W49",
    7
+  ],
+  [
+   "2026-W50",
+   1
   ]
  ],
  "by_cause": [
   [
    "unknown",
-   42
+   43
   ],
   [
    "software-change",
@@ -187,7 +191,7 @@
    2
   ]
  ],
- "cause_known_pct": 48.8,
+ "cause_known_pct": 48.2,
  "by_weekday": [
   [
    "Wed",
@@ -195,7 +199,7 @@
   ],
   [
    "Mon",
-   15
+   16
   ],
   [
    "Fri",
