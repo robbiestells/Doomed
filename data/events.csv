@@ -1,8 +1,9 @@
 first_reported,last_reported,service,category,title,severity,cause,cause_basis,ai_link,ai_service_affected,ai_evidence,articles,sources,key
+2026-12-08,2026-12-08,Squarespace,saas,Connectivity Issues,major,network,provider,none,False,,0,status-page,squarespace:g4dtwhg0hpyh
 2026-12-07,2026-12-07,GitHub,developer,Disruption with GitHub Actions,critical,unknown,,none,False,,0,status-page,github:53t083fsgv4t
 2026-12-03,2026-12-03,GitHub,developer,Disruption with some GitHub services,critical,capacity-overload,provider,none,True,,0,status-page,github:1hp0szvgfvx1
 2026-12-03,2026-12-03,Dropbox,saas,Replay is not working as expected for some users,critical,unknown,,none,False,,0,status-page,dropbox:kt1s6jh7c03p
-2026-12-03,2026-12-05,Delta,transport,Delta Airlines release statement after reports of outage,reported,software-change,press,none,False,,33,news,news:Delta:2026-12-03
+2026-12-03,2026-12-05,Delta,transport,Delta Air Lines apologizes to customers after brief tech glitch,reported,software-change,press,none,False,,38,news,news:Delta:2026-12-03
 2026-12-02,2026-12-02,GitHub,developer,Incident with Webhooks and Actions,critical,capacity-overload,provider,none,False,,0,status-page,github:121bhnw0ptrb
 2026-12-02,2026-12-03,1Password,saas,Elevated latency and timeouts on Events API,major,network,provider,none,False,,0,status-page,onepassword:yxqxn0xztgc1
 2026-12-02,2026-12-03,Wells Fargo,bank,Wells Fargo online banking outage reports surge as customers face login issues,reported,capacity-overload,press,none,False,,9,news,news:Wells Fargo:2026-12-02
@@ -12,7 +13,7 @@ first_reported,last_reported,service,category,title,severity,cause,cause_basis,a
 2026-12-01,2026-12-01,Apple,consumer-app,"Microsoft, Apple, AWS, JPMorgan, FBI: What a fortnight of outages reveals about AI-era risk",reported,unknown,,speculated,False,"Microsoft, Apple, AWS, JPMorgan, FBI: What a fortnight of outages reveals about AI-era risk",3,news,news:Apple:2026-12-01
 2026-11-28,2026-11-28,Cloudflare,cdn-network,Email Delivery Delays,critical,unknown,,none,False,,3,status-page|news,cloudflare:27xnfvjy0n6j
 2026-11-26,2026-11-26,Cloudflare,cdn-network,Cloudflare Dashboard and Cloudflare API service issues,major,unknown,,none,False,,3,status-page|news,cloudflare:xiqj67vl5pqm
-2026-11-25,2026-11-25,GitHub,developer,Investigating degraded experiences across GitHub products,critical,unknown,,none,False,,0,status-page,github:qn8mfv6q5hlx
+2026-11-25,2026-11-25,GitHub,developer,Investigating degraded experiences across GitHub products,critical,capacity-overload,provider,none,False,,0,status-page,github:qn8mfv6q5hlx
 2026-11-25,2026-11-25,GitHub,developer,Disruption with Code Completions and Next Edit Suggestions,critical,software-change,provider,none,False,,0,status-page,github:m0wx9qml7yjh
 2026-11-24,2026-11-25,Cloudflare,cdn-network,Magic Transit Degraded Performance,major,unknown,,none,False,,3,status-page|news,cloudflare:no721jcnlrbh
 2026-11-24,2026-12-02,FAA,transport,Thanksgiving flyers face fresh tech jitters after FAA and airline outages,reported,unknown,,none,False,,31,news,news:FAA:2026-11-24
@@ -35,7 +36,7 @@ first_reported,last_reported,service,category,title,severity,cause,cause_basis,a
 2026-11-13,2026-11-13,GitHub,developer,Incident with Pull Requests,major,config-change,provider,none,False,,0,status-page,github:1xzmt89vv61l
 2026-11-13,2026-11-15,Google Cloud,cloud,CNA938 Rewind - Google Cloud outage exposes risks: Are banks too dependent on Big Tech?,reported,unknown,,none,False,,4,news,news:Google Cloud:2026-11-13
 2026-11-13,2026-11-22,FAA,transport,FAA ground stop sparks cyberattack questions. Here’s what officials are saying,reported,network,press,none,False,,15,news,news:FAA:2026-11-13
-2026-11-12,2026-11-14,Microsoft 365 / Outlook,saas,"Outlook, Teams, Copilot outage; secure-connection process overwhelmed on servers",critical,software-change,override,cited-cause,True,Microsoft president warns of ongoing tech outages due to AI security threats,544,manual|news,manual:2026-11-12-microsoft-365
+2026-11-12,2026-11-14,Microsoft 365 / Outlook,saas,"Outlook, Teams, Copilot outage; secure-connection process overwhelmed on servers",critical,software-change,override,cited-cause,True,Microsoft president warns of ongoing tech outages due to AI security threats,554,manual|news,manual:2026-11-12-microsoft-365
 2026-11-11,2026-11-11,GitHub,developer,"Impact across multiple GitHub products including Actions, Pages, and Copilot products.",critical,software-change,provider,none,True,,0,status-page,github:dvy0t3mvh1lg
 2026-11-10,2026-11-10,Notion,saas,Some Notion Agent sessions may hang or stop updating,major,unknown,,none,False,,0,status-page,notion:01M73GD2431C577QYYH7W6TMNQ
 2026-11-10,2026-11-10,GitHub,developer,Incident with Git Operations and Pull Requests,critical,capacity-overload,provider,none,False,,0,status-page,github:hnf21m9jkl3c

@@ -415,8 +415,24 @@
    "matched": "How to "
   }
  ],
- "evidence_only_count": 111,
+ "evidence_only_count": 113,
  "evidence_only": [
+  {
+   "published": "2026-12-08",
+   "title": "ChatGPT Outage Today: Is OpenAI Down? ChatGPT Users Report \u2018Error in Message Stream\u2019 on Website, Android and iOS Apps as Complaints Rise | Check Latest Update",
+   "outlet": "The Sunday Guardian",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxON01CVFhOOXBQR3VEU0xQaG9PdHRLRjVZT1FRc2VNbmlvRlZ3ODVTeUNabmZOdG93YUk5Qi0wbkRSVUVaRkFUV1hVWGkwSmc4YTQwSldhRWV5cW5LNWVfSUh1TDVlRmd4ZU0yZkx2QVdzSlo5dDE4TUxmSmdaX25RMVRHZ053WGtOTDU4VXNWblNqMnJFV1gtSDBwTzRUMlQtRnVPYURJRGREUnZINFJzbmgyQU1NdmtvRE1oY0xWRU1hVmxQZVRfRVhLMS14RUhNNk1DMHFENVZJR21lU0wyaUk4TmlDX3Qxal9iTnlBWGd1dnFhSHJfRzU1RE9QeTZWeWY4cVN5UmV4VFh4ZG1tdEozYUVTLVdQcURLMkpFQVc5WXBuRE5r0gGnAkFVX3lxTE43TUJUWE45cFBHdURTTFBob090dEtGNVlPUVFzZU1uaW9GVnc4NVN5Q1puZk50b3dhSTlCLTBuRFJVRVpGQVRXWFVYaTBKZzhhNDBKV2FFZXlxbks1ZV9JSHVMNWVGZ3hlTTJmTHZBV3NKWjl0MThNTGZKZ1pfblExVEdnTndYa05MNThVc1ZuU2oyckVXWC1IMHBPNFQyVC1GdU9hRElEZERSdkg0UnNuaDJBTU12a29ETWhjTFZFTWFWbFBlVF9FWEsxLXhFSE02TUMwcUQ1VklHbWVTTDJpSThOaUNfdDFqX2JOeUFYZ3V2cWFIcl9HNTVET1B5NlZ5ZjhxU3lSZXhUWHhkbW10SjNhRVMtV1BxREsySkVBVzlZcG5ETms?oc=5",
+   "matched": "Outage Today:",
+   "brand": "OpenAI/ChatGPT"
+  },
+  {
+   "published": "2026-12-07",
+   "title": "Claude AI Outage Today: Is Claude Down in the US? Users Report Chat and Claude Code Problems as Error Message Says \u2018Claude is Busy Right Now\u2019 | Check Latest Status",
+   "outlet": "The Sunday Guardian",
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQdHZDSVhDOEVRWFdFMlplUjRSVkxkRmd5VHhFenBVd0Z1TjlFQ2ttWFpseEdjQS02SkNyTENrRVM5VzZCaE9meEJraFhUMEl3VzVqSzNSb05IaG5iSkhIejFEMjg4ZnFaa0pmR0FfdFBoYnBSaFhiNEJSYzFkZFg3alJjVkNsemp5eXRtRi1NdEtSdE82LUhUcGIxbXVJNURERzdyRUxCUTFOcWlfOWRYZHJxMm9acks1TkZWVF90OG5MeU9sOWxoZHpFbGZGcTdFTWxub3JyVTJfb1RvUnc5S08yZ001MnJFamswMjBRQldtX1RILWlZVHFISVRxMVRRNnF2Z3pkRjkwLUlsemhKek5rWXp4SDV0VmVtMjA2WERsc1A3bzdmd1llQnVxS3fSAa8CQVVfeXFMUHR2Q0lYQzhFUVhXRTJaZVI0UlZMZEZneVR4RXpwVXdGdU45RUNrbVhabHhHY0EtNkpDckxDa0VTOVc2QmhPZnhCa2hYVDBJd1c1akszUm9OSGhuYkpISHoxRDI4OGZxWmtKZkdBX3RQaGJwUmhYYjRCUmMxZGRYN2pSY1ZDbHpqeXl0bUYtTXRLUnRPNi1IVHBiMW11STVEREc3ckVMQlExTnFpXzlkWGRycTJvWnJLNU5GVlRfdDhuTHlPbDlsaGR6RWxmRnE3RU1sbm9yclUyX29Ub1J3OUtPMmdNNTJyRWprMDIwUUJXbV9USC1pWVRxSElUcTFUUTZxdmd6ZEY5MC1JbHpoSnpOa1l6eEg1dFZlbTIwNlhEbHNQN283ZndZZUJ1cUt3?oc=5",
+   "matched": "Outage Today:",
+   "brand": "Claude/Anthropic"
+  },
   {
    "published": "2026-12-03",
    "title": "Microsoft Copilot Outage Today: Is Microsoft Copilot Down in the US? Users Report AI Chat, Login, Response Generation, Access and Service Issues | Check Latest Downdetector Status",

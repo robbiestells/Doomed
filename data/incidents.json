@@ -1,7 +1,198 @@
 {
- "generated_at": "2026-12-08T15:36:48Z",
- "count": 1222,
+ "generated_at": "2026-12-08T22:38:18Z",
+ "count": 1227,
  "incidents": [
+  {
+   "key": "twilio:452cgkbrq4xt",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Beeline Russia",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-08T19:43:04Z",
+   "resolved_at": "2026-12-08T22:34:27Z",
+   "duration_min": 171,
+   "components": [
+    "SMS, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-08T22:34:27Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from a subset of Twilio Alphanumeric Sender IDs and Long Codes to Beeline network subscribers in Russia is operating normally."
+    },
+    {
+     "at": "2026-12-08T20:10:41Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Sender IDs and Long Codes to Beeline network subscribers in Russia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-08T20:08:19Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays and delivery failures from a subset of Twilio Alphanumeric Sender IDs and Long Codes to Beeline network subscribers in Russia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-08T19:43:05Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays and delivery failures from a subset of Twilio Alphanumeric and Long Codes to Beeline network subscribers in Russia. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/mbqytgtd9w2p",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "squarespace:g4dtwhg0hpyh",
+   "source": "squarespace",
+   "service": "Squarespace",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Connectivity Issues",
+   "severity": "major",
+   "status": "resolved",
+   "started_at": "2026-12-08T19:23:43Z",
+   "resolved_at": "2026-12-08T20:28:47Z",
+   "duration_min": 65,
+   "components": [
+    "Site Loading",
+    "Site Editing"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-08T20:28:47Z",
+     "status": "resolved",
+     "body": "The connectivity and loading errors have been resolved."
+    },
+    {
+     "at": "2026-12-08T20:03:02Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-08T19:52:02Z",
+     "status": "identified",
+     "body": "We are continuing to work on a fix for this issue."
+    },
+    {
+     "at": "2026-12-08T19:23:43Z",
+     "status": "identified",
+     "body": "We are currently experiencing connectivity errors and slow loading on some Squarespace sites. The issue has been identified and a fix is being implemented."
+    }
+   ],
+   "url": "https://stspg.io/1dyrtvdhj4mw",
+   "cause": "network",
+   "cause_basis": "provider",
+   "cause_evidence": "...The connectivity and loading errors have been resolved...."
+  },
+  {
+   "key": "cloudflare:nmqedpx9x5rc",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Unable to Change CNI Configuration",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-08T18:14:10Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Cloud Network Interconnect (CNI)"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-08T19:54:43Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-08T18:16:28Z",
+     "status": "identified",
+     "body": "The issue has been identified and a fix is being implemented."
+    },
+    {
+     "at": "2026-12-08T18:14:10Z",
+     "status": "investigating",
+     "body": "Cloudflare is aware of, and investigating an issue with CNI configurations. Existing CNIs are unaffected but modifications are failing."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/nmqedpx9x5rc",
+   "cause": "config-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...is aware of, and investigating an issue with CNI configurations. Existing CNIs are unaffected but modifications..."
+  },
+  {
+   "key": "dropbox:9fjv6x2hhk1t",
+   "source": "dropbox",
+   "service": "Dropbox",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Dropbox is not working as expected for some users",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-08T18:00:12Z",
+   "resolved_at": "2026-12-08T19:05:09Z",
+   "duration_min": 64,
+   "components": [
+    "Website"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-08T19:05:09Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-08T18:00:12Z",
+     "status": "investigating",
+     "body": "We are currently investigating this issue."
+    }
+   ],
+   "url": "https://stspg.io/3nkxmczlvvft",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:uyxfli4eltgp",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Access Configuration Update Delays",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-08T17:20:54Z",
+   "resolved_at": "2026-12-08T17:57:24Z",
+   "duration_min": 36,
+   "components": [
+    "Access"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-08T17:57:24Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-08T17:47:49Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-08T17:20:54Z",
+     "status": "identified",
+     "body": "Cloudflare engineering is investigating and issue causing application and policy updates to be delayed. Application authentication and policy enforcement is not impacted."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/uyxfli4eltgp",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:q55gr9tqd0ny",
    "source": "twilio",
@@ -10,7 +201,7 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to Airtel Tigo Ghana",
    "severity": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started_at": "2026-12-08T13:49:06Z",
    "resolved_at": null,
    "duration_min": null,
@@ -18,6 +209,21 @@
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-08T19:53:13Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel Tigo network subscribers in Ghana. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-08T17:52:32Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel Tigo network subscribers in Ghana. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-08T16:51:42Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel Tigo network subscribers in Ghana. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-08T14:49:42Z",
      "status": "investigating",
@@ -42,14 +248,19 @@
    "kind": "feed",
    "title": "Issues with Twilio Console Invitations and Organization Domain Listing Pages",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-08T12:52:54Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-08T16:34:41Z",
+   "duration_min": 221,
    "components": [
     "Console"
    ],
    "updates": [
+    {
+     "at": "2026-12-08T16:34:41Z",
+     "status": "resolved",
+     "body": "Users who previously experienced errors or failures when sending or managing invitations, or when viewing and loading organization domain listing pages, should now find these services operating normally at this time."
+    },
     {
      "at": "2026-12-08T15:25:47Z",
      "status": "monitoring",
@@ -2216,7 +2427,7 @@
     {
      "at": "2026-12-04T02:30:11Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On December 4, 2026, between 00:25 UTC and 01:37 UTC, GitHub Actions, Copilot agent sessions, and code search experienced degraded availability on github.com. In GitHub Actions, an average of 11.85% of workflow runs experienced start delays (peaking at 33.91%), 0.01% failed with infrastructure errors (peaking at 0.07%), some REST API job-detail requests timed out, and workflow logs appeared stale until about 02:40 UTC (resolved at 02:30 UTC). For Copilot agent sessions, live session updates frequently failed to load, with 9.25% of service requests failing on average (peaking at 15.58%) between 00:25 and 01:31 UTC. For code search, about 2.8% of searches failed between 00:25 and 01:30 UTC, mostly GraphQL API searches. <br /> <br />The disruption occurred after routing changes during network gateway maintenance triggered aggressive cache client reconnections across multiple services, exceeding a shared cross-region gateway's connection limit and causing timeouts. <br /> <br />We mitigated the incident by disabling recent cross-region cache routing changes and shifting affected traffic away from that gateway. We have since moved high-volume Actions cache traffic to a higher-capacity network path and are hardening cache retry limits, alerting, and failover playbooks across affected services to prevent recurrence."
     },
     {
      "at": "2026-12-04T01:37:57Z",
@@ -2250,9 +2461,9 @@
     }
    ],
    "url": "https://stspg.io/ty2lj8g7ps5q",
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null
+   "cause": "config-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...rches. <br /> <br />The disruption occurred after routing changes during network gateway maintenance trigge..."
   },
   {
    "key": "cloudflare:d9zakjmbx6h6",
@@ -4637,8 +4848,8 @@
    "resolved_at": "2026-11-30T23:47:49Z",
    "duration_min": 16,
    "components": [
-    "Workers",
     "Dashboard",
+    "Workers",
     "API"
    ],
    "updates": [
@@ -7630,7 +7841,7 @@
     {
      "at": "2026-11-25T16:52:16Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On November 25, 2026, between 15:43 and 16:36 UTC, several GitHub services were degraded. Customers encountered errors or delays using Git operations over SSH, Issues, Pull Requests, Actions, Webhooks, and the GitHub API. Between 15:43 and 16:21 UTC, server errors averaged 3.92% of web application requests, peaking at 17.3%. API errors averaged 2.09% and peaked at 4.4% during that same interval.<br /><br />A brief database write stall caused requests to accumulate and overwhelmed a database connection proxy. The proxy remained saturated after the database resumed processing, causing requests to fail or time out.<br /><br />We paused background work to reduce load, then initiated a failover to another database primary at 16:19 UTC. This cleared the connection backlog, and services recovered progressively through 16:36 UTC.<br /><br />We have shortened database connection-wait timeouts and reduced connection retry limits to help prevent similar backlogs. We are also strengthening background-write throttling and improving incident response procedures to identify and mitigate similar issues more quickly."
     },
     {
      "at": "2026-11-25T16:48:10Z",
@@ -7769,9 +7980,9 @@
     }
    ],
    "url": "https://stspg.io/5qj9j0p5g4cr",
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null
+   "cause": "capacity-overload",
+   "cause_basis": "provider",
+   "cause_evidence": "...ase write stall caused requests to accumulate and overwhelmed a database connection proxy. The proxy remained..."
   },
   {
    "key": "twilio:4vs0xrtv0qs4",

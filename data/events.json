@@ -1,7 +1,61 @@
 {
- "generated_at": "2026-12-08T15:36:48Z",
- "count": 301,
+ "generated_at": "2026-12-08T22:38:23Z",
+ "count": 302,
  "events": [
+  {
+   "key": "squarespace:g4dtwhg0hpyh",
+   "source": "squarespace",
+   "service": "Squarespace",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Connectivity Issues",
+   "severity": "major",
+   "status": "resolved",
+   "started_at": "2026-12-08T19:23:43Z",
+   "resolved_at": "2026-12-08T20:28:47Z",
+   "duration_min": 65,
+   "components": [
+    "Site Loading",
+    "Site Editing"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-08T20:28:47Z",
+     "status": "resolved",
+     "body": "The connectivity and loading errors have been resolved."
+    },
+    {
+     "at": "2026-12-08T20:03:02Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-08T19:52:02Z",
+     "status": "identified",
+     "body": "We are continuing to work on a fix for this issue."
+    },
+    {
+     "at": "2026-12-08T19:23:43Z",
+     "status": "identified",
+     "body": "We are currently experiencing connectivity errors and slow loading on some Squarespace sites. The issue has been identified and a fix is being implemented."
+    }
+   ],
+   "url": "https://stspg.io/1dyrtvdhj4mw",
+   "cause": "network",
+   "cause_basis": "provider",
+   "cause_evidence": "...The connectivity and loading errors have been resolved....",
+   "brand": null,
+   "sources": [
+    "status-page"
+   ],
+   "articles": 0,
+   "first_reported": "2026-12-08",
+   "last_reported": "2026-12-08",
+   "ai_link": "none",
+   "ai_evidence": null,
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
   {
    "key": "github:53t083fsgv4t",
    "source": "github",
@@ -186,12 +240,12 @@
    "key": "news:Delta:2026-12-03",
    "brand": "Delta",
    "category": "transport",
-   "title": "Delta Airlines release statement after reports of outage",
+   "title": "Delta Air Lines apologizes to customers after brief tech glitch",
    "first_reported": "2026-12-03",
    "last_reported": "2026-12-05",
-   "articles": 33,
+   "articles": 38,
    "evidence_pages": 1,
-   "outlets": 29,
+   "outlets": 33,
    "cause": "software-change",
    "cause_basis": "press",
    "cause_evidence": "...Delta Airlines release statement after reports of outage...",
@@ -203,7 +257,7 @@
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYWJ3elVPODZHbk5Gd1FIXzN0VFY4eHJBZERzNzlGSG41aGtTY1I5QWJMSDQwQ2JYOHVDamhRbVE4bEdVYkc1WllIQ1JCRktaTXI1QVpnel84MklvRi1TeTVORU5oUG5VRmsyRnloa29uU243bUNIbnM5YlNuSU5ISnJpTTJPS1o1?oc=5",
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBlVTVOUUIwMnB1UnY4MVl3bGxwNVdXSExvbUxsODFybzZBLVhmZl9UQVh2cFVzRVlRd09LTkZmMGE0clktZGRSbUZDRVE4OVl4Q1JDaVZBczloV0c3T2wtQ1FCaw?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE94enR3U05HMUpib3dHXzZZUEZVOFhWbFJjZ2xtRmpTdFFYOWtjV3VRakUxOUtSQ25QZmNsNnBOOWRyaHZUYUplLUFPZ2hFTDUzUFNZSEJzNVBXUmNLZHVVTzVINjBSZDM4M3E2QlVqdThkMWN4eDR5YXM1NTljSjg?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SN1VzMGVqTnY5emNGSWliSTJrdTRCeFJnNlcxMVRYNkJicTBGMndrNVQ0R1paQXRMSnNrNjJBdGRFYlZFS1VqdGt4bmJsWXdyN1NseFE3WnpIY1hDelF5aDNlZ1JkcnJ6dnQwQnVpcmdMd2VjREE?oc=5"
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWE1qNVRGYTduMDdWQnp2RGNvUElsVlN6ckFLbTZpb1ZEUzBib1QwTmRFZExUblF5a3FGQkFvYUJPYU10ODZpSkd6WlliYjM2QTVuSGszZGE1WUhwTTZ2c1hINGtkVzF6T1ExZWd1QWRFWlR6clJWb3B0dTk0emhaa1hKOWFwOHEzQzdzU2RBenh1Umt4MjdIdUJCQ2FfZ1VzTXhxcnlCLW5rTjg?oc=5"
    ],
    "service": "Delta",
    "kind": "news",
@@ -763,7 +817,7 @@
     {
      "at": "2026-11-25T16:52:16Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On November 25, 2026, between 15:43 and 16:36 UTC, several GitHub services were degraded. Customers encountered errors or delays using Git operations over SSH, Issues, Pull Requests, Actions, Webhooks, and the GitHub API. Between 15:43 and 16:21 UTC, server errors averaged 3.92% of web application requests, peaking at 17.3%. API errors averaged 2.09% and peaked at 4.4% during that same interval.<br /><br />A brief database write stall caused requests to accumulate and overwhelmed a database connection proxy. The proxy remained saturated after the database resumed processing, causing requests to fail or time out.<br /><br />We paused background work to reduce load, then initiated a failover to another database primary at 16:19 UTC. This cleared the connection backlog, and services recovered progressively through 16:36 UTC.<br /><br />We have shortened database connection-wait timeouts and reduced connection retry limits to help prevent similar backlogs. We are also strengthening background-write throttling and improving incident response procedures to identify and mitigate similar issues more quickly."
     },
     {
      "at": "2026-11-25T16:48:10Z",
@@ -902,9 +956,9 @@
     }
    ],
    "url": "https://stspg.io/5qj9j0p5g4cr",
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null,
+   "cause": "capacity-overload",
+   "cause_basis": "provider",
+   "cause_evidence": "...ase write stall caused requests to accumulate and overwhelmed a database connection proxy. The proxy remained...",
    "brand": "GitHub",
    "sources": [
     "status-page"
@@ -1908,7 +1962,7 @@
     "manual",
     "news"
    ],
-   "articles": 544,
+   "articles": 554,
    "first_reported": "2026-11-12",
    "last_reported": "2026-11-14",
    "other_industry": true,
