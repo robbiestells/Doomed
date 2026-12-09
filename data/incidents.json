@@ -1,7 +1,72 @@
 {
- "generated_at": "2026-12-08T22:38:18Z",
- "count": 1227,
+ "generated_at": "2026-12-09T01:54:39Z",
+ "count": 1229,
  "incidents": [
+  {
+   "key": "anthropic:9hy5kp9hjyd2",
+   "source": "anthropic",
+   "service": "Anthropic",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Some users unable to make purchases in the Claude iOS app",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-09T01:17:10Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "claude.ai"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-09T01:17:10Z",
+     "status": "identified",
+     "body": "We have identified an issue with an upstream provider that is causing purchases in the Claude iOS app to fail, including new subscriptions, plan upgrades, and usage credits. We will provide an update as soon as possible."
+    }
+   ],
+   "url": "https://stspg.io/w8qh6bxhn3vr",
+   "cause": "third-party",
+   "cause_basis": "provider",
+   "cause_evidence": "...We have identified an issue with an upstream provider that is causing purchases in the Claude..."
+  },
+  {
+   "key": "cloudflare:iobqz9kw2ahz",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Increased Errors for Durable Objects and Downstream Services in Paris datacenter",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-09T00:27:26Z",
+   "resolved_at": "2026-12-09T00:48:45Z",
+   "duration_min": 21,
+   "components": [
+    "Durable Objects",
+    "Artifacts",
+    "AI Search",
+    "Containers",
+    "D1",
+    "Workers Assets",
+    "Workflows"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-09T00:48:45Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-09T00:27:26Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating issues causing an increase of errors for Durable Objects and downstream services in Paris datacenter (CDG). We are working to analyze and mitigate this problem. \n\nMore updates to follow shortly."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz",
+   "cause": "hardware-datacenter",
+   "cause_basis": "provider",
+   "cause_evidence": "...Durable Objects and downstream services in Paris datacenter (CDG). We are working to analyze and mitigate thi..."
+  },
   {
    "key": "twilio:452cgkbrq4xt",
    "source": "twilio",
@@ -95,14 +160,19 @@
    "kind": "feed",
    "title": "Unable to Change CNI Configuration",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-08T18:14:10Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-09T00:07:10Z",
+   "duration_min": 353,
    "components": [
     "Cloud Network Interconnect (CNI)"
    ],
    "updates": [
+    {
+     "at": "2026-12-09T00:07:10Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
     {
      "at": "2026-12-08T19:54:43Z",
      "status": "monitoring",
@@ -209,6 +279,11 @@
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-08T23:53:36Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel Tigo network subscribers in Ghana. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-08T19:53:13Z",
      "status": "identified",
@@ -415,16 +490,21 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Bulk Messaging Lifecycle Event Issues",
+   "title": "Bulk Messaging Lifecycle Event Delays and Duplicate Events",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-08T00:05:51Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-09T01:09:23Z",
+   "duration_min": 1503,
    "components": [
     "Other"
    ],
    "updates": [
+    {
+     "at": "2026-12-09T01:09:23Z",
+     "status": "resolved",
+     "body": "We have monitored and resolved the issue with Bulk Messaging lifecycle events sent through Event Streams. Delayed events have been delivered and new events are being delivered in a timely manner. Some customers may have received older duplicate events during this incident. All services are now operating normally at this time."
+    },
     {
      "at": "2026-12-08T04:58:41Z",
      "status": "monitoring",
@@ -1349,14 +1429,24 @@
    "kind": "feed",
    "title": "Degraded Performance - EFT Deposits",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-05T17:34:08Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-09T00:05:51Z",
+   "duration_min": 4711,
    "components": [
     "EFT (Canada)"
    ],
    "updates": [
+    {
+     "at": "2026-12-09T00:05:51Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-09T00:05:43Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
     {
      "at": "2026-12-05T17:34:08Z",
      "status": "investigating",
