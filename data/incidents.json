@@ -1,7 +1,236 @@
 {
- "generated_at": "2026-12-09T01:54:39Z",
- "count": 1229,
+ "generated_at": "2026-12-09T14:59:23Z",
+ "count": 1235,
  "incidents": [
+  {
+   "key": "cloudflare:b5j7tkb3urz5",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Increased HTTP Errors from Karachi, Pakistan",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-09T13:22:00Z",
+   "resolved_at": "2026-12-09T13:51:00Z",
+   "duration_min": 29,
+   "components": [
+    "Network",
+    "Karachi, Pakistan - (KHI)"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-09T13:51:00Z",
+     "status": "resolved",
+     "body": "Cloudflare is aware of and has resolved an increased level of HTTP errors originating from our Karachi, Pakistan (KHI) datacenter. This occurred between 13:02 and 13:51."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/b5j7tkb3urz5",
+   "cause": "hardware-datacenter",
+   "cause_basis": "provider",
+   "cause_evidence": "...rors originating from our Karachi, Pakistan (KHI) datacenter. This occurred between 13:02 and 13:51...."
+  },
+  {
+   "key": "cloudflare:t434k4xonhkg",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Increased HTTP Errors from Los Angeles, USA",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-09T12:12:00Z",
+   "resolved_at": "2026-12-09T14:12:00Z",
+   "duration_min": 120,
+   "components": [
+    "Network",
+    "Los Angeles, United States - (LAX)"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-09T14:12:00Z",
+     "status": "resolved",
+     "body": "Cloudflare is aware of and has resolved an increased level of HTTP errors originating from our Los Angeles, USA (LAX) datacenter. This occurred between 12:12 and 14:12 UTC."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/t434k4xonhkg",
+   "cause": "hardware-datacenter",
+   "cause_basis": "provider",
+   "cause_evidence": "...rrors originating from our Los Angeles, USA (LAX) datacenter. This occurred between 12:12 and 14:12 UTC...."
+  },
+  {
+   "key": "twilio:4b8xxyq2j3p5",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Legacy Marketing Campaigns Contact Data Issues",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-09T08:27:42Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "LEGACY MARKETING CAMPAIGNS US"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-09T11:51:32Z",
+     "status": "monitoring",
+     "body": "Our engineers have mitigated the issue and are monitoring system performance. Customer contact data has been restored for affected Legacy Marketing Campaigns accounts. This does not impact mail send. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T09:50:02Z",
+     "status": "monitoring",
+     "body": "Our engineers have mitigated the issue and are monitoring system performance. Customer contact lists have been restored for affected Legacy Marketing Campaigns accounts. This does not impact mail send. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T09:10:31Z",
+     "status": "identified",
+     "body": "We have identified the issue of contact data not appearing in Legacy Marketing Campaigns. Some customers may be unable to use existing contact lists for campaign sends. This does not impact mail send. We are working to restore affected contact data, and some customers have already confirmed their contacts are available again. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T08:27:42Z",
+     "status": "investigating",
+     "body": "We are investigating an issue with Legacy Marketing Campaigns. Users may experience contact lists appearing empty, which can prevent email campaigns from being sent to saved recipients. This does not impact mail send. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/q6qh9b976x3y",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:ry8wl6dsh02g",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMPP API Inbound Message Failures",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-09T04:50:56Z",
+   "resolved_at": "2026-12-09T05:44:09Z",
+   "duration_min": 53,
+   "components": [
+    "SMPP"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-09T05:44:09Z",
+     "status": "resolved",
+     "body": "We have monitored and resolved the issue with the SMPP API. All services are now operating normally at this time."
+    },
+    {
+     "at": "2026-12-09T05:21:40Z",
+     "status": "monitoring",
+     "body": "This incident has been resolved. Between approximately 03:53 and 05:05 UTC, some inbound SMS messages(MOs) sent through the SMS SMPP API were not delivered, and some delivery receipts (DLRs) for outbound messages were delayed. The issue has been fixed and the service is operating normally."
+    },
+    {
+     "at": "2026-12-09T04:50:56Z",
+     "status": "investigating",
+     "body": "We are investigating an issue with the SMS SMPP API. Users may experience failures receiving inbound messages through the SMS SMPP API. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/tlp9qdv7zhyw",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:j6dttmzb6kc5",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Tigo Paraguay",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-09T03:26:31Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Latin America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-09T14:56:20Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Paraguay and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T12:55:57Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Paraguay and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T10:53:00Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Paraguay. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T06:52:37Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Paraguay. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T04:49:18Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Paraguay. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T03:48:46Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Paraguay. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T03:26:31Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Paraguay. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/kfh3n4fz3qpx",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:7jm8cdh0n2m2",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Legacy Marketing Campaigns Unavailable",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-09T02:25:03Z",
+   "resolved_at": "2026-12-09T02:54:07Z",
+   "duration_min": 29,
+   "components": [
+    "LEGACY MARKETING CAMPAIGNS US"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-09T02:54:07Z",
+     "status": "resolved",
+     "body": "We have monitored and resolved the issue with Legacy Marketing Campaigns. All services are now operating normally at this time."
+    },
+    {
+     "at": "2026-12-09T02:43:09Z",
+     "status": "monitoring",
+     "body": "Marketing Campaigns in the Console are now operating normally. We will continue to monitor for system stability. We'll provide another update in 30 minutes or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T02:25:03Z",
+     "status": "investigating",
+     "body": "We are investigating an issue with Marketing Campaigns in the Console. Users may experience 502 Bad Gateway and timeout errors when accessing Legacy Marketing Campaigns pages, including Contacts and Templates. This does not impact mail send. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/kw0hrtyd87qz",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "anthropic:9hy5kp9hjyd2",
    "source": "anthropic",
@@ -10,14 +239,19 @@
    "kind": "feed",
    "title": "Some users unable to make purchases in the Claude iOS app",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-09T01:17:10Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-09T02:12:08Z",
+   "duration_min": 54,
    "components": [
     "claude.ai"
    ],
    "updates": [
+    {
+     "at": "2026-12-09T02:12:08Z",
+     "status": "resolved",
+     "body": "The issue affecting purchases in the Claude iOS app has been resolved. Impact occurred from 4:18pm to 5:57pm PT on December 8 (00:18 to 01:57 UTC on December 9)."
+    },
     {
      "at": "2026-12-09T01:17:10Z",
      "status": "identified",
@@ -43,8 +277,8 @@
    "duration_min": 21,
    "components": [
     "Durable Objects",
-    "Artifacts",
     "AI Search",
+    "Artifacts",
     "Containers",
     "D1",
     "Workers Assets",
@@ -279,6 +513,11 @@
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-09T07:59:18Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel Tigo network subscribers in Ghana. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-08T23:53:36Z",
      "status": "identified",
