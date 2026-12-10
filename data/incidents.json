@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T01:45:35Z",
+ "generated_at": "2026-12-10T05:45:48Z",
  "count": 1247,
  "incidents": [
   {
@@ -118,14 +118,29 @@
    "kind": "feed",
    "title": "Portability Check Errors for US Port-in Numbers",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-09T20:09:14Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-10T05:39:35Z",
+   "duration_min": 570,
    "components": [
     "PHONE NUMBERS"
    ],
    "updates": [
+    {
+     "at": "2026-12-10T05:39:35Z",
+     "status": "resolved",
+     "body": "Portability Check API for numbers routed through our US port-in provider is operating normally at this time."
+    },
+    {
+     "at": "2026-12-10T05:08:40Z",
+     "status": "monitoring",
+     "body": "Portability Check API for numbers routed through our US port-in provider is now operating normally. We will continue to monitor for system stability. We'll provide another update in 30 minutes or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-10T03:19:53Z",
+     "status": "identified",
+     "body": "We are aware of errors affecting the Portability Check API for numbers routed through US port-in provider. Customers may receive inaccurate responses indicating a number is not portable, All new porting submissions and resubmissions are temporarily paused while our engineering team works toward a resolution.\n\nThis impact includes for US phone numbers port-out details will be delayed until the provider tool is available. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-09T23:36:29Z",
      "status": "investigating",
@@ -215,6 +230,11 @@
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-10T02:26:36Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Paraguay. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-09T22:25:56Z",
      "status": "identified",
@@ -394,6 +414,11 @@
    ],
    "updates": [
     {
+     "at": "2026-12-10T05:21:46Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Chile and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
+    {
      "at": "2026-12-10T00:53:20Z",
      "status": "monitoring",
      "body": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Chile and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
@@ -523,16 +548,21 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Legacy Marketing Campaigns Contact List Issues",
+   "title": "Legacy Marketing Campaigns Contact Visibility Issues",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-09T08:27:42Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-10T02:48:26Z",
+   "duration_min": 1100,
    "components": [
     "LEGACY MARKETING CAMPAIGNS US"
    ],
    "updates": [
+    {
+     "at": "2026-12-10T02:48:26Z",
+     "status": "resolved",
+     "body": "We have monitored and resolved the issue with Legacy Marketing Campaigns. All services are now operating normally at this time."
+    },
     {
      "at": "2026-12-10T00:12:59Z",
      "status": "monitoring",
@@ -979,14 +1009,24 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to Airtel Tigo Ghana",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-08T13:49:06Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-10T03:57:12Z",
+   "duration_min": 2288,
    "components": [
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-10T03:57:12Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Airtel Tigo network subscribers in Ghana is operating normally."
+    },
+    {
+     "at": "2026-12-10T03:25:51Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Airtel Tigo network subscribers in Ghana and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-10T01:19:14Z",
      "status": "monitoring",
@@ -1314,7 +1354,7 @@
    "kind": "feed",
    "title": "HubSpot is experiencing issues",
    "severity": "none",
-   "status": "identified",
+   "status": "monitoring",
    "started_at": "2026-12-07T21:52:17Z",
    "resolved_at": null,
    "duration_min": null,
@@ -1324,6 +1364,11 @@
     "Sales Tools"
    ],
    "updates": [
+    {
+     "at": "2026-12-10T03:00:42Z",
+     "status": "monitoring",
+     "body": "We've addressed the issues impacting quotes, invoices and some website pages in North America on Dec 7.\n\nThe affected content has been restored, and we're monitoring to make sure it's rendering as expected. We'll share an update tomorrow morning (EST) once testing is complete."
+    },
     {
      "at": "2026-12-09T21:20:05Z",
      "status": "identified",
