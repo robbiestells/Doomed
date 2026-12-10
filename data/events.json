@@ -1,7 +1,118 @@
 {
- "generated_at": "2026-12-10T05:45:49Z",
- "count": 304,
+ "generated_at": "2026-12-10T22:58:20Z",
+ "count": 306,
  "events": [
+  {
+   "key": "notion:01M9GHYBXV9KXXNGWGZBZN0YVA",
+   "source": "notion",
+   "service": "Notion",
+   "category": "saas",
+   "kind": "feed",
+   "title": "File downloads unavailable in Notion MCP",
+   "severity": "major",
+   "status": "investigating",
+   "started_at": "2026-12-10T18:02:43Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-10T18:03:42Z",
+     "status": "investigating",
+     "body": "Downloading file attachments through the Notion MCP is temporarily unavailable. Tools and AI assistants connected to Notion through MCP can\u2019t get download links for files, images or other attachments stored in Notion pages. Page icons and cover images may also come back without an image link.\n\nEverything else in the Notion MCP works as usual, including searching, reading page and database content, and creating or editing pages. You can still open and download your files directly in Notion on web, desktop and mobile.\n\nWe\u2019re working to restore file access and will post an update here when it\u2019s available again."
+    }
+   ],
+   "url": "https://www.notion-status.com/incidents/01M9GHYBXV9KXXNGWGZBZN0YVA",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "brand": null,
+   "sources": [
+    "status-page"
+   ],
+   "articles": 0,
+   "first_reported": "2026-12-10",
+   "last_reported": "2026-12-10",
+   "ai_link": "none",
+   "ai_evidence": null,
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
+  {
+   "key": "github:07jlls0lbzmr",
+   "source": "github",
+   "service": "GitHub",
+   "category": "developer",
+   "kind": "feed",
+   "title": "Disruption with some GitHub services",
+   "severity": "critical",
+   "status": "resolved",
+   "started_at": "2026-12-10T17:16:56Z",
+   "resolved_at": "2026-12-10T17:32:26Z",
+   "duration_min": 15,
+   "components": [
+    "Issues",
+    "Pull Requests",
+    "Actions"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-10T17:32:26Z",
+     "status": "resolved",
+     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+    },
+    {
+     "at": "2026-12-10T17:31:41Z",
+     "status": "monitoring",
+     "body": "A database failover resolved the issue, the issue is resolved. The RCA will contain more details."
+    },
+    {
+     "at": "2026-12-10T17:28:16Z",
+     "status": "monitoring",
+     "body": "The degradation affecting Actions, Issues and Pull Requests has been mitigated. We are monitoring to ensure stability."
+    },
+    {
+     "at": "2026-12-10T17:26:34Z",
+     "status": "investigating",
+     "body": "Issues is experiencing degraded performance. We are continuing to investigate."
+    },
+    {
+     "at": "2026-12-10T17:23:41Z",
+     "status": "investigating",
+     "body": "Actions is experiencing degraded performance. We are continuing to investigate."
+    },
+    {
+     "at": "2026-12-10T17:20:05Z",
+     "status": "investigating",
+     "body": "Issues is experiencing degraded availability. We are continuing to investigate."
+    },
+    {
+     "at": "2026-12-10T17:19:09Z",
+     "status": "investigating",
+     "body": "Pull Requests is experiencing degraded availability. We are continuing to investigate."
+    },
+    {
+     "at": "2026-12-10T17:16:56Z",
+     "status": "investigating",
+     "body": "We are investigating reports of impacted performance for some GitHub services."
+    }
+   ],
+   "url": "https://stspg.io/63dlnl09zxzw",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "brand": "GitHub",
+   "sources": [
+    "status-page"
+   ],
+   "articles": 0,
+   "first_reported": "2026-12-10",
+   "last_reported": "2026-12-10",
+   "ai_link": "none",
+   "ai_evidence": null,
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
   {
    "key": "news:Cloudflare:2026-12-09",
    "brand": "Cloudflare",
@@ -363,7 +474,7 @@
     {
      "at": "2026-12-02T20:51:24Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On December 2, 2026, starting around 16:00 UTC, GitHub Actions workflows were delayed or did not start. Webhook delivery, notifications, search updates, code scanning results, and Projects automations were also delayed. Actions recovered by 19:42 UTC, and notification delivery recovered shortly after 23:00 UTC. Some push and pull request events expired before Actions could process them and could not be replayed. If an expected workflow never started, you\u2019ll need to trigger it again.<br /><br />Connections to an internal service that helps manage database load failed. Automatic retries added load, and background jobs backed up. The incident was mitigated by limiting inbound connections to the service, scaling up underlying infrastructure, and slowing or pausing background jobs to help the system catch up. The contributing factor to this incident was a combination of under provisioned infrastructure and aggressive retries policies that combined saturated the system.<br />To prevent reoccurrence, we\u2019re adopting more resilient retry mechanisms, improving monitoring to detect this pattern sooner, and improving self-healing capabilities in the platform.<br />"
     },
     {
      "at": "2026-12-02T20:31:19Z",
@@ -447,9 +558,9 @@
     }
    ],
    "url": "https://stspg.io/1vhl5mtky7g3",
-   "cause": "capacity-overload",
+   "cause": "config-change",
    "cause_basis": "provider",
-   "cause_evidence": "...We are adding capacity to address the underlying cause of delays affecti...",
+   "cause_evidence": "...fter 23:00 UTC. Some push and pull request events expired before Actions could process them and could not b...",
    "brand": "GitHub",
    "sources": [
     "status-page"

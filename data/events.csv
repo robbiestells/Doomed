@@ -1,4 +1,6 @@
 first_reported,last_reported,service,category,title,severity,cause,cause_basis,ai_link,ai_service_affected,ai_evidence,articles,sources,key
+2026-12-10,2026-12-10,Notion,saas,File downloads unavailable in Notion MCP,major,unknown,,none,False,,0,status-page,notion:01M9GHYBXV9KXXNGWGZBZN0YVA
+2026-12-10,2026-12-10,GitHub,developer,Disruption with some GitHub services,critical,unknown,,none,False,,0,status-page,github:07jlls0lbzmr
 2026-12-09,2026-12-09,Cloudflare,cdn-network,How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic,reported,capacity-overload,press,speculated,False,Cloudflare Denies Rumors It Was Hacked by AI Agents as Outage Reports Surge in US,12,news,news:Cloudflare:2026-12-09
 2026-12-09,2026-12-09,Apple,consumer-app,"Apple Music, Apple TV and App Store down? Apple outage hits multiple services",reported,unknown,,none,False,,41,news,news:Apple:2026-12-09
 2026-12-08,2026-12-08,Squarespace,saas,Connectivity Issues,major,network,provider,none,False,,0,status-page,squarespace:g4dtwhg0hpyh
@@ -6,7 +8,7 @@ first_reported,last_reported,service,category,title,severity,cause,cause_basis,a
 2026-12-03,2026-12-03,GitHub,developer,Disruption with some GitHub services,critical,capacity-overload,provider,none,True,,0,status-page,github:1hp0szvgfvx1
 2026-12-03,2026-12-03,Dropbox,saas,Replay is not working as expected for some users,critical,unknown,,none,False,,0,status-page,dropbox:kt1s6jh7c03p
 2026-12-03,2026-12-05,Delta,transport,Delta Air Lines apologizes to customers after brief tech glitch,reported,software-change,press,none,False,,40,news,news:Delta:2026-12-03
-2026-12-02,2026-12-02,GitHub,developer,Incident with Webhooks and Actions,critical,capacity-overload,provider,none,False,,0,status-page,github:121bhnw0ptrb
+2026-12-02,2026-12-02,GitHub,developer,Incident with Webhooks and Actions,critical,config-change,provider,none,False,,0,status-page,github:121bhnw0ptrb
 2026-12-02,2026-12-03,1Password,saas,Elevated latency and timeouts on Events API,major,network,provider,none,False,,0,status-page,onepassword:yxqxn0xztgc1
 2026-12-02,2026-12-03,Wells Fargo,bank,Wells Fargo online banking outage reports surge as customers face login issues,reported,capacity-overload,press,none,False,,9,news,news:Wells Fargo:2026-12-02
 2026-12-01,2026-12-02,Cloudflare,cdn-network,Elevated errors for R2 uploads in Eastern North America,major,unknown,,none,False,,0,status-page,cloudflare:0s1hpgsin7u8
