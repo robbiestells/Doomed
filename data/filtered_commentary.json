@@ -1,6 +1,13 @@
 {
- "dropped_count": 59,
+ "dropped_count": 60,
  "dropped": [
+  {
+   "published": "2026-12-09",
+   "title": "Why does Apple keep going down? A run of outages since November 10, and only one explained",
+   "outlet": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHJJekY0TzkwMGxRMy1SSjZUMWRIM2w5U21VbmxWUlN2OWw2Z2hzMUdTemNBMXp4dW5xTl95V2V5R2dmQW1tdnFyREJ4Vnd4ZDFzY0F5X3hsZGMwNjBCdzM5Q1lGSS1ZdFNWdkE1cmFqTkJWVVVuOVFvbF9ET2NqWVdwVGp4OWRmRmR5bnJQVWtoYVZfSGo4VlAzTjN0MV81S2htck5YUXVZcVU5MWt0YWxZZXBkeHBVbVE?oc=5",
+   "matched": "Why do"
+  },
   {
    "published": "2026-12-03",
    "title": "Opinion: Microsoft outage exposed vulnerability in NC government",
@@ -415,8 +422,72 @@
    "matched": "How to "
   }
  ],
- "evidence_only_count": 113,
+ "evidence_only_count": 121,
  "evidence_only": [
+  {
+   "published": "2026-12-09",
+   "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
+   "outlet": "Mashable",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
+   "matched": "Is Outlook down?",
+   "brand": "Microsoft"
+  },
+  {
+   "published": "2026-12-09",
+   "title": "Microsoft Outlook Outage Today: Is Outlook Down in the UK? Users Report Email Access, Login, Sending, Receiving and Calendar Issues | Check Latest Downdetector Status",
+   "outlet": "The Sunday Guardian",
+   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPV3JiWWlTUWdmcXhYcjJjMmRYSE92OWRlLUVKSElka2VhNGprN3FEM2x0WDBFUHBSMFFFR2l6Vkh3WkpIdXF1Zko1SF8wbFdseWgxXzFaNUg2TUswdGVjNGFzRURWQjhkMmVyZ0hiNWdBbGNwTzZIWC14SUF2NTN2VEtRRnRZOVJrbjVWejR1elA1aVZpaThIRHlfcGNSUkZReFpSRy1kVk5UTnp6dDRSSzJFcDY2aWRTSnE4ZzA1T2t5TzJScXRTVVh1ZWRNVkIteHBWUlh6VFhNcmdEcV9jczladHJJOG5MT3Z5Z0Zlc2RYNkFtaVZhbXpTeUVCM0x3WXFCcThwQW1lU0RJakpBbUhaa3NkXzRBdUVrTm5VOFRyQlJKLWMtek44eVlubFdFUy1RdW530gG2AkFVX3lxTE9XcmJZaVNRZ2ZxeFhyMmMyZFhIT3Y5ZGUtRUpISWRrZWE0ams3cUQzbHRYMEVQcFIwUUVHaXpWSHdaSkh1cXVmSjVIXzBsV2x5aDFfMVo1SDZNSzB0ZWM0YXNFRFZCOGQyZXJnSGI1Z0FsY3BPNkhYLXhJQXY1M3ZUS1FGdFk5UmtuNVZ6NHV6UDVpVmlpOEhEeV9wY1JSRlF4WlJHLWRWTlROenp0NFJLMkVwNjZpZFNKcThnMDVPa3lPMlJxdFNVWHVlZE1WQi14cFZSWHpUWE1yZ0RxX2NzOVp0ckk4bkxPdnlnRmVzZFg2QW1pVmFtelN5RUIzTHdZcUJxOHBBbWVTRElqSkFtSFprc2RfNEF1RWtOblU4VHJCUkotYy16Tjh5WW5sV0VTLVF1bnc?oc=5",
+   "matched": "Outage Today:",
+   "brand": "Microsoft"
+  },
+  {
+   "published": "2026-12-09",
+   "title": "Apple Outage Today: App Store, Apple Music, Apple TV Users Face Access Issues What We Know",
+   "outlet": "ABP Live English",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZ1VKd1VIZG1YX2t0QlVFb3J3NmstbzRXLWgyMXJaTFJKUUdoMFozc0ZveFlHSUlwUnFqVEJHczd5U1ZDSVB0LVJOOVpHZ2Rrdy1mWlhxY3dQa2Vidk9TUkQ2cnRkSjVWYkE5M0ZtLVlQYUZmaDkxbXFDRnRJa1dfTkJOSzdSQUdjbllBOG01TElncjJiQWFTMDJ6aFdreG1vb2d5M2JYVXXSAa4BQVVfeXFMTklPNG5KbjY2a0ZUU3pza0ZMbkxqYmdjbHNKek1CMDc5cVpQQS1CdExfbThTUUZtUGgyb0lUb1FYdjRfeTFTRUNlRzI5TWVENWZXRDJjbHhodWJIMDdURmFhS0d6SU5fQjVjZWNuODBwYmlIeV9FTnZISnJHSkZ3WHdQd2VRdmhFVUhFMmhFQzBWOEY1WEZZVVN1aU9saUUxbmd2R3dfM2w2dWQwLXZR?oc=5",
+   "matched": "Outage Today:",
+   "brand": "Apple"
+  },
+  {
+   "published": "2026-12-09",
+   "title": "Is Cloudflare down? Tech giant denies disruption amid Apple service outage",
+   "outlet": "Jang",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTJsb3Q1YVl0Wk42OHlKMnFJXzkyeU04Q1FtS05qWWhPUVVIWk1MY2ZDUmNfOTJsbnZiX0NKbEw4a0swZFhUS3NXSGdQVVpUZE1DV1VaVko3MklaR19oTG96czVTeHpGUXhkUWc2SlNsWGdvQU80RzJDQmtvZkJJbGRxN0RzMDNqSXdPc2lkSkY3RDNQYTl3cGpzZzRoUkJXWjc1cW9EeHhmZjg?oc=5",
+   "matched": "Is Cloudflare down?",
+   "brand": "Apple"
+  },
+  {
+   "published": "2026-12-09",
+   "title": "Cloudflare Outage Today: Is Cloudflare Down in the US? Users Report Blocked WARP Errors, Failed Security Verification, API Problems as Apple Services Face Disruptions | Check Latest Status",
+   "outlet": "The Sunday Guardian",
+   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPenVCZlMzTjJSRnp0RGgzSWlXUHRaZHFIdm9LMUMxV3FnRmFEUUJwZWFiM2pMYU1aeXBmdDhlb29DNWhXOTQ5Qm9aZVhYWVlWbld5aEppNENRRUlFaFd5YmdFb2wxU01oQi1xWVFoVVlzc3JJX2NlRVZmRUN6MG5tbGhXd0Rna21lREFiNHZkY0JUQ09lNFFtSlpGcGNzX1kzUlJIZDV1dEJzbnY4WGxSazJDOENkVVZkeml1dndRQ1BGbl9KVVpjWDUza2RuOXJnMFY3MUN3OVVfTFV2Ym9EajBlQllmb3pGSmxVRGE2VlZ1QnpGbjcxSFZDbUV3MFd6bEF3ZDZNZW1hV3NqeXdvNDNCb3pRZUw0b0pZc2pmQldEZ1RmTG5JV3Y4OERNR3Y1MkhjVVJhV0RkbjB1alFyVGRkNkZ6VjI5cmxmb21JQWPSAdACQVVfeXFMT3p1QmZTM04yUkZ6dERoM0lpV1B0WmRxSHZvSzFDMVdxZ0ZhRFFCcGVhYjNqTGFNWnlwZnQ4ZW9vQzVoVzk0OUJvWmVYWFlZVm5XeWhKaTRDUUVJRWhXeWJnRW9sMVNNaEItcVlRaFVZc3NySV9jZUVWZkVDejBubWxoV3dEZ2ttZURBYjR2ZGNCVENPZTRRbUpaRnBjc19ZM1JSSGQ1dXRCc252OFhsUmsyQzhDZFVWZHppdXZ3UUNQRm5fSlVaY1g1M2tkbjlyZzBWNzFDdzlVX0xVdmJvRGowZUJZZm96RkpsVURhNlZWdUJ6Rm43MUhWQ21FdzBXemxBd2Q2TWVtYVdzanl3bzQzQm96UWVMNG9KWXNqZkJXRGdUZkxuSVd2ODhETUd2NTJIY1VSYVdEZG4wdWpRclRkZDZGelYyOXJsZm9tSUFj?oc=5",
+   "matched": "Outage Today:",
+   "brand": "Apple"
+  },
+  {
+   "published": "2026-12-09",
+   "title": "Apple Outage Today: Is Apple Music Down in the USA? Thousands of Users Report Login Failures, iTunes Glitches, App Store Errors, Apple TV Problems & Service Disruption\u2028 | Check Latest Status",
+   "outlet": "The Sunday Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOUHBKZnUzcFpwWWtLUlUybmM4anBVWVVSdmwxX0o1S1A3Tk5JVkJBT0VIdEVTVHdDa0dyUXFIM21IMklDcXVfVl9qeUdmY0c1SGJRVUxCVE95UFRQZVZHUERTX0M2cHRFRmVXb2MxYnFxUmJnQVcxYmxpSGhyVExfMGp1c0VGdkxlWjd5RFBtMHc2RzJzcm9zRURSTUZsNzYzZndrcXM4QWp1b3lEd2dfWGFJMGtFU0RJTElFX3JORHhEOWJ3Z01HdVlrMUJfRlIzeF9UTWVTV0pFUTRLcTlCRlZHOEh3d3IyTlVBaDZXZUszMTlpamh2NFUtQzdRa1FQeXJGdWNhVENBd1VQdU9UaEdvZXVOTElEY2dEVlhyNy1PWE54Y3MxdVJWOWFUZmd1WWhBMjdnaTdodmI4d2FSWk91SW5waDAz0gHOAkFVX3lxTFBEVVFpSVpMV0RxcXR5TGZ2QVRscnNpai1RVm9QTXRnVXAtS2J2a3FCVTl6d2FiX3M0Z3cyRDBrU3FvUzNYbDdaNzRCWEVzMUZZLXVvajVXYl93bXBMZ1NLT2Qya3JNRWprR1h1RDRkeldGQWhkbUN2WDAzb1gtbUlpX2N6bDY2UFhnTXl0VFAzSGlEUHRpdV9WWmItaU51Mk1tQ3JVSnUzelZyOTNNckpYUmVtUE55cGFyQXpoQ041MjlxeWpZaHZ4Q3lKSVVYajh3dVF4RXoyM2xtT0otQ3NsamdjZE5ZcXlkbXhNZUdJbllDMFRFbkVZd0ozLS03cnQwbXhlVEtkRHJ5X1JGcVlaMWQ5cDFGVzQ4aHdfQlRlWTdkZ1FrLUFLdHBqMlJ6b3FnUGZEWER2UWJ5NVZaVm84Q0t1NmNaeDdqaUt3T2c?oc=5",
+   "matched": "Outage Today:",
+   "brand": "Apple"
+  },
+  {
+   "published": "2026-12-09",
+   "title": "Is Apple Music down? Apple says App Store, Apple TV, iTunes and Podcasts outage is resolved",
+   "outlet": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZEV0R0liRVgyWjFCekF0UU5YR1RoVXotTjBTa2xZV3ZKbndLbEI0QUpKQW54Yi1QYTZaVXdsZFZBZElhbGZ0bldnekJvZzgzT3JadGpvTHFiRWdsbnlfT3BOeXNRLThQQUJveXVJaWlmaXlBOGRqVEJTZDZHYmQwUmUyT3pjMEYxVHFydk9iSWVTQ0ZzN0tvMHlB?oc=5",
+   "matched": "Is Apple Music down?",
+   "brand": "Apple"
+  },
+  {
+   "published": "2026-12-09",
+   "title": "Is Apple App Store Down? Company Investigates Ongoing Service Outage",
+   "outlet": "\uc7ac\uacbd\uc77c\ubcf4",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03UEZoMkRGM0xpWlBlSl9IOEhUM0o3bnBWVVRTclFaaGp1eklVb2ZOSTJfR1AyRThOX21zLWJPSmI0dHptdTZZdlNKZjFZM1ZvNFBOemNyZWJBQnZQZ21Jd0R3?oc=5",
+   "matched": "Is Apple App Store Down?",
+   "brand": "Apple"
+  },
   {
    "published": "2026-12-08",
    "title": "ChatGPT Outage Today: Is OpenAI Down? ChatGPT Users Report \u2018Error in Message Stream\u2019 on Website, Android and iOS Apps as Complaints Rise | Check Latest Update",

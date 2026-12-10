@@ -1,7 +1,466 @@
 {
- "generated_at": "2026-12-09T14:59:23Z",
- "count": 1235,
+ "generated_at": "2026-12-10T01:45:35Z",
+ "count": 1247,
  "incidents": [
+  {
+   "key": "zoom:qk87c6g0q94f",
+   "source": "zoom",
+   "service": "Zoom",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-09T21:31:14Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Zoom Phone",
+    "Zoom Contact Center"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-10T01:44:47Z",
+     "status": "identified",
+     "body": "We continue to work with our underlying vendor on Number feature changes affecting a subset of telephone numbers in North America\n\nWe will keep you informed with timely updates as progress is made.\n\nThank you for your patience."
+    },
+    {
+     "at": "2026-12-09T21:43:42Z",
+     "status": "identified",
+     "body": "We have successfully identified the root cause affecting Number feature changes for a subset of telephone numbers due to an underlying carrier issue in North America\n\nOur team is actively working with our underlying carrier on a resolution. We will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+    },
+    {
+     "at": "2026-12-09T21:31:14Z",
+     "status": "investigating",
+     "body": "We are currently investigating a service degradation with Number feature changes for a subset of telephone numbers due to an underlying carrier issue in North America\n\nOur team is actively working with our underlying carrier on a resolution. We will keep you informed with timely updates as progress is made. \n\nWe appreciate your patience as we work to resolve this issue."
+    }
+   ],
+   "url": "https://stspg.io/dcdbh3ms7rfc",
+   "cause": "third-party",
+   "cause_basis": "provider",
+   "cause_evidence": "...We continue to work with our underlying vendor on Number feature changes affecting a subset of t..."
+  },
+  {
+   "key": "cloudflare:snoxwzsrkfqo",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Increased errors with Cloudflare Workers and Pages Uploads",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-09T21:13:19Z",
+   "resolved_at": "2026-12-09T21:29:43Z",
+   "duration_min": 16,
+   "components": [
+    "Workers",
+    "Pages"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-09T21:29:43Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-09T21:22:58Z",
+     "status": "monitoring",
+     "body": "Issue has been identified and fixed. Monitoring recovery"
+    },
+    {
+     "at": "2026-12-09T21:13:19Z",
+     "status": "investigating",
+     "body": "We are investigating reports of failures when uploading or deploying Cloudflare Workers and Pages scripts. Customers may encounter errors during script upload operations. Our team is actively investigating the root cause and will share further updates shortly."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/snoxwzsrkfqo",
+   "cause": "software-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...vestigating reports of failures when uploading or deploying Cloudflare Workers and Pages scripts. Customer..."
+  },
+  {
+   "key": "cloudflare:rrefzjyk20ah",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Consumer WARP Errors",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-09T21:06:25Z",
+   "resolved_at": "2026-12-09T21:15:39Z",
+   "duration_min": 9,
+   "components": [
+    "WARP"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-09T21:15:39Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-09T21:06:25Z",
+     "status": "investigating",
+     "body": "We are currently investigating an issue affecting consumer WARP resulting in authentication errors. New connections, device registrations, and key rotations are failing, while existing established connections remain unaffected. Zero Trust accounts are not impacted."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/rrefzjyk20ah",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:8s2j0lgm0vjg",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Portability Check Errors for US Port-in Numbers",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-09T20:09:14Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "PHONE NUMBERS"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-09T23:36:29Z",
+     "status": "investigating",
+     "body": "We are aware of errors affecting the Portability Check API for numbers routed through our US port-in provider. Customers may receive a response indicating a number is not portable, and API and console port-ins may be delayed. Porting operations are currently paused for all new submissions and resubmissions while our team actively investigates the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T21:35:46Z",
+     "status": "investigating",
+     "body": "We are aware of errors affecting the Portability Check API for numbers routed through our US port-in provider. Customers may receive a response indicating a number is not portable, and API and console port-ins may be delayed. Porting operations are currently paused for all new submissions and resubmissions while our team actively investigates the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T21:14:22Z",
+     "status": "investigating",
+     "body": "We are aware of errors affecting the Portability Check API for numbers routed through our US port-in provider. Customers may receive a response indicating a number is not portable, and API and console port-ins may be delayed. Our team is actively investigating. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T20:13:56Z",
+     "status": "investigating",
+     "body": "We are aware of errors affecting the Portability Check API for numbers routed through our US port-in provider. Customers may receive a response indicating a number is not portable, and API and console port-ins may be delayed. Our team is actively investigating. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T20:09:14Z",
+     "status": "investigating",
+     "body": "We are aware of errors affecting the Portability Check API for numbers routed through our US port-in provider. Customers may receive a response indicating a number is not portable, and API and console port-ins may be delayed. Our team is actively investigating. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/834smrz10bmd",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:g80h2zlfznd0",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Cloudflare Dashboard issues in EU region",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-09T19:24:26Z",
+   "resolved_at": "2026-12-09T20:43:01Z",
+   "duration_min": 78,
+   "components": [
+    "Dashboard"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-09T20:43:01Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-09T20:22:24Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-09T20:06:11Z",
+     "status": "identified",
+     "body": "The issue has been identified and a fix is being implemented."
+    },
+    {
+     "at": "2026-12-09T19:24:26Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating issues with Cloudflare Dashboard. These issues do not affect the serving of cached files via the Cloudflare CDN or other security features at the Cloudflare Edge. Customers using the Dashboard may experience slow responses."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/g80h2zlfznd0",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:g92szn67gr29",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Tigo Paraguay",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-09T19:05:13Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Latin America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-09T22:25:56Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Paraguay. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T20:24:02Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Paraguay. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T19:23:18Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Paraguay. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T19:05:13Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Paraguay. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/8dgjml24j9zj",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:7k7ydzpxt8yc",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to MTN Ghana",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-09T19:03:59Z",
+   "resolved_at": "2026-12-09T23:14:13Z",
+   "duration_min": 250,
+   "components": [
+    "SMS, Middle East & Africa"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-09T23:14:13Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to MTN network subscribers in Ghana is operating normally."
+    },
+    {
+     "at": "2026-12-09T21:12:41Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to MTN network subscribers in Ghana and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T20:06:20Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Ghana. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T19:03:59Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to MTN network subscribers in Ghana. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/ymqcqxzdnjgl",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "zoom:46gxqcgp3jyt",
+   "source": "zoom",
+   "service": "Zoom",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Service Degradation Affecting A Subset of Users with ZoomMate",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-09T18:34:39Z",
+   "resolved_at": "2026-12-09T19:16:02Z",
+   "duration_min": 41,
+   "components": [
+    "ZoomMate"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-09T19:16:02Z",
+     "status": "resolved",
+     "body": "This incident has been resolved and the affected services have been restored."
+    },
+    {
+     "at": "2026-12-09T19:05:10Z",
+     "status": "monitoring",
+     "body": "The service degradation affecting a subset of users with ZoomMate has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments."
+    },
+    {
+     "at": "2026-12-09T19:01:33Z",
+     "status": "identified",
+     "body": "We have successfully identified the root cause affecting a subset of users with ZoomMate.\n\nOur team is actively working on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+    },
+    {
+     "at": "2026-12-09T18:34:40Z",
+     "status": "investigating",
+     "body": "We are currently investigating a service degradation affecting a subset of users with ZoomMate.\n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
+    }
+   ],
+   "url": "https://stspg.io/9d72b8zl0lyg",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "notion:01M9DXNKVMWN1ERRDB7AQJ2MBG",
+   "source": "notion",
+   "service": "Notion",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Intermittent image and file loading failures",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-09T17:29:56Z",
+   "resolved_at": "2026-12-07T22:45:00Z",
+   "duration_min": -2564,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-07T22:45:00Z",
+     "status": "resolved",
+     "body": "Between December 7 at 2:45 PM PST (22:45 UTC) and December 8 at 5:22 PM PST (December 9 at 01:22 UTC), some users experienced intermittent errors when loading images and files in Notion. We reverted a change and applied a fix, and image and file loading is operating normally."
+    }
+   ],
+   "url": "https://www.notion-status.com/incidents/01M9DXNKVMWN1ERRDB7AQJ2MBG",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:4x5x2l0xduu8",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Increased HTTP Errors in Oran, Algeria",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-09T17:00:00Z",
+   "resolved_at": "2026-12-09T18:12:00Z",
+   "duration_min": 72,
+   "components": [
+    "Oran, Algeria - (ORN)"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-09T18:12:00Z",
+     "status": "resolved",
+     "body": "Cloudflare identified an issue that caused an increased level of HTTP errors in Oran, Algeria (ORN) between 17:00 and 18:12 UTC on December 9, 2026. During this time, customers may have experienced HTTP errors. \n\nThis incident has been resolved."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/4x5x2l0xduu8",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:zksp7rxf7cqq",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Voice Call Failures from a Subset of Twilio Phone Numbers to Chile",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-09T15:49:51Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Voice, Latin America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-10T00:53:20Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Chile and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T22:41:11Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Chile and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T20:39:10Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Phone Numbers to network subscribers in Chile. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T19:37:48Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from a subset of Twilio Phone Numbers to network subscribers in Chile. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T17:23:59Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Chile and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T16:51:29Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing voice call post dial delay from a subset of Twilio Phone Numbers to network subscribers in Chile. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T15:49:51Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing voice call post dial delay from a subset of Twilio Phone Numbers to network subscribers in Chile. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/hzrdvb2pltwy",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:1nr1elmmgf2x",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Temporary Audit logs ingestion issues",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-09T14:10:00Z",
+   "resolved_at": "2026-12-09T18:45:00Z",
+   "duration_min": 275,
+   "components": [
+    "Audit Logs"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-09T18:45:00Z",
+     "status": "resolved",
+     "body": "Cloudflare experienced temporary ingestion issues for our Audit Logs v1 product between 14:10 to 18:45UTC on 9th December 2026. Ingestion is now restored, logs not ingested during the affected period will be backfilled."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/1nr1elmmgf2x",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "cloudflare:b5j7tkb3urz5",
    "source": "cloudflare",
@@ -64,7 +523,7 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Legacy Marketing Campaigns Contact Data Issues",
+   "title": "Legacy Marketing Campaigns Contact List Issues",
    "severity": "minor",
    "status": "monitoring",
    "started_at": "2026-12-09T08:27:42Z",
@@ -74,6 +533,16 @@
     "LEGACY MARKETING CAMPAIGNS US"
    ],
    "updates": [
+    {
+     "at": "2026-12-10T00:12:59Z",
+     "status": "monitoring",
+     "body": "Our engineers have mitigated the issue and are monitoring system performance. Contact lists restoration for affected Legacy Marketing Campaigns customers is in progress. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T15:55:47Z",
+     "status": "monitoring",
+     "body": "Our engineers have mitigated the issue and are monitoring system performance. Contact data has been restored for affected customers in Legacy Marketing Campaigns, and we are continuing to monitor the service to ensure it remains stable. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-09T11:51:32Z",
      "status": "monitoring",
@@ -145,14 +614,19 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to Tigo Paraguay",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-09T03:26:31Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-09T15:13:07Z",
+   "duration_min": 706,
    "components": [
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-09T15:13:07Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Tigo network subscribers in Paraguay is operating normally."
+    },
     {
      "at": "2026-12-09T14:56:20Z",
      "status": "monitoring",
@@ -505,7 +979,7 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to Airtel Tigo Ghana",
    "severity": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started_at": "2026-12-08T13:49:06Z",
    "resolved_at": null,
    "duration_min": null,
@@ -513,6 +987,16 @@
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-10T01:19:14Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Airtel Tigo network subscribers in Ghana and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-10T00:02:21Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Airtel Tigo network subscribers in Ghana. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-09T07:59:18Z",
      "status": "identified",
@@ -830,7 +1314,7 @@
    "kind": "feed",
    "title": "HubSpot is experiencing issues",
    "severity": "none",
-   "status": "monitoring",
+   "status": "identified",
    "started_at": "2026-12-07T21:52:17Z",
    "resolved_at": null,
    "duration_min": null,
@@ -841,9 +1325,19 @@
    ],
    "updates": [
     {
+     "at": "2026-12-09T21:20:05Z",
+     "status": "identified",
+     "body": "We\u2019ve identified an additional impact from the incident that affected quotes, invoicess and some pages in North America on Dec 7. Some content that was published before the incident \u2014 including invoices, quotes, and some website and landing pages \u2014 may not load or display correctly. Our teams are actively working to restore the affected content.\n\nWe will be back with an update within 60 minutes."
+    },
+    {
+     "at": "2026-12-09T20:39:25Z",
+     "status": "monitoring",
+     "body": "We have identified an additional impact related to this incident. Some previously published pages and documents, such as invoices and quotes, may not load or display correctly. Our teams are actively working on a fix. We will provide our next update within 60 minutes, or sooner if there is new information."
+    },
+    {
      "at": "2026-12-07T22:22:27Z",
      "status": "monitoring",
-     "body": "We've addressed the issue that caused commerce tools, content tools, marketing tools, sales tools to be partially unavailable in North America since 03:54 PM EST (UTC -05:00). We're monitoring performance closely to ensure the tools recover properly.\n\nThe information on this page reflects our understanding of the incident and impact at the time of the update."
+     "body": "We've addressed the issue that caused commerce tools to be partially unavailable in North America since 12/7/2026 at 03:54 PM EST (UTC -05:00). We are in the final stages of testing all Invoices created during the outage window to make sure they are rendering properly. We'll share another update soon once testing is complete.\n\nThe information on this page reflects our understanding of the incident and impact at the time of the update."
     },
     {
      "at": "2026-12-07T21:52:17Z",
@@ -3371,7 +3865,7 @@
     {
      "at": "2026-12-03T11:57:58Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On December 3, 2026, from 11:13 to 11:56 UTC, an infrastructure issue caused elevated errors for the MAI Code 2 model in GitHub Copilot. About 32.4% of requests to the model failed during this period, with a peak of 59.0%. No other models were impacted and users could use alternate models or Fusion. We are improving how Copilot handles overload to reduce the impact of similar incidents."
     },
     {
      "at": "2026-12-03T11:56:03Z",
@@ -3407,7 +3901,7 @@
    "url": "https://stspg.io/44r0zc0cdyxh",
    "cause": "capacity-overload",
    "cause_basis": "provider",
-   "cause_evidence": "...umes of uncached input tokens are contributing to capacity constraints and request failures. Our engineering..."
+   "cause_evidence": "...s or Fusion. We are improving how Copilot handles overload to reduce the impact of similar incidents...."
   },
   {
    "key": "cloudflare:wmdkamb5j18j",
@@ -4627,7 +5121,7 @@
     {
      "at": "2026-12-01T20:27:42Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On November 30, 2026, between 20:15 UTC and December 1, 2026 at 18:40 UTC, some downloads of release assets from github.com failed intermittently. Affected requests were redirected to a download link that had already expired, and the client received an error instead of the file. The issue appeared to affect unauthenticated downloads, including automated tools and CI workflows that fetch release assets. Because the failures were intermittent, some retries succeeded.<br /><br />We believe the failures are linked to a configuration change in our caching layer that extended how long cached responses could be reused. This change appears to have allowed some cached redirects to outlive the short-lived download links they contained. We reverted the change at 18:29 UTC on December 1, and error levels returned to normal by 18:40 UTC.<br /><br />To prevent a recurrence, we are working to make sure cached redirects cannot outlive the download links they contain, to add monitoring for expired download links, and to improve how customer reports of download failures reach our engineering teams."
     },
     {
      "at": "2026-12-01T19:38:29Z",
@@ -4653,7 +5147,7 @@
    "url": "https://stspg.io/f3bpwqxlk6tb",
    "cause": "software-change",
    "cause_basis": "provider",
-   "cause_evidence": "...e have   and are monitoring for full recovery for release download success rate...."
+   "cause_evidence": "...December 1, 2026 at 18:40 UTC, some downloads of release assets from github.com failed intermittently. Aff..."
   },
   {
    "key": "openai:01M8SCPQM8AA90GBT7FDYV7M0Q",

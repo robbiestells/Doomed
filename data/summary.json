@@ -1,8 +1,8 @@
 {
  "window_days": 90,
  "min_severity": "major",
- "total": 81,
- "per_week_avg": 6.3,
+ "total": 80,
+ "per_week_avg": 6.22,
  "by_service": [
   [
    "GitHub",
@@ -18,7 +18,7 @@
   ],
   [
    "Vercel",
-   7
+   6
   ],
   [
    "Cloudflare",
@@ -88,7 +88,7 @@
   ],
   [
    "cloud",
-   7
+   6
   ],
   [
    "cdn-network",
@@ -110,7 +110,7 @@
  "by_week": [
   [
    "2026-W37",
-   3
+   2
   ],
   [
    "2026-W38",
@@ -168,7 +168,7 @@
  "by_cause": [
   [
    "unknown",
-   39
+   38
   ],
   [
    "software-change",
@@ -191,7 +191,7 @@
    2
   ]
  ],
- "cause_known_pct": 51.9,
+ "cause_known_pct": 52.5,
  "by_weekday": [
   [
    "Wed",
@@ -211,7 +211,7 @@
   ],
   [
    "Thu",
-   12
+   11
   ],
   [
    "Sat",

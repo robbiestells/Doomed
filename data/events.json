@@ -1,7 +1,77 @@
 {
- "generated_at": "2026-12-09T14:59:23Z",
- "count": 302,
+ "generated_at": "2026-12-10T01:45:41Z",
+ "count": 304,
  "events": [
+  {
+   "key": "news:Cloudflare:2026-12-09",
+   "brand": "Cloudflare",
+   "category": "cdn-network",
+   "title": "How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic",
+   "first_reported": "2026-12-09",
+   "last_reported": "2026-12-09",
+   "articles": 12,
+   "evidence_pages": 0,
+   "outlets": 11,
+   "cause": "capacity-overload",
+   "cause_basis": "press",
+   "cause_evidence": "...mors It Was Hacked by AI Agents as Outage Reports Surge in US...",
+   "other_industry": false,
+   "ai_link": "speculated",
+   "ai_evidence": "Cloudflare Denies Rumors It Was Hacked by AI Agents as Outage Reports Surge in US",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHRaSXpXaDFPWW5SYmltZWdMV0JweTBLU1Zkd01NNjlBYXl0bE5qLVRBR1pxSTZUeTFJZGs0U0Q3aFMyV3AwaGxya2FOSmZzN09nVmM1TTNPVW5USFFwTWRIVml1dUlLWXZCbm5obUFlVUJWSXItc2RmM3FRc0U1bDhqX05SVDB2RjdISnhEdFdCQUdTVlgyQVFvRjZMa19VUTJTSw?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxON0Frb3pDaDdiZ09TVnJrNVBCQ2htNVNDTzdBVkIwQ3dTMUdNVmFEQ2lTY3VVUmpJUkl1WlBOdE13djczSEx1YV9lSFNnZTRpNnNCWUp0V01WTFRad3hrSHU5cWR2VzJoQlVnUkFKUWRucUZaMzhBTEd4TVVJUnNydVlmUldWU0luSVRKd1d4ZDZoekJlRzN3Wk1TcmRFZjEwbWgtZHBDQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUVpxblFWZDJSUTFNWm1BaHhMYldjOUN3aElIT2FEcDdUMHRuQTg4WWREbXFpdzZEUC1KNms1Y0g5dEhyc0syZlFKbnhieDFkZDVCbUROV1BNZzVoam0wZnlwcmJ4MEJmZkNrTnhJUWMzNjlyNndTVDBTOFlheXhIVVBES0JnWVVsUm9EbQ?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxORE04WUFUYmg5d2NSRHZYZmhURkpoVUxUVDRBYkhLRGVnRXBSNGREQlUtTzB0ME9SWHRGYVZmWDNyY2ZUZmhSQ2dfWS1NblNINjRWa19FQW1UdDRqU1lYem5ZX0g0cHRISnY1OVVLUm1KVHdLaFcyTGNMeTdiSFhSZGtnaDNkLWc?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1ZBU1UxS1VDWkN1T2R0bGxKZmRsclJoMWJhaWhoS254aXVjV19LM2pFZ2NoMHRHYU95UV9EWWlNLTF6a1RrYkJ2X09NTk9NY21RMTVERHJ0NFh5Yk9JbWtoakFxSFNPdDNwN0V5STJZVzFZY2JwemhKMFhTS1FPQ3dabEdCbmhpZlhRY2ZVRk5xSGc3LUtkVG5QaEw0Nl80ZnE4eHZTQXY0cThlNnc?oc=5"
+   ],
+   "service": "Cloudflare",
+   "kind": "news",
+   "severity": "reported",
+   "sources": [
+    "news"
+   ],
+   "started_at": "2026-12-09T00:00:00Z",
+   "resolved_at": null,
+   "time_precision": "day",
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
+  {
+   "key": "news:Apple:2026-12-09",
+   "brand": "Apple",
+   "category": "consumer-app",
+   "title": "Apple Music, Apple TV and App Store down? Apple outage hits multiple services",
+   "first_reported": "2026-12-09",
+   "last_reported": "2026-12-09",
+   "articles": 41,
+   "evidence_pages": 6,
+   "outlets": 40,
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "other_industry": true,
+   "ai_link": "none",
+   "ai_evidence": null,
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPal95WHpxdWdiV2ItUGZUNEV6OE05WUIzSHVPRlp3b2ZDemdlT284amRpbmwxUUpxSTQ1dEN0Nlp0S1I2RVlBNW1FS1hhWXA3b0gyTU1uUE1hcFVRd1NmbUp6YXJlYnZFdEpFYzkyb1JKZUczOUlsd1hXWDgzNHhNMGVOOVhpSHBtR1lDR1pzQmxadTAzbXlGemhSd2tkM1J1NncwRnNEel9OTHl4NHRqS1hmbHMtZFNU0gG-AUFVX3lxTE9KekhPd3ZCcnNaQzcxWHhQVHFzZzlxMXY5LVVYSzlEemZjRWR1RlFaMEFyOU5IWXJoY1VQdWhkeWhJQmxScEJCdWlrSk1JRDNFMVh6dkljZkg2ODJteUl4THRwVThOYXhXaGc3WXdGa1BQMFZRVGxhQjRVaGFLcEpHaDVaSDVsQW01WGF0ZG9GRHBlTEMwVm9zOWRycDJaV1ZEdmZuelkyZV8xR2F0dm9UYlN5UG1LanRIRGNMUVE?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdmx4aDM1blFFVFRBN09xOTN4NVR1M3FiN25OZnc3T2x3eFJyQXR5SnhCa1V4RDZ0eVZnYVdudk1fdE5wMFFCeUxEclV4UlhpNWFJZU9CcG9qX084dTBRaThvR0tRVDhaR203UEVrVlFBMnpuZXQwV0JtNmhRdTZRQTllYw?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ3pTV2VTSE84aU90dl8zWnZSaVJZWWxINk1Kejg4M3h5bHhCcUMwVlR0QzdqT3V2ZnVRZXp6TlYtekU3ckdoLWRQamU1RlJ0NEJxY01nUm40WWU3TFZwbGxMU3kxM2Voc3ZlSGJQeV9GaHUtYzZWdzE3YmVvcktDa2pwSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ3I1blgxc0JPX1V5YnV5MUNHMktTTWxWZjhPdGdTb1F0cjRVVDhaMWp6TkRJT0lWMXhwQmhLWlI0M0tUV1dobWp6dVlhVGtjLVR4aTBBeWpfVm1qTzU4Yktob1ptLWFHaFRlQTVzUVFCUndWOGxCUHZjUkROanNaS1FxVzAtMkVIZ2NNUVhmUy1aVnZtUzhBemRneTRJdnl0d01HRFhn?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQUhGLXF6SjA5cERFaURMcUdLRVVVUUdtTWVxQTlDNWtuVl9ENVpOdkpGal9mbWVSdGlBMGJsX2xXb0hrbXo0bVZteWpLdDJIYTFtYTJkaml0THVhRHRMVC1kU0MzTG5DTmRYenNVWjFGbFZYdVJ0aS12OG9FUkNJRUQ4V1JfZzNsd2I3dDlhUjRzLTlJVmg3UDZOSHItZWc2b2d5eGlJNHBnRlphdFk0S004UWUwTjZySzFGbE9wUGtFU0V3R1R5UEx3?oc=5"
+   ],
+   "service": "Apple",
+   "kind": "news",
+   "severity": "reported",
+   "sources": [
+    "news"
+   ],
+   "started_at": "2026-12-09T00:00:00Z",
+   "resolved_at": null,
+   "time_precision": "day",
+   "ai_service_affected": false,
+   "life_impact": "daily"
+  },
   {
    "key": "squarespace:g4dtwhg0hpyh",
    "source": "squarespace",
@@ -144,7 +214,7 @@
     {
      "at": "2026-12-03T11:57:58Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On December 3, 2026, from 11:13 to 11:56 UTC, an infrastructure issue caused elevated errors for the MAI Code 2 model in GitHub Copilot. About 32.4% of requests to the model failed during this period, with a peak of 59.0%. No other models were impacted and users could use alternate models or Fusion. We are improving how Copilot handles overload to reduce the impact of similar incidents."
     },
     {
      "at": "2026-12-03T11:56:03Z",
@@ -180,7 +250,7 @@
    "url": "https://stspg.io/44r0zc0cdyxh",
    "cause": "capacity-overload",
    "cause_basis": "provider",
-   "cause_evidence": "...umes of uncached input tokens are contributing to capacity constraints and request failures. Our engineering...",
+   "cause_evidence": "...s or Fusion. We are improving how Copilot handles overload to reduce the impact of similar incidents....",
    "brand": "GitHub",
    "sources": [
     "status-page"
@@ -243,9 +313,9 @@
    "title": "Delta Air Lines apologizes to customers after brief tech glitch",
    "first_reported": "2026-12-03",
    "last_reported": "2026-12-05",
-   "articles": 38,
+   "articles": 40,
    "evidence_pages": 1,
-   "outlets": 33,
+   "outlets": 35,
    "cause": "software-change",
    "cause_basis": "press",
    "cause_evidence": "...Delta Airlines release statement after reports of outage...",
@@ -1869,40 +1939,6 @@
    "life_impact": "work"
   },
   {
-   "key": "news:Google Cloud:2026-11-13",
-   "brand": "Google Cloud",
-   "category": "cloud",
-   "title": "CNA938 Rewind - Google Cloud outage exposes risks: Are banks too dependent on Big Tech?",
-   "first_reported": "2026-11-13",
-   "last_reported": "2026-11-15",
-   "articles": 4,
-   "evidence_pages": 0,
-   "outlets": 4,
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null,
-   "other_industry": true,
-   "ai_link": "none",
-   "ai_evidence": null,
-   "urls": [
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWUhzY1FUQ29IUDVLZkpQdFlJcktHdnVjWm0yX2F3NFl5LVBvcGhxYm9NZUo2U3dWMEFfeWhrQ1JXZE53ZHlnSGZ6QlBuWnBRYkhMbW91cFdtUDBNWFkzN2djVUszdllFdHFieHNLZEJ0ZUJCOHJHZm9nN3dwcl9qYUxyenVuWUM2MUVCZEpvZTl3SUszUWU3ZmJvZVFzYTdMUDdpVEhlWFRpdHJfWFZMNGJnZDJPS0FHbno2MTJNUlUtY3hqSEE?oc=5",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRFAxeHZCMWVFMXZTbVVJUXJfeWVVQmtCT1ZRdkpoZHN1NmpzM1l1ZGlZOWM3V0ZmMm5XNmpFX0FIdXpJenR6QngyUGZWUWFjc3FDbjVsMWJTcy1OeHBVNS1zYUQwZTFsdWN6cXJ6N0tLRGUta1hDb0VmUExPNG1lczJ5V0FHRlBWenBnWDJRRFNrZFVQTUJFdklZSXRSbE1YSUFGTWZMemdtRnM2R3lLQUV2NlN2WGxXVU5jZXZVd0RTUUhjZ3c?oc=5",
-    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNXdsOE44SVo3SFRwOEJWSEdWS0wtUTd0VlZCS2w5X1p5UFN5eWU0b3NXSk9JLXJuaEJ5X0JrWE5XWUxWX0tKOWtWOWFGYVhwSzY2ZThfRGdWellpWjZlSDQ1RWh2eWhkV09MTy1XX2x3bnlQRUp0M2lLR1l6bG4xMktQU2dVT1gxOUtLcW9DLU9VNG1WSkdBU1VUU29zS2VTTjJ1Tl9lSnZFMDZ5d0Q0T1JqV1NYNlgzMjlPN0hoMk1ydG9QdlBSdFFXTEQ5WTFGdkVFd21wVG9QdFZNbFl2Ny1hTHfSAegBQVVfeXFMUGkxUXlrRUNMcFBrNGc4UnM2MlZEWDRtY2FBVTZJU3FaaG1PSXBqQ29wWkdBSmFHS0NVWmRONDViYjlfTzZFSXhHemY4WEhwRVBjcVRHMjNzSWxsTFZqemZrUEItc1F2ZzRtVEI0TnVmUDA3azZ3eDVqSWt1WS1DZktCdGZiTFMyckJ4THlwRGt6VEZvaTB5VFFOaGFqZm5KY2hDQXBDMnViV3FNNVlybHJiTk1ITEc1eEtJUnlMcUM5Z2s5akNfTUhNSENSVW5fRkVrTlBodVhDTDB3MXZkTGFSQjlyUjVsYg?oc=5",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE05Qk9QamNNejJiaDE1QVJCQlgzTzh2eE9mSm9Md2M3Z2EzUEFXRW1hUG5DcENPZS1LUkgwbG8xLWR5NEhDZnFESHF2QkJXMWVnLWlxOHFqRnhYOThETlptck04cWxha0ptLVQ4eFNnTF91WGhoeUI1X0dB?oc=5"
-   ],
-   "service": "Google Cloud",
-   "kind": "news",
-   "severity": "reported",
-   "sources": [
-    "news"
-   ],
-   "started_at": "2026-11-13T00:00:00Z",
-   "resolved_at": null,
-   "time_precision": "day",
-   "ai_service_affected": false,
-   "life_impact": "work"
-  },
-  {
    "key": "news:FAA:2026-11-13",
    "brand": "FAA",
    "category": "transport",
@@ -1938,6 +1974,40 @@
    "life_impact": "daily"
   },
   {
+   "key": "news:Google Cloud:2026-11-13",
+   "brand": "Google Cloud",
+   "category": "cloud",
+   "title": "CNA938 Rewind - Google Cloud outage exposes risks: Are banks too dependent on Big Tech?",
+   "first_reported": "2026-11-13",
+   "last_reported": "2026-11-15",
+   "articles": 4,
+   "evidence_pages": 0,
+   "outlets": 4,
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "other_industry": true,
+   "ai_link": "none",
+   "ai_evidence": null,
+   "urls": [
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWUhzY1FUQ29IUDVLZkpQdFlJcktHdnVjWm0yX2F3NFl5LVBvcGhxYm9NZUo2U3dWMEFfeWhrQ1JXZE53ZHlnSGZ6QlBuWnBRYkhMbW91cFdtUDBNWFkzN2djVUszdllFdHFieHNLZEJ0ZUJCOHJHZm9nN3dwcl9qYUxyenVuWUM2MUVCZEpvZTl3SUszUWU3ZmJvZVFzYTdMUDdpVEhlWFRpdHJfWFZMNGJnZDJPS0FHbno2MTJNUlUtY3hqSEE?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRFAxeHZCMWVFMXZTbVVJUXJfeWVVQmtCT1ZRdkpoZHN1NmpzM1l1ZGlZOWM3V0ZmMm5XNmpFX0FIdXpJenR6QngyUGZWUWFjc3FDbjVsMWJTcy1OeHBVNS1zYUQwZTFsdWN6cXJ6N0tLRGUta1hDb0VmUExPNG1lczJ5V0FHRlBWenBnWDJRRFNrZFVQTUJFdklZSXRSbE1YSUFGTWZMemdtRnM2R3lLQUV2NlN2WGxXVU5jZXZVd0RTUUhjZ3c?oc=5",
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNXdsOE44SVo3SFRwOEJWSEdWS0wtUTd0VlZCS2w5X1p5UFN5eWU0b3NXSk9JLXJuaEJ5X0JrWE5XWUxWX0tKOWtWOWFGYVhwSzY2ZThfRGdWellpWjZlSDQ1RWh2eWhkV09MTy1XX2x3bnlQRUp0M2lLR1l6bG4xMktQU2dVT1gxOUtLcW9DLU9VNG1WSkdBU1VUU29zS2VTTjJ1Tl9lSnZFMDZ5d0Q0T1JqV1NYNlgzMjlPN0hoMk1ydG9QdlBSdFFXTEQ5WTFGdkVFd21wVG9QdFZNbFl2Ny1hTHfSAegBQVVfeXFMUGkxUXlrRUNMcFBrNGc4UnM2MlZEWDRtY2FBVTZJU3FaaG1PSXBqQ29wWkdBSmFHS0NVWmRONDViYjlfTzZFSXhHemY4WEhwRVBjcVRHMjNzSWxsTFZqemZrUEItc1F2ZzRtVEI0TnVmUDA3azZ3eDVqSWt1WS1DZktCdGZiTFMyckJ4THlwRGt6VEZvaTB5VFFOaGFqZm5KY2hDQXBDMnViV3FNNVlybHJiTk1ITEc1eEtJUnlMcUM5Z2s5akNfTUhNSENSVW5fRkVrTlBodVhDTDB3MXZkTGFSQjlyUjVsYg?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE05Qk9QamNNejJiaDE1QVJCQlgzTzh2eE9mSm9Md2M3Z2EzUEFXRW1hUG5DcENPZS1LUkgwbG8xLWR5NEhDZnFESHF2QkJXMWVnLWlxOHFqRnhYOThETlptck04cWxha0ptLVQ4eFNnTF91WGhoeUI1X0dB?oc=5"
+   ],
+   "service": "Google Cloud",
+   "kind": "news",
+   "severity": "reported",
+   "sources": [
+    "news"
+   ],
+   "started_at": "2026-11-13T00:00:00Z",
+   "resolved_at": null,
+   "time_precision": "day",
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
+  {
    "key": "manual:2026-11-12-microsoft-365",
    "service": "Microsoft 365 / Outlook",
    "category": "saas",
@@ -1962,7 +2032,7 @@
     "manual",
     "news"
    ],
-   "articles": 554,
+   "articles": 566,
    "first_reported": "2026-11-12",
    "last_reported": "2026-11-14",
    "other_industry": true,
