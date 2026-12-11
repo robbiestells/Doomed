@@ -1,7 +1,44 @@
 {
- "generated_at": "2026-12-11T04:47:10Z",
- "count": 1267,
+ "generated_at": "2026-12-11T12:04:59Z",
+ "count": 1268,
  "incidents": [
+  {
+   "key": "npm:mt54q6hdbt5g",
+   "source": "npm",
+   "service": "npm",
+   "category": "developer",
+   "kind": "feed",
+   "title": "Delays in package publish with provenance",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-11T09:04:59Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Package publishing"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-11T09:21:41Z",
+     "status": "identified",
+     "body": "We are continuing to work on a fix for this issue."
+    },
+    {
+     "at": "2026-12-11T09:21:04Z",
+     "status": "identified",
+     "body": "The issue has been identified."
+    },
+    {
+     "at": "2026-12-11T09:05:00Z",
+     "status": "investigating",
+     "body": "Publishing with provenance may fail, and publish attestations for some recently published packages may be delayed."
+    }
+   ],
+   "url": "https://stspg.io/f171ft06yffh",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "openai:01M9HNXJMJS7GX6CTBV93TCCWH",
    "source": "openai",
@@ -10,12 +47,32 @@
    "kind": "feed",
    "title": "Elevated errors with Codex and ChatGPT conversations",
    "severity": "none",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-11T04:31:26Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-11T06:27:21Z",
+   "duration_min": 115,
    "components": [],
    "updates": [
+    {
+     "at": "2026-12-11T06:27:21Z",
+     "status": "resolved",
+     "body": "All affected services are operating normally again. We\u2019re sorry for the disruption, and we appreciate your patience."
+    },
+    {
+     "at": "2026-12-11T06:08:54Z",
+     "status": "monitoring",
+     "body": "We are continuing to monitor Codex, ChatGPT Work and Dots following mitigation. Additional recovery checks are ongoing to confirm service stability."
+    },
+    {
+     "at": "2026-12-11T05:34:52Z",
+     "status": "monitoring",
+     "body": "We are continuing to monitor Codex, ChatGPT Work and Dots following mitigation to confirm stable recovery. Recovery checks remain ongoing."
+    },
+    {
+     "at": "2026-12-11T04:59:58Z",
+     "status": "monitoring",
+     "body": "We\u2019ve applied a mitigation and are monitoring the affected services to confirm recovery."
+    },
     {
      "at": "2026-12-11T04:31:26Z",
      "status": "investigating",
@@ -35,16 +92,21 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from a Subset of Twilio Short Codes and Toll-Free Numbers to Rogers Wireless Canada",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-11T02:20:58Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-11T06:34:59Z",
+   "duration_min": 254,
    "components": [
     "SMS Short Code, North America",
     "SMS Toll-Free, North America",
     "SMS Toll-Free, North America"
    ],
    "updates": [
+    {
+     "at": "2026-12-11T06:34:59Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from a subset of Twilio Short Codes and Toll-Free Numbers to Rogers Wireless network subscribers in Canada is operating normally."
+    },
     {
      "at": "2026-12-11T04:33:25Z",
      "status": "monitoring",
@@ -1280,6 +1342,11 @@
     "Voice, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-11T05:22:56Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Chile and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-10T13:22:24Z",
      "status": "monitoring",
@@ -19919,7 +19986,7 @@
    "service": "Coinbase",
    "category": "bank",
    "kind": "feed",
-   "title": "Bank Payments Unavailable - INR (India)",
+   "title": "INR withdrawals are now available",
    "severity": "none",
    "status": "identified",
    "started_at": "2026-11-09T11:07:44Z",
@@ -19927,6 +19994,11 @@
    "duration_min": null,
    "components": [],
    "updates": [
+    {
+     "at": "2026-12-11T05:00:27Z",
+     "status": "identified",
+     "body": "Due to delays at our banking partner, your money may take up to 72 hours to reach your bank account. Your funds are safe."
+    },
     {
      "at": "2026-11-17T18:44:45Z",
      "status": "identified",
