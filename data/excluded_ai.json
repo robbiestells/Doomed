@@ -1,6 +1,12 @@
 {
- "count": 49,
+ "count": 50,
  "events": [
+  {
+   "key": "anthropic:ny2cxjf1b0hr",
+   "service": "Anthropic",
+   "title": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode",
+   "first_reported": "2026-12-11"
+  },
   {
    "key": "anthropic:ghh37vs48662",
    "service": "Anthropic",

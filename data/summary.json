@@ -219,6 +219,7 @@
   ]
  ],
  "median_duration_min": {
+  "Notion": 186,
   "GitHub": 67,
   "Squarespace": 65,
   "Dropbox": 53,
@@ -228,7 +229,6 @@
   "Vercel": 81,
   "Shopify": 53,
   "Box": 74,
-  "Notion": 186,
   "Discord": 62,
   "npm": 110,
   "Asana": 50,

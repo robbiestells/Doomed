@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:58:20Z",
+ "generated_at": "2026-12-11T04:47:15Z",
  "count": 306,
  "events": [
   {
@@ -10,12 +10,17 @@
    "kind": "feed",
    "title": "File downloads unavailable in Notion MCP",
    "severity": "major",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-10T18:02:43Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-11T04:24:24Z",
+   "duration_min": 621,
    "components": [],
    "updates": [
+    {
+     "at": "2026-12-11T04:24:24Z",
+     "status": "resolved",
+     "body": "File downloads through the Notion MCP are available again. Tools and AI assistants connected to Notion through MCP can once again access file attachments, images, page icons and cover images. Thank you for your patience."
+    },
     {
      "at": "2026-12-10T18:03:42Z",
      "status": "investigating",
@@ -32,7 +37,7 @@
    ],
    "articles": 0,
    "first_reported": "2026-12-10",
-   "last_reported": "2026-12-10",
+   "last_reported": "2026-12-11",
    "ai_link": "none",
    "ai_evidence": null,
    "ai_service_affected": false,
@@ -114,50 +119,15 @@
    "life_impact": "work"
   },
   {
-   "key": "news:Cloudflare:2026-12-09",
-   "brand": "Cloudflare",
-   "category": "cdn-network",
-   "title": "How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic",
-   "first_reported": "2026-12-09",
-   "last_reported": "2026-12-09",
-   "articles": 12,
-   "evidence_pages": 0,
-   "outlets": 11,
-   "cause": "capacity-overload",
-   "cause_basis": "press",
-   "cause_evidence": "...mors It Was Hacked by AI Agents as Outage Reports Surge in US...",
-   "other_industry": false,
-   "ai_link": "speculated",
-   "ai_evidence": "Cloudflare Denies Rumors It Was Hacked by AI Agents as Outage Reports Surge in US",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHRaSXpXaDFPWW5SYmltZWdMV0JweTBLU1Zkd01NNjlBYXl0bE5qLVRBR1pxSTZUeTFJZGs0U0Q3aFMyV3AwaGxya2FOSmZzN09nVmM1TTNPVW5USFFwTWRIVml1dUlLWXZCbm5obUFlVUJWSXItc2RmM3FRc0U1bDhqX05SVDB2RjdISnhEdFdCQUdTVlgyQVFvRjZMa19VUTJTSw?oc=5",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxON0Frb3pDaDdiZ09TVnJrNVBCQ2htNVNDTzdBVkIwQ3dTMUdNVmFEQ2lTY3VVUmpJUkl1WlBOdE13djczSEx1YV9lSFNnZTRpNnNCWUp0V01WTFRad3hrSHU5cWR2VzJoQlVnUkFKUWRucUZaMzhBTEd4TVVJUnNydVlmUldWU0luSVRKd1d4ZDZoekJlRzN3Wk1TcmRFZjEwbWgtZHBDQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUVpxblFWZDJSUTFNWm1BaHhMYldjOUN3aElIT2FEcDdUMHRuQTg4WWREbXFpdzZEUC1KNms1Y0g5dEhyc0syZlFKbnhieDFkZDVCbUROV1BNZzVoam0wZnlwcmJ4MEJmZkNrTnhJUWMzNjlyNndTVDBTOFlheXhIVVBES0JnWVVsUm9EbQ?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxORE04WUFUYmg5d2NSRHZYZmhURkpoVUxUVDRBYkhLRGVnRXBSNGREQlUtTzB0ME9SWHRGYVZmWDNyY2ZUZmhSQ2dfWS1NblNINjRWa19FQW1UdDRqU1lYem5ZX0g0cHRISnY1OVVLUm1KVHdLaFcyTGNMeTdiSFhSZGtnaDNkLWc?oc=5",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1ZBU1UxS1VDWkN1T2R0bGxKZmRsclJoMWJhaWhoS254aXVjV19LM2pFZ2NoMHRHYU95UV9EWWlNLTF6a1RrYkJ2X09NTk9NY21RMTVERHJ0NFh5Yk9JbWtoakFxSFNPdDNwN0V5STJZVzFZY2JwemhKMFhTS1FPQ3dabEdCbmhpZlhRY2ZVRk5xSGc3LUtkVG5QaEw0Nl80ZnE4eHZTQXY0cThlNnc?oc=5"
-   ],
-   "service": "Cloudflare",
-   "kind": "news",
-   "severity": "reported",
-   "sources": [
-    "news"
-   ],
-   "started_at": "2026-12-09T00:00:00Z",
-   "resolved_at": null,
-   "time_precision": "day",
-   "ai_service_affected": false,
-   "life_impact": "work"
-  },
-  {
    "key": "news:Apple:2026-12-09",
    "brand": "Apple",
    "category": "consumer-app",
-   "title": "Apple Music, Apple TV and App Store down? Apple outage hits multiple services",
+   "title": "Apple recovering from major outage as Cloudflare suffers brief system failure",
    "first_reported": "2026-12-09",
-   "last_reported": "2026-12-09",
-   "articles": 41,
+   "last_reported": "2026-12-10",
+   "articles": 43,
    "evidence_pages": 6,
-   "outlets": 40,
+   "outlets": 42,
    "cause": "unknown",
    "cause_basis": null,
    "cause_evidence": null,
@@ -182,6 +152,41 @@
    "time_precision": "day",
    "ai_service_affected": false,
    "life_impact": "daily"
+  },
+  {
+   "key": "news:Cloudflare:2026-12-09",
+   "brand": "Cloudflare",
+   "category": "cdn-network",
+   "title": "How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic",
+   "first_reported": "2026-12-09",
+   "last_reported": "2026-12-10",
+   "articles": 14,
+   "evidence_pages": 0,
+   "outlets": 12,
+   "cause": "capacity-overload",
+   "cause_basis": "press",
+   "cause_evidence": "...mors It Was Hacked by AI Agents as Outage Reports Surge in US...",
+   "other_industry": false,
+   "ai_link": "speculated",
+   "ai_evidence": "Cloudflare Denies Rumors It Was Hacked by AI Agents as Outage Reports Surge in US",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHRaSXpXaDFPWW5SYmltZWdMV0JweTBLU1Zkd01NNjlBYXl0bE5qLVRBR1pxSTZUeTFJZGs0U0Q3aFMyV3AwaGxya2FOSmZzN09nVmM1TTNPVW5USFFwTWRIVml1dUlLWXZCbm5obUFlVUJWSXItc2RmM3FRc0U1bDhqX05SVDB2RjdISnhEdFdCQUdTVlgyQVFvRjZMa19VUTJTSw?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxON0Frb3pDaDdiZ09TVnJrNVBCQ2htNVNDTzdBVkIwQ3dTMUdNVmFEQ2lTY3VVUmpJUkl1WlBOdE13djczSEx1YV9lSFNnZTRpNnNCWUp0V01WTFRad3hrSHU5cWR2VzJoQlVnUkFKUWRucUZaMzhBTEd4TVVJUnNydVlmUldWU0luSVRKd1d4ZDZoekJlRzN3Wk1TcmRFZjEwbWgtZHBDQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUVpxblFWZDJSUTFNWm1BaHhMYldjOUN3aElIT2FEcDdUMHRuQTg4WWREbXFpdzZEUC1KNms1Y0g5dEhyc0syZlFKbnhieDFkZDVCbUROV1BNZzVoam0wZnlwcmJ4MEJmZkNrTnhJUWMzNjlyNndTVDBTOFlheXhIVVBES0JnWVVsUm9EbQ?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxORE04WUFUYmg5d2NSRHZYZmhURkpoVUxUVDRBYkhLRGVnRXBSNGREQlUtTzB0ME9SWHRGYVZmWDNyY2ZUZmhSQ2dfWS1NblNINjRWa19FQW1UdDRqU1lYem5ZX0g0cHRISnY1OVVLUm1KVHdLaFcyTGNMeTdiSFhSZGtnaDNkLWc?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1ZBU1UxS1VDWkN1T2R0bGxKZmRsclJoMWJhaWhoS254aXVjV19LM2pFZ2NoMHRHYU95UV9EWWlNLTF6a1RrYkJ2X09NTk9NY21RMTVERHJ0NFh5Yk9JbWtoakFxSFNPdDNwN0V5STJZVzFZY2JwemhKMFhTS1FPQ3dabEdCbmhpZlhRY2ZVRk5xSGc3LUtkVG5QaEw0Nl80ZnE4eHZTQXY0cThlNnc?oc=5"
+   ],
+   "service": "Cloudflare",
+   "kind": "news",
+   "severity": "reported",
+   "sources": [
+    "news"
+   ],
+   "started_at": "2026-12-09T00:00:00Z",
+   "resolved_at": null,
+   "time_precision": "day",
+   "ai_service_affected": false,
+   "life_impact": "work"
   },
   {
    "key": "squarespace:g4dtwhg0hpyh",
@@ -1718,39 +1723,6 @@
    "life_impact": "work"
   },
   {
-   "key": "news:Cloudflare:2026-11-17",
-   "brand": "Cloudflare",
-   "category": "cdn-network",
-   "title": "Cloudflare CEO on what's behind recent tech outages",
-   "first_reported": "2026-11-17",
-   "last_reported": "2026-11-18",
-   "articles": 3,
-   "evidence_pages": 0,
-   "outlets": 3,
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null,
-   "other_industry": false,
-   "ai_link": "none",
-   "ai_evidence": null,
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PM3BrcS0tSUMySzhlN3ZQWVROT0VDWWhNRE1DNjAzZjlNaDZKbzhOSmh1UFVZdG56TFRSVFpYV3RsQkR5T2U3RFE2ekwwLXhsTFN5MUc3WUl3VHVsc05udl9mMnM?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcFJKekUyRTBfNVQ1eVhseFZKTC1YR0tCQVRsMzN6ZnZkRWh5bUV4bGNDUmwxWlpEcVRBU1dkLXFTU0NtcXFmSm54c2YxTzZZZFNxWnNacFpRWTBQWGhvNF9kR1UtdWNqXy1XWXExTHlYNGo2YUF5Z0h1U2p6eFVodDlSLTlPS0hBSjNR?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSzNVNnhEeXhzQmZYRWF5WVRBYUZKMXZJUTIyZGdWNnkyQkFpSVp3ck1IdzNkS3pkNUtBZHFwRTNSVnhwdV8zejVEYUlyTlJhVEVlRS1RSWlORmJ5TklYcUtyV1RGN0Rxbm81WHBLeHFNSUVKcWNiN3VQUEp6bzFuQl9aVHFzdmZ1?oc=5"
-   ],
-   "service": "Cloudflare",
-   "kind": "news",
-   "severity": "reported",
-   "sources": [
-    "news"
-   ],
-   "started_at": "2026-11-17T00:00:00Z",
-   "resolved_at": null,
-   "time_precision": "day",
-   "ai_service_affected": false,
-   "life_impact": "work"
-  },
-  {
    "key": "news:Apple:2026-11-17",
    "brand": "Apple",
    "category": "consumer-app",
@@ -1784,6 +1756,39 @@
    "time_precision": "day",
    "ai_service_affected": false,
    "life_impact": "daily"
+  },
+  {
+   "key": "news:Cloudflare:2026-11-17",
+   "brand": "Cloudflare",
+   "category": "cdn-network",
+   "title": "Cloudflare CEO on what's behind recent tech outages",
+   "first_reported": "2026-11-17",
+   "last_reported": "2026-11-18",
+   "articles": 3,
+   "evidence_pages": 0,
+   "outlets": 3,
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "other_industry": false,
+   "ai_link": "none",
+   "ai_evidence": null,
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PM3BrcS0tSUMySzhlN3ZQWVROT0VDWWhNRE1DNjAzZjlNaDZKbzhOSmh1UFVZdG56TFRSVFpYV3RsQkR5T2U3RFE2ekwwLXhsTFN5MUc3WUl3VHVsc05udl9mMnM?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcFJKekUyRTBfNVQ1eVhseFZKTC1YR0tCQVRsMzN6ZnZkRWh5bUV4bGNDUmwxWlpEcVRBU1dkLXFTU0NtcXFmSm54c2YxTzZZZFNxWnNacFpRWTBQWGhvNF9kR1UtdWNqXy1XWXExTHlYNGo2YUF5Z0h1U2p6eFVodDlSLTlPS0hBSjNR?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSzNVNnhEeXhzQmZYRWF5WVRBYUZKMXZJUTIyZGdWNnkyQkFpSVp3ck1IdzNkS3pkNUtBZHFwRTNSVnhwdV8zejVEYUlyTlJhVEVlRS1RSWlORmJ5TklYcUtyV1RGN0Rxbm81WHBLeHFNSUVKcWNiN3VQUEp6bzFuQl9aVHFzdmZ1?oc=5"
+   ],
+   "service": "Cloudflare",
+   "kind": "news",
+   "severity": "reported",
+   "sources": [
+    "news"
+   ],
+   "started_at": "2026-11-17T00:00:00Z",
+   "resolved_at": null,
+   "time_precision": "day",
+   "ai_service_affected": false,
+   "life_impact": "work"
   },
   {
    "key": "news:Gmail:2026-11-17",
@@ -2143,7 +2148,7 @@
     "manual",
     "news"
    ],
-   "articles": 566,
+   "articles": 578,
    "first_reported": "2026-11-12",
    "last_reported": "2026-11-14",
    "other_industry": true,

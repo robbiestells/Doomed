@@ -1,6 +1,13 @@
 {
- "dropped_count": 60,
+ "dropped_count": 61,
  "dropped": [
+  {
+   "published": "2026-12-10",
+   "title": "Why does GitHub keep going down? 12 incidents in December so far, during its move to Azure",
+   "outlet": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWkxVS04yVXg3dUk5MHRGeVR4c0ZjZmVlaGgtb2tQRUxVNTV1WjZmZjlTa0lXdmkyOS10YTJZb2ZaUHZobi1kNGx5SjNuUG00dEhuTy03VldObzlJc1pFSHhVY3hKVG13S3VyWHlMZE1WajZTVmNtNm5JOFFmZFpOcUM3MmMwY0FWX3NZM296N2FtajRpUzUwTjZSWHh0S09DbTlEeg?oc=5",
+   "matched": "Why do"
+  },
   {
    "published": "2026-12-09",
    "title": "Why does Apple keep going down? A run of outages since November 10, and only one explained",
@@ -422,13 +429,37 @@
    "matched": "How to "
   }
  ],
- "evidence_only_count": 121,
+ "evidence_only_count": 124,
  "evidence_only": [
+  {
+   "published": "2026-12-10",
+   "title": "OpenAI Outage Today: Is OpenAI Down in the UK? Users Report ChatGPT Access, Login, AI Chat, API, Codex and Service Issues | Check Latest Downdetector Status",
+   "outlet": "The Sunday Guardian",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQZVY1TFAzRW03V25sd2R4c29NN2IxWFFrdVdwZFl1cmk3b3ZJTW50ZFVxb2ZsWEZGS2JHYzJYVUhCZmNDVXN5eHl0aTZQMjVnUF9ETG1ncjN4a1VFaFFnZTZ6ckUtOXFjSWNsbVlOWnFoYWxTNVVPVzlOajJTREtpYkdXTTJzTGt6aVUybmYtdndwdS1ablBvWERKdXVNNWJ6OGpzMDBFQjhaQm9lcG56aVBVVmRDSV9ZSktuNkdEbEdJWS1Ibk1MY0JONnZtMGNia0xrN211LTQ5M2lmdE1sYUFfZUtWMGJQaXlyZV9oQ2plVnN6aVQ2N2FJSlhCV2lnRkNrdzJZcWJNYTEzTXk0aXZvSUZfS3pJUTh1UURFcFB0dU1LdnJZ0gGnAkFVX3lxTFBlVjVMUDNFbTdXbmx3ZHhzb003YjFYUWt1V3BkWXVyaTdvdklNbnRkVXFvZmxYRkZLYkdjMlhVSEJmY0NVc3l4eXRpNlAyNWdQX0RMbWdyM3hrVUVoUWdlNnpyRS05cWNJY2xtWU5acWhhbFM1VU9XOU5qMlNES2liR1dNMnNMa3ppVTJuZi12d3B1LVpuUG9YREp1dU01Yno4anMwMEVCOFpCb2VwbnppUFVWZENJX1lKS242R0RsR0lZLUhuTUxjQk42dm0wY2JrTGs3bXUtNDkzaWZ0TWxhQV9lS1YwYlBpeXJlX2hDamVWc3ppVDY3YUlKWEJXaWdGQ2t3MllxYk1hMTNNeTRpdm9JRl9LeklROHVRREVwUHR1TUt2clk?oc=5",
+   "matched": "Outage Today:",
+   "brand": "OpenAI/ChatGPT"
+  },
+  {
+   "published": "2026-12-10",
+   "title": "Microsoft Outlook Outage Today: Is Outlook Down Today? Users Report Email Errors, Service Restoration, Delivery Problems, Website & App Issues After November\u2019s 7.4 Million Report | Check Latest Status",
+   "outlet": "The Sunday Guardian",
+   "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNUE5LeFNsX1l0ME1rdWRHUnRwbm83M24yZUlOQ1A2VUVJS0ZtdGpDVmZ4T0FmQ25ucnp1S2M5bHRhTkZ3dFNtaEhMVkR0Y3RYZ0FtQk5GVWRJNi1pc2NrUTlKZGduM3hHU2Y2VnFHeEFGdjMtN2ZRMzI5WmtrSHNQcmVkdWphdmg4ZmZlekx1dUYyQzBmeFNnWXJtOXJOTWlUT2s3TVdocGlYLUoyM0NHeXBGRFpSNF9pTlBXWExTdnhCdXJqLUsyYmk3ajZCaWlhN01WRjBVazBGV1NRcHhhWHliQ3JaNE9tRTE3OUZiQVo4ZWpHVS1pUDNIRE9yX25QV3BzT0s3bjdjallWNTdsNTIxSUlyaUhIVmZzU3ZpSE5UN3dYTVhLbXVEelZrYUtpRkFhbjQyRkdXLTlxejNCeVB3WFhXeHMzckFXdFhLSzE2Mlhh0gHaAkFVX3lxTE1JZFl2aUY3TEMtaktvS3piekRGN3ZJMWlmbnFvYm1hZExYUk52ZTlBdFFpUnhDX3dMYUtnaXpsNXpaYzB3aE9ySTk3dlFsMmhyb2x5R0VnZ2FfTmVzUGRvUGtHM3liQ3hPWk83TW1FR3FTcDhHMUdjekNqM0FhTWlDeUpZcUVRQ0lHV0JFRDZrMG9ERXI1UmR6cXJiaFowYlJXQkhSaV9zcWVhbXJQVEg2djFYZUVSZ0NBbENfTzc0VHh6R1ExYmlXcnRRa3FRVlVDUWxNbDJyX3FkWEo2Nk5ha0tGRGhaTUd4cnVnX2VIb1NGU1Y0T2lxTXV4Rm1TSnZrektGS2Z2YUE0S1FXbzg0eHNlcjU4U05oUHkwSUFLMXRXYXZIX3VJSjVYZU1jTlYxaTFxT3pqTkFJLTd5Y0I2dnBFZ2czZVNIQzd2UFh5VlItVUxrUkwtUEE?oc=5",
+   "matched": "Outage Today:",
+   "brand": "Microsoft"
+  },
   {
    "published": "2026-12-09",
    "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
    "outlet": "Mashable",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
+   "matched": "Is Outlook down?",
+   "brand": "Microsoft"
+  },
+  {
+   "published": "2026-12-09",
+   "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
+   "outlet": "Yahoo Tech",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYWVsTUJyMmR2WmhaLVNQd2NsYk5aZmM0NE1NTDdQSGtRQ2s2VXdaaXhCMWtnY1F4SnRWUHJia0l0VWRBNWpEQW1DUEZxVkZLcElhdGFWWFExcVI4cWNuMTdKbFE0WmQxdlZPUkUyQ1VSUEpUUTY4WndCZ0tfODd3ZmdKbWVscEV6d2FZMXY1TWdqcGpKYU56aGo4cw?oc=5",
    "matched": "Is Outlook down?",
    "brand": "Microsoft"
   },
