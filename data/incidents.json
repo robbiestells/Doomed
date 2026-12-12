@@ -1,7 +1,34 @@
 {
- "generated_at": "2026-12-12T04:31:27Z",
- "count": 1276,
+ "generated_at": "2026-12-12T05:56:05Z",
+ "count": 1277,
  "incidents": [
+  {
+   "key": "twilio:2jyqv5jnbqmb",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays and Failures From a Subset of Twilio Short Codes to Multiple Networks in India",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-12T05:40:44Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, APAC"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-12T05:40:44Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays and failures from a subset of Twilio Short Codes to network subscribers on multiple networks in India. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/2wycn328r2dw",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:1hfsh5rf9z2j",
    "source": "twilio",
@@ -18,6 +45,11 @@
     "SMS, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-12T05:17:15Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Avea network subscribers in Turkey. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-12T03:13:16Z",
      "status": "identified",
