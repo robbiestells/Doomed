@@ -1,7 +1,49 @@
 {
- "generated_at": "2026-12-12T05:56:05Z",
- "count": 1277,
+ "generated_at": "2026-12-12T22:22:41Z",
+ "count": 1278,
  "incidents": [
+  {
+   "key": "coinbase:b3stsy4l09hj",
+   "source": "coinbase",
+   "service": "Coinbase",
+   "category": "bank",
+   "kind": "feed",
+   "title": "Degraded Performance - Global Derivatives Spot Trading",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-12T19:50:15Z",
+   "resolved_at": "2026-12-12T19:58:36Z",
+   "duration_min": 8,
+   "components": [
+    "International Derivatives"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-12T19:58:36Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-12T19:58:32Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-12T19:58:27Z",
+     "status": "identified",
+     "body": "The issue has been identified and a fix is being implemented."
+    },
+    {
+     "at": "2026-12-12T19:50:15Z",
+     "status": "investigating",
+     "body": "Some customers may be unable to place spot or spot margin trades from their Global Derivatives portfolio. Our team is investigating this issue and will provide an update as soon as possible."
+    }
+   ],
+   "url": "https://stspg.io/w3ydsc8pc73q",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:2jyqv5jnbqmb",
    "source": "twilio",
@@ -10,14 +52,49 @@
    "kind": "feed",
    "title": "SMS Delivery Delays and Failures From a Subset of Twilio Short Codes to Multiple Networks in India",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-12T05:40:44Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-12T21:13:03Z",
+   "duration_min": 932,
    "components": [
     "SMS, APAC"
    ],
    "updates": [
+    {
+     "at": "2026-12-12T21:13:03Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from a subset of Twilio Short Codes to network subscribers on affected networks in India is operating normally."
+    },
+    {
+     "at": "2026-12-12T18:46:31Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from a subset of Twilio Short Codes to network subscribers on multiple networks in India and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-12T16:45:42Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from a subset of Twilio Short Codes to network subscribers on multiple networks in India and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-12T13:03:48Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays and failures from a subset of Twilio Short Codes to network subscribers on multiple networks in India. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-12T09:03:19Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays and failures from a subset of Twilio Short Codes to network subscribers on multiple networks in India. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-12T06:57:16Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays and failures from a subset of Twilio Short Codes to network subscribers on multiple networks in India. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-12T05:56:40Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays and failures from a subset of Twilio Short Codes to network subscribers on multiple networks in India. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-12T05:40:44Z",
      "status": "investigating",
@@ -37,14 +114,24 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to Avea Turkey",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-12T02:05:09Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-12T11:00:53Z",
+   "duration_min": 535,
    "components": [
     "SMS, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-12T11:00:53Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Avea network subscribers in Turkey is operating normally."
+    },
+    {
+     "at": "2026-12-12T08:50:55Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Avea network subscribers in Turkey and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-12T05:17:15Z",
      "status": "identified",
@@ -119,9 +206,9 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Yahoo Spam Reports Not Being Received",
+   "title": "Yahoo Spam Report Delays for Email",
    "severity": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started_at": "2026-12-11T23:43:44Z",
    "resolved_at": null,
    "duration_min": null,
@@ -132,6 +219,16 @@
     "API v2"
    ],
    "updates": [
+    {
+     "at": "2026-12-12T21:10:00Z",
+     "status": "monitoring",
+     "body": "We have observed spam reports for Yahoo recipients returning to normal levels since approximately 01:00 UTC today. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-12T18:27:17Z",
+     "status": "monitoring",
+     "body": "Our engineers have mitigated the issue and are monitoring system performance. Spam reports for Yahoo recipients have returned to normal levels. This does not impact mail send. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-11T23:59:02Z",
      "status": "identified",
@@ -156,7 +253,7 @@
    "kind": "feed",
    "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric and Long Codes to Orange Israel",
    "severity": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started_at": "2026-12-11T23:01:08Z",
    "resolved_at": null,
    "duration_min": null,
@@ -164,6 +261,26 @@
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-12T17:33:27Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio Alphanumeric and Long Codes to Orange network subscribers in Israel and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-12T13:32:45Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio Alphanumeric and Long Codes to Orange network subscribers in Israel and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-12T11:26:16Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio Alphanumeric and Long Codes to Orange network subscribers in Israel and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-12T06:05:49Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio Alphanumeric and Long Codes to Orange network subscribers in Israel. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-12T02:05:25Z",
      "status": "identified",
@@ -196,9 +313,9 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+   "title": "Voice Call Failures from Twilio Phone Numbers to Telenor Bulgaria",
    "severity": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started_at": "2026-12-11T20:17:08Z",
    "resolved_at": null,
    "duration_min": null,
@@ -206,6 +323,16 @@
     "Voice, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-12T21:11:19Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from Twilio Phone Numbers to Telenor network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-12T12:17:41Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-12T04:17:01Z",
      "status": "identified",
