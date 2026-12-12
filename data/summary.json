@@ -164,11 +164,11 @@
  "by_cause": [
   [
    "unknown",
-   38
+   36
   ],
   [
    "software-change",
-   27
+   29
   ],
   [
    "network",
@@ -187,7 +187,7 @@
    2
   ]
  ],
- "cause_known_pct": 52.5,
+ "cause_known_pct": 55.0,
  "by_weekday": [
   [
    "Wed",

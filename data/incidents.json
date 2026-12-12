@@ -1,7 +1,337 @@
 {
- "generated_at": "2026-12-11T12:04:59Z",
- "count": 1268,
+ "generated_at": "2026-12-12T04:31:27Z",
+ "count": 1276,
  "incidents": [
+  {
+   "key": "twilio:1hfsh5rf9z2j",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Avea Turkey",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-12T02:05:09Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-12T03:13:16Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Avea network subscribers in Turkey. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-12T02:12:52Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Avea network subscribers in Turkey. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-12T02:05:09Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Avea network subscribers in Turkey. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/94kcsk4ylxpj",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "zoom:yrmsrrbg9153",
+   "source": "zoom",
+   "service": "Zoom",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Service Degradation Affecting Zoom Clinical Notes in United States",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-12T00:01:00Z",
+   "resolved_at": "2026-12-12T01:01:42Z",
+   "duration_min": 60,
+   "components": [
+    "Clinical Notes"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-12T01:01:42Z",
+     "status": "resolved",
+     "body": "This incident has been resolved and the affected services have been restored."
+    },
+    {
+     "at": "2026-12-12T00:53:20Z",
+     "status": "monitoring",
+     "body": "The service degradation with Zoom Clinical Notes has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments."
+    },
+    {
+     "at": "2026-12-12T00:18:21Z",
+     "status": "identified",
+     "body": "We have successfully identified the root cause affecting Clinical Notes in United States.\n\nOur team is actively working on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+    },
+    {
+     "at": "2026-12-12T00:01:00Z",
+     "status": "investigating",
+     "body": "We are currently investigating a service degradation with Zoom Clinical Notes. \n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
+    }
+   ],
+   "url": "https://stspg.io/msv0jnr2p56g",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:z7l0d6syzdkq",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Yahoo Spam Reports Not Being Received",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-11T23:43:44Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Mailsend: Comms API",
+    "API v3",
+    "SMTP",
+    "API v2"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-11T23:59:02Z",
+     "status": "identified",
+     "body": "We have identified the issue of spam reports not being received for Yahoo. This does not impact mail send. Users may experience reduced or no spam complaints for some messages. We will provide another update as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-11T23:43:44Z",
+     "status": "investigating",
+     "body": "We are investigating an issue with spam reports for Yahoo recipients. Users may experience reduced or no spam complaints for some messages. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/trstbj1ln1d7",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:5ydxx6s1mjkg",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric and Long Codes to Orange Israel",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-11T23:01:08Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Middle East & Africa"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-12T02:05:25Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio Alphanumeric and Long Codes to Orange network subscribers in Israel. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-12T00:04:52Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays and delivery failures from Twilio Alphanumeric and Long Codes to Orange network subscribers in Israel. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-11T23:04:26Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio Alphanumeric and Long Codes to Orange network subscribers in Israel. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-11T23:01:09Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio Alphanumeric Sender IDs and Long Codes to Orange network subscribers in Israel. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/w4rjn5dkzy70",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:9l7nrhgl678r",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-11T20:17:08Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Voice, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-12T04:17:01Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-12T00:16:32Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-11T22:16:03Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-11T21:15:35Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to Telenor network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-11T20:17:08Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/ft960bmqwg8g",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:j1mkfnyzehvm",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Elevated R2 error rates in Eastern North America region",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-11T16:15:03Z",
+   "resolved_at": "2026-12-11T16:30:12Z",
+   "duration_min": 15,
+   "components": [
+    "R2"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-11T16:30:12Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-11T16:23:23Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-11T16:15:03Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating elevated error rates affecting requests to buckets in Eastern North America (ENAM). \nWe are working to mitigate the issue and will provide further updates shortly."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/j1mkfnyzehvm",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "coinbase:4m59m1rw4pgh",
+   "source": "coinbase",
+   "service": "Coinbase",
+   "category": "bank",
+   "kind": "feed",
+   "title": "Degraded Performance - Wire Transfers and Direct Deposit",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-11T15:53:06Z",
+   "resolved_at": "2026-12-12T03:14:19Z",
+   "duration_min": 681,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-12T03:14:19Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-12T03:14:11Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-11T20:48:00Z",
+     "status": "investigating",
+     "body": "We are currently investigating this issue."
+    },
+    {
+     "at": "2026-12-11T20:43:34Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-11T20:43:29Z",
+     "status": "identified",
+     "body": "The issue has been identified and a fix is being implemented."
+    },
+    {
+     "at": "2026-12-11T15:53:06Z",
+     "status": "investigating",
+     "body": "Some users may experience delays when depositing or withdrawing cash by wire transfer, or may be unable to set up direct deposit and experience delays in direct deposit settlements. Our team is investigating this issue and will provide an update shortly. Your funds are safe."
+    }
+   ],
+   "url": "https://stspg.io/62pxgrjz7zm5",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "openai:01M9JGQ2Q4W0YCBJ9Y7MK83G1A",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-11T12:19:44Z",
+   "resolved_at": "2026-12-11T13:01:59Z",
+   "duration_min": 42,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-11T13:01:59Z",
+     "status": "resolved",
+     "body": "All affected services are operating normally again. We\u2019re sorry for the disruption, and we appreciate your patience."
+    },
+    {
+     "at": "2026-12-11T12:46:53Z",
+     "status": "monitoring",
+     "body": "We are seeing reduced error rates for ChatGPT conversations on Business, Education and Team plans, as well as ChatGPT Work. The impact was primarily concentrated in Europe.\nWe are continuing to monitor recovery to ensure service stability."
+    },
+    {
+     "at": "2026-12-11T12:35:15Z",
+     "status": "identified",
+     "body": "We are continuing to investigate elevated errors affecting primarily affecting users in Europe on ChatGPT Business, Education and Team plans, as well as ChatGPT Work.\n\nWe will provide further updates as our investigation progresses."
+    },
+    {
+     "at": "2026-12-11T12:19:44Z",
+     "status": "investigating",
+     "body": "We are investigating conversation failures affecting some ChatGPT users on Business, Education and Team plans, with errors also reported in Work."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01M9JGQ2Q4W0YCBJ9Y7MK83G1A",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "npm:mt54q6hdbt5g",
    "source": "npm",
@@ -10,14 +340,24 @@
    "kind": "feed",
    "title": "Delays in package publish with provenance",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-11T09:04:59Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-11T15:47:44Z",
+   "duration_min": 402,
    "components": [
     "Package publishing"
    ],
    "updates": [
+    {
+     "at": "2026-12-11T15:47:44Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-11T15:00:03Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
     {
      "at": "2026-12-11T09:21:41Z",
      "status": "identified",
@@ -296,7 +636,7 @@
     {
      "at": "2026-12-10T19:00:35Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On December 10, 2026, beginning at 16:50 UTC, some GitHub Copilot users could not see or select models normally available in their editors, Copilot CLI, and Copilot apps. A problem loading the settings that determine model availability caused Copilot to show incomplete model lists. Between 16:50 and 18:04 UTC, the Copilot API error rate averaged 0.62% and peaked at 1.75%. Copilot editors and apps depend on successful Copilot API calls to get their model list and failure to do so will result in retrieving an incomplete model list. <br /><br />We redirected affected traffic and changed how Copilot retrieves these settings, restoring the settings service by 18:04 UTC. Some editors and apps continued showing saved, incomplete model lists for up to 30 minutes afterward at 18:34 UTC because the Copilot API cached incomplete model lists. Restarting the affected editor or app helped models reappear sooner. <br /><br />We are changing how Copilot apps and editors refresh available models so missing models reappear sooner after service is restored. We are also exploring ways to keep the last successfully loaded model list available for longer, reducing disruption when settings are temporarily unavailable. We continue to investigate the underlying cause and identify changes to prevent similar disruptions."
     },
     {
      "at": "2026-12-10T19:00:32Z",
@@ -350,7 +690,7 @@
     {
      "at": "2026-12-10T17:32:26Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On December 10, 2026, between 17:04 and 17:17 UTC, some requests to GitHub.com and the GitHub API failed. During this time, nearly all attempts to submit pull request reviews and comments on GitHub.com failed, and about half of Git LFS API requests and OAuth token requests failed. 5.8% of pull request API requests, 4.3% of GitHub Actions API requests and 0.2% of Issues requests returned errors. Overall, 1.7% of requests to GitHub.com returned errors. Git operations were not affected.<br /><br />An update to tools on our database servers was redeployed several times in a short period. Because of a specific difference in how our database servers in one cloud region are configured, each redeploy of a tools package briefly slowed their operating system disks. On one database cluster in this region, each slowdown caused the proxy that manages its database connections to back up. At the same time, that proxy was handling many more new connections than usual. An internal service that provides Copilot settings had lost access to its cache and slowed down, so requests to GitHub.com that call it hit our request timeout, which restarts the worker process handling the request. As those processes came back, they reconnected to our databases, and a routine deployment rolling out at the same time added more connections. The proxy backed up three times within five minutes. It recovered the first two times but not the third. We mitigated the incident by failing over that database cluster at 17:17 UTC.<br /><br />We are fixing how tools are deployed to our database servers so that repeated deployments no longer slow their disks, and we are investigating why the Copilot settings service lost access to its cache. We are also reviewing how deployments and autoscaling add new database connections while our systems are recovering from an incident like this one."
     },
     {
      "at": "2026-12-10T17:31:41Z",
@@ -389,9 +729,9 @@
     }
    ],
    "url": "https://stspg.io/63dlnl09zxzw",
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null
+   "cause": "software-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...ervers in one cloud region are configured, each redeploy of a tools package briefly slowed their operating..."
   },
   {
    "key": "github:b88q5hs9vljn",
@@ -1332,16 +1672,21 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Failures from a Subset of Twilio Phone Numbers to Chile",
+   "title": "Voice Call Failures From a Subset of Twilio Phone Numbers to Chile",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-09T15:49:51Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-11T22:01:46Z",
+   "duration_min": 3251,
    "components": [
     "Voice, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-11T22:01:46Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and voice calls from a subset of Twilio Phone Numbers to network subscribers in Chile are operating normally."
+    },
     {
      "at": "2026-12-11T05:22:56Z",
      "status": "monitoring",
@@ -2392,7 +2737,7 @@
     {
      "at": "2026-12-07T20:09:21Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On December 7, 2026, from 19:11 to 19:59 UTC, GitHub Actions and GitHub Pages experienced degraded performance on github.com. Most new Actions workflow runs could not be queued until 19:33 UTC. Between 19:11 and 19:55 UTC, 13.82% of recorded workflow runs were delayed and 0.06% failed with infrastructure errors. GitHub Pages deployment volume fell by about 96% between 19:12 and 19:33 UTC, but existing sites remained available. <br /><br />A database routing component that Actions uses to create workflow runs stalled and left database transactions open. Each new workflow run writes to more than one database partition. As a result, a brief lock on one partition caused database connections across all partitions to fill up. Automatic retries kept those connections in use after the original problem cleared. We restored service by temporarily slowing the processing of incoming workflow events, then gradually increasing the rate as the backlog cleared. We\u2019ve since shortened database transaction timeouts and changed how Actions handles failed writes to reduce load during similar disruptions."
     },
     {
      "at": "2026-12-07T19:58:12Z",
@@ -2426,9 +2771,9 @@
     }
    ],
    "url": "https://stspg.io/cnznxb68y8n8",
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null
+   "cause": "software-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...% failed with infrastructure errors. GitHub Pages deployment volume fell by about 96% between 19:12 and 19:33..."
   },
   {
    "key": "notion:01M98XBPQE3EQYQ80GDEH3B590",
@@ -6660,8 +7005,8 @@
    "resolved_at": "2026-11-30T23:47:49Z",
    "duration_min": 16,
    "components": [
-    "Dashboard",
     "Workers",
+    "Dashboard",
     "API"
    ],
    "updates": [

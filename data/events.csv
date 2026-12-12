@@ -1,10 +1,10 @@
 first_reported,last_reported,service,category,title,severity,cause,cause_basis,ai_link,ai_service_affected,ai_evidence,articles,sources,key
 2026-12-10,2026-12-11,Notion,saas,File downloads unavailable in Notion MCP,major,unknown,,none,False,,0,status-page,notion:01M9GHYBXV9KXXNGWGZBZN0YVA
-2026-12-10,2026-12-10,GitHub,developer,Disruption with some GitHub services,critical,unknown,,none,False,,0,status-page,github:07jlls0lbzmr
-2026-12-09,2026-12-10,Apple,consumer-app,Apple recovering from major outage as Cloudflare suffers brief system failure,reported,unknown,,none,False,,43,news,news:Apple:2026-12-09
-2026-12-09,2026-12-10,Cloudflare,cdn-network,How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic,reported,capacity-overload,press,speculated,False,Cloudflare Denies Rumors It Was Hacked by AI Agents as Outage Reports Surge in US,14,news,news:Cloudflare:2026-12-09
+2026-12-10,2026-12-10,GitHub,developer,Disruption with some GitHub services,critical,software-change,provider,none,False,,0,status-page,github:07jlls0lbzmr
+2026-12-09,2026-12-10,Cloudflare,cdn-network,How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic,reported,capacity-overload,press,speculated,False,Cloudflare Denies Rumors It Was Hacked by AI Agents as Outage Reports Surge in US,16,news,news:Cloudflare:2026-12-09
 2026-12-08,2026-12-08,Squarespace,saas,Connectivity Issues,major,network,provider,none,False,,0,status-page,squarespace:g4dtwhg0hpyh
-2026-12-07,2026-12-07,GitHub,developer,Disruption with GitHub Actions,critical,unknown,,none,False,,0,status-page,github:53t083fsgv4t
+2026-12-08,2026-12-10,Apple,consumer-app,Apple recovering from major outage as Cloudflare suffers brief system failure,reported,unknown,,none,False,,46,news,news:Apple:2026-12-08
+2026-12-07,2026-12-07,GitHub,developer,Disruption with GitHub Actions,critical,software-change,provider,none,False,,0,status-page,github:53t083fsgv4t
 2026-12-03,2026-12-03,GitHub,developer,Disruption with some GitHub services,critical,capacity-overload,provider,none,True,,0,status-page,github:1hp0szvgfvx1
 2026-12-03,2026-12-03,Dropbox,saas,Replay is not working as expected for some users,critical,unknown,,none,False,,0,status-page,dropbox:kt1s6jh7c03p
 2026-12-03,2026-12-05,Delta,transport,Delta Air Lines apologizes to customers after brief tech glitch,reported,software-change,press,none,False,,40,news,news:Delta:2026-12-03
@@ -30,8 +30,8 @@ first_reported,last_reported,service,category,title,severity,cause,cause_basis,a
 2026-11-18,2026-11-20,PlayStation,consumer-app,Reports: PlayStation Network outages spike during 'Grand Theft Auto VI' release,reported,unknown,override,none,False,,8,news,news:PlayStation:2026-11-18
 2026-11-17,2026-11-17,NSA,government,Partial outage of some internal communications systems,major,software-change,press,speculated,False,Banks and the NSA reportedly blame US outages on patches for AI-found flaws,47,manual|news,manual:2026-11-17-nsa-internal
 2026-11-17,2026-11-17,Dropbox,saas,Sign in with Apple is not working as expected for some users,major,unknown,,none,False,,0,status-page,dropbox:nxj9fhc24j92
-2026-11-17,2026-11-21,Apple,consumer-app,"Gmail, Apple Pay and iCloud hit by outage reports: What’s happening today?",reported,software-change,press,none,False,,69,news,news:Apple:2026-11-17
 2026-11-17,2026-11-18,Cloudflare,cdn-network,Cloudflare CEO on what's behind recent tech outages,reported,unknown,,none,False,,3,news,news:Cloudflare:2026-11-17
+2026-11-17,2026-11-21,Apple,consumer-app,"Gmail, Apple Pay and iCloud hit by outage reports: What’s happening today?",reported,software-change,press,none,False,,69,news,news:Apple:2026-11-17
 2026-11-17,2026-11-18,Gmail,cloud,Gmail down? Outages are so widespread that companies are being forced to announce they are still online,reported,unknown,,none,False,,3,news,news:Gmail:2026-11-17
 2026-11-16,2026-11-16,Chase / Wells Fargo / Bank of America,bank,Customers unable to access accounts or transfer funds,major,third-party,press,none,False,,47,manual|news,manual:2026-11-16-us-banks
 2026-11-16,2026-11-16,1Password,saas,Degraded Device Trust Authentication Experience,major,network,provider,none,False,,0,status-page,onepassword:pjzfk1k4w5bh
@@ -40,7 +40,7 @@ first_reported,last_reported,service,category,title,severity,cause,cause_basis,a
 2026-11-13,2026-11-13,GitHub,developer,Incident with Pull Requests,major,config-change,provider,none,False,,0,status-page,github:1xzmt89vv61l
 2026-11-13,2026-11-22,FAA,transport,FAA ground stop sparks cyberattack questions. Here’s what officials are saying,reported,network,press,none,False,,15,news,news:FAA:2026-11-13
 2026-11-13,2026-11-15,Google Cloud,cloud,CNA938 Rewind - Google Cloud outage exposes risks: Are banks too dependent on Big Tech?,reported,unknown,,none,False,,4,news,news:Google Cloud:2026-11-13
-2026-11-12,2026-11-14,Microsoft 365 / Outlook,saas,"Outlook, Teams, Copilot outage; secure-connection process overwhelmed on servers",critical,software-change,override,cited-cause,True,Microsoft president warns of ongoing tech outages due to AI security threats,578,manual|news,manual:2026-11-12-microsoft-365
+2026-11-12,2026-11-14,Microsoft 365 / Outlook,saas,"Outlook, Teams, Copilot outage; secure-connection process overwhelmed on servers",critical,software-change,override,cited-cause,True,Microsoft president warns of ongoing tech outages due to AI security threats,584,manual|news,manual:2026-11-12-microsoft-365
 2026-11-11,2026-11-11,GitHub,developer,"Impact across multiple GitHub products including Actions, Pages, and Copilot products.",critical,software-change,provider,none,True,,0,status-page,github:dvy0t3mvh1lg
 2026-11-10,2026-11-10,Notion,saas,Some Notion Agent sessions may hang or stop updating,major,unknown,,none,False,,0,status-page,notion:01M73GD2431C577QYYH7W6TMNQ
 2026-11-10,2026-11-10,GitHub,developer,Incident with Git Operations and Pull Requests,critical,capacity-overload,provider,none,False,,0,status-page,github:hnf21m9jkl3c

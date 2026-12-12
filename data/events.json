@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T12:04:59Z",
+ "generated_at": "2026-12-12T04:31:32Z",
  "count": 306,
  "events": [
   {
@@ -64,7 +64,7 @@
     {
      "at": "2026-12-10T17:32:26Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On December 10, 2026, between 17:04 and 17:17 UTC, some requests to GitHub.com and the GitHub API failed. During this time, nearly all attempts to submit pull request reviews and comments on GitHub.com failed, and about half of Git LFS API requests and OAuth token requests failed. 5.8% of pull request API requests, 4.3% of GitHub Actions API requests and 0.2% of Issues requests returned errors. Overall, 1.7% of requests to GitHub.com returned errors. Git operations were not affected.<br /><br />An update to tools on our database servers was redeployed several times in a short period. Because of a specific difference in how our database servers in one cloud region are configured, each redeploy of a tools package briefly slowed their operating system disks. On one database cluster in this region, each slowdown caused the proxy that manages its database connections to back up. At the same time, that proxy was handling many more new connections than usual. An internal service that provides Copilot settings had lost access to its cache and slowed down, so requests to GitHub.com that call it hit our request timeout, which restarts the worker process handling the request. As those processes came back, they reconnected to our databases, and a routine deployment rolling out at the same time added more connections. The proxy backed up three times within five minutes. It recovered the first two times but not the third. We mitigated the incident by failing over that database cluster at 17:17 UTC.<br /><br />We are fixing how tools are deployed to our database servers so that repeated deployments no longer slow their disks, and we are investigating why the Copilot settings service lost access to its cache. We are also reviewing how deployments and autoscaling add new database connections while our systems are recovering from an incident like this one."
     },
     {
      "at": "2026-12-10T17:31:41Z",
@@ -103,9 +103,9 @@
     }
    ],
    "url": "https://stspg.io/63dlnl09zxzw",
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null,
+   "cause": "software-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...ervers in one cloud region are configured, each redeploy of a tools package briefly slowed their operating...",
    "brand": "GitHub",
    "sources": [
     "status-page"
@@ -119,50 +119,15 @@
    "life_impact": "work"
   },
   {
-   "key": "news:Apple:2026-12-09",
-   "brand": "Apple",
-   "category": "consumer-app",
-   "title": "Apple recovering from major outage as Cloudflare suffers brief system failure",
-   "first_reported": "2026-12-09",
-   "last_reported": "2026-12-10",
-   "articles": 43,
-   "evidence_pages": 6,
-   "outlets": 42,
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null,
-   "other_industry": true,
-   "ai_link": "none",
-   "ai_evidence": null,
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPal95WHpxdWdiV2ItUGZUNEV6OE05WUIzSHVPRlp3b2ZDemdlT284amRpbmwxUUpxSTQ1dEN0Nlp0S1I2RVlBNW1FS1hhWXA3b0gyTU1uUE1hcFVRd1NmbUp6YXJlYnZFdEpFYzkyb1JKZUczOUlsd1hXWDgzNHhNMGVOOVhpSHBtR1lDR1pzQmxadTAzbXlGemhSd2tkM1J1NncwRnNEel9OTHl4NHRqS1hmbHMtZFNU0gG-AUFVX3lxTE9KekhPd3ZCcnNaQzcxWHhQVHFzZzlxMXY5LVVYSzlEemZjRWR1RlFaMEFyOU5IWXJoY1VQdWhkeWhJQmxScEJCdWlrSk1JRDNFMVh6dkljZkg2ODJteUl4THRwVThOYXhXaGc3WXdGa1BQMFZRVGxhQjRVaGFLcEpHaDVaSDVsQW01WGF0ZG9GRHBlTEMwVm9zOWRycDJaV1ZEdmZuelkyZV8xR2F0dm9UYlN5UG1LanRIRGNMUVE?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdmx4aDM1blFFVFRBN09xOTN4NVR1M3FiN25OZnc3T2x3eFJyQXR5SnhCa1V4RDZ0eVZnYVdudk1fdE5wMFFCeUxEclV4UlhpNWFJZU9CcG9qX084dTBRaThvR0tRVDhaR203UEVrVlFBMnpuZXQwV0JtNmhRdTZRQTllYw?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ3pTV2VTSE84aU90dl8zWnZSaVJZWWxINk1Kejg4M3h5bHhCcUMwVlR0QzdqT3V2ZnVRZXp6TlYtekU3ckdoLWRQamU1RlJ0NEJxY01nUm40WWU3TFZwbGxMU3kxM2Voc3ZlSGJQeV9GaHUtYzZWdzE3YmVvcktDa2pwSQ?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ3I1blgxc0JPX1V5YnV5MUNHMktTTWxWZjhPdGdTb1F0cjRVVDhaMWp6TkRJT0lWMXhwQmhLWlI0M0tUV1dobWp6dVlhVGtjLVR4aTBBeWpfVm1qTzU4Yktob1ptLWFHaFRlQTVzUVFCUndWOGxCUHZjUkROanNaS1FxVzAtMkVIZ2NNUVhmUy1aVnZtUzhBemRneTRJdnl0d01HRFhn?oc=5",
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQUhGLXF6SjA5cERFaURMcUdLRVVVUUdtTWVxQTlDNWtuVl9ENVpOdkpGal9mbWVSdGlBMGJsX2xXb0hrbXo0bVZteWpLdDJIYTFtYTJkaml0THVhRHRMVC1kU0MzTG5DTmRYenNVWjFGbFZYdVJ0aS12OG9FUkNJRUQ4V1JfZzNsd2I3dDlhUjRzLTlJVmg3UDZOSHItZWc2b2d5eGlJNHBnRlphdFk0S004UWUwTjZySzFGbE9wUGtFU0V3R1R5UEx3?oc=5"
-   ],
-   "service": "Apple",
-   "kind": "news",
-   "severity": "reported",
-   "sources": [
-    "news"
-   ],
-   "started_at": "2026-12-09T00:00:00Z",
-   "resolved_at": null,
-   "time_precision": "day",
-   "ai_service_affected": false,
-   "life_impact": "daily"
-  },
-  {
    "key": "news:Cloudflare:2026-12-09",
    "brand": "Cloudflare",
    "category": "cdn-network",
    "title": "How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic",
    "first_reported": "2026-12-09",
    "last_reported": "2026-12-10",
-   "articles": 14,
+   "articles": 16,
    "evidence_pages": 0,
-   "outlets": 12,
+   "outlets": 13,
    "cause": "capacity-overload",
    "cause_basis": "press",
    "cause_evidence": "...mors It Was Hacked by AI Agents as Outage Reports Surge in US...",
@@ -243,6 +208,41 @@
    "life_impact": "work"
   },
   {
+   "key": "news:Apple:2026-12-08",
+   "brand": "Apple",
+   "category": "consumer-app",
+   "title": "Apple recovering from major outage as Cloudflare suffers brief system failure",
+   "first_reported": "2026-12-08",
+   "last_reported": "2026-12-10",
+   "articles": 46,
+   "evidence_pages": 6,
+   "outlets": 43,
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "other_industry": true,
+   "ai_link": "none",
+   "ai_evidence": null,
+   "urls": [
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxONHpRV0dJTU01aVlBNWZvY2Z0bHVidmJIdV9OYjZBVzMwbVpQX2pjU2JoREtFd0FVelJFWG1XT005QkpuSnkxckxsUEdTUWJ1Ujl4V3JyY1plSkNsR3ZYUXd2d1ZCd3ZULU1YRzFmMUlHSW15ZWpZeWhGXzVhMXk2UHBETGVELXdFd1JicGo5clh4bnFLRlBkMVdJUTFIQU1VWjJfS2F6Zjh2WllsSUd6T3hn?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPal95WHpxdWdiV2ItUGZUNEV6OE05WUIzSHVPRlp3b2ZDemdlT284amRpbmwxUUpxSTQ1dEN0Nlp0S1I2RVlBNW1FS1hhWXA3b0gyTU1uUE1hcFVRd1NmbUp6YXJlYnZFdEpFYzkyb1JKZUczOUlsd1hXWDgzNHhNMGVOOVhpSHBtR1lDR1pzQmxadTAzbXlGemhSd2tkM1J1NncwRnNEel9OTHl4NHRqS1hmbHMtZFNU0gG-AUFVX3lxTE9KekhPd3ZCcnNaQzcxWHhQVHFzZzlxMXY5LVVYSzlEemZjRWR1RlFaMEFyOU5IWXJoY1VQdWhkeWhJQmxScEJCdWlrSk1JRDNFMVh6dkljZkg2ODJteUl4THRwVThOYXhXaGc3WXdGa1BQMFZRVGxhQjRVaGFLcEpHaDVaSDVsQW01WGF0ZG9GRHBlTEMwVm9zOWRycDJaV1ZEdmZuelkyZV8xR2F0dm9UYlN5UG1LanRIRGNMUVE?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdmx4aDM1blFFVFRBN09xOTN4NVR1M3FiN25OZnc3T2x3eFJyQXR5SnhCa1V4RDZ0eVZnYVdudk1fdE5wMFFCeUxEclV4UlhpNWFJZU9CcG9qX084dTBRaThvR0tRVDhaR203UEVrVlFBMnpuZXQwV0JtNmhRdTZRQTllYw?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ3pTV2VTSE84aU90dl8zWnZSaVJZWWxINk1Kejg4M3h5bHhCcUMwVlR0QzdqT3V2ZnVRZXp6TlYtekU3ckdoLWRQamU1RlJ0NEJxY01nUm40WWU3TFZwbGxMU3kxM2Voc3ZlSGJQeV9GaHUtYzZWdzE3YmVvcktDa2pwSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ3I1blgxc0JPX1V5YnV5MUNHMktTTWxWZjhPdGdTb1F0cjRVVDhaMWp6TkRJT0lWMXhwQmhLWlI0M0tUV1dobWp6dVlhVGtjLVR4aTBBeWpfVm1qTzU4Yktob1ptLWFHaFRlQTVzUVFCUndWOGxCUHZjUkROanNaS1FxVzAtMkVIZ2NNUVhmUy1aVnZtUzhBemRneTRJdnl0d01HRFhn?oc=5"
+   ],
+   "service": "Apple",
+   "kind": "news",
+   "severity": "reported",
+   "sources": [
+    "news"
+   ],
+   "started_at": "2026-12-08T00:00:00Z",
+   "resolved_at": null,
+   "time_precision": "day",
+   "ai_service_affected": false,
+   "life_impact": "daily"
+  },
+  {
    "key": "github:53t083fsgv4t",
    "source": "github",
    "service": "GitHub",
@@ -262,7 +262,7 @@
     {
      "at": "2026-12-07T20:09:21Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On December 7, 2026, from 19:11 to 19:59 UTC, GitHub Actions and GitHub Pages experienced degraded performance on github.com. Most new Actions workflow runs could not be queued until 19:33 UTC. Between 19:11 and 19:55 UTC, 13.82% of recorded workflow runs were delayed and 0.06% failed with infrastructure errors. GitHub Pages deployment volume fell by about 96% between 19:12 and 19:33 UTC, but existing sites remained available. <br /><br />A database routing component that Actions uses to create workflow runs stalled and left database transactions open. Each new workflow run writes to more than one database partition. As a result, a brief lock on one partition caused database connections across all partitions to fill up. Automatic retries kept those connections in use after the original problem cleared. We restored service by temporarily slowing the processing of incoming workflow events, then gradually increasing the rate as the backlog cleared. We\u2019ve since shortened database transaction timeouts and changed how Actions handles failed writes to reduce load during similar disruptions."
     },
     {
      "at": "2026-12-07T19:58:12Z",
@@ -296,9 +296,9 @@
     }
    ],
    "url": "https://stspg.io/cnznxb68y8n8",
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null,
+   "cause": "software-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...% failed with infrastructure errors. GitHub Pages deployment volume fell by about 96% between 19:12 and 19:33...",
    "brand": "GitHub",
    "sources": [
     "status-page"
@@ -1723,6 +1723,39 @@
    "life_impact": "work"
   },
   {
+   "key": "news:Cloudflare:2026-11-17",
+   "brand": "Cloudflare",
+   "category": "cdn-network",
+   "title": "Cloudflare CEO on what's behind recent tech outages",
+   "first_reported": "2026-11-17",
+   "last_reported": "2026-11-18",
+   "articles": 3,
+   "evidence_pages": 0,
+   "outlets": 3,
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "other_industry": false,
+   "ai_link": "none",
+   "ai_evidence": null,
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PM3BrcS0tSUMySzhlN3ZQWVROT0VDWWhNRE1DNjAzZjlNaDZKbzhOSmh1UFVZdG56TFRSVFpYV3RsQkR5T2U3RFE2ekwwLXhsTFN5MUc3WUl3VHVsc05udl9mMnM?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcFJKekUyRTBfNVQ1eVhseFZKTC1YR0tCQVRsMzN6ZnZkRWh5bUV4bGNDUmwxWlpEcVRBU1dkLXFTU0NtcXFmSm54c2YxTzZZZFNxWnNacFpRWTBQWGhvNF9kR1UtdWNqXy1XWXExTHlYNGo2YUF5Z0h1U2p6eFVodDlSLTlPS0hBSjNR?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSzNVNnhEeXhzQmZYRWF5WVRBYUZKMXZJUTIyZGdWNnkyQkFpSVp3ck1IdzNkS3pkNUtBZHFwRTNSVnhwdV8zejVEYUlyTlJhVEVlRS1RSWlORmJ5TklYcUtyV1RGN0Rxbm81WHBLeHFNSUVKcWNiN3VQUEp6bzFuQl9aVHFzdmZ1?oc=5"
+   ],
+   "service": "Cloudflare",
+   "kind": "news",
+   "severity": "reported",
+   "sources": [
+    "news"
+   ],
+   "started_at": "2026-11-17T00:00:00Z",
+   "resolved_at": null,
+   "time_precision": "day",
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
+  {
    "key": "news:Apple:2026-11-17",
    "brand": "Apple",
    "category": "consumer-app",
@@ -1756,39 +1789,6 @@
    "time_precision": "day",
    "ai_service_affected": false,
    "life_impact": "daily"
-  },
-  {
-   "key": "news:Cloudflare:2026-11-17",
-   "brand": "Cloudflare",
-   "category": "cdn-network",
-   "title": "Cloudflare CEO on what's behind recent tech outages",
-   "first_reported": "2026-11-17",
-   "last_reported": "2026-11-18",
-   "articles": 3,
-   "evidence_pages": 0,
-   "outlets": 3,
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null,
-   "other_industry": false,
-   "ai_link": "none",
-   "ai_evidence": null,
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PM3BrcS0tSUMySzhlN3ZQWVROT0VDWWhNRE1DNjAzZjlNaDZKbzhOSmh1UFVZdG56TFRSVFpYV3RsQkR5T2U3RFE2ekwwLXhsTFN5MUc3WUl3VHVsc05udl9mMnM?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcFJKekUyRTBfNVQ1eVhseFZKTC1YR0tCQVRsMzN6ZnZkRWh5bUV4bGNDUmwxWlpEcVRBU1dkLXFTU0NtcXFmSm54c2YxTzZZZFNxWnNacFpRWTBQWGhvNF9kR1UtdWNqXy1XWXExTHlYNGo2YUF5Z0h1U2p6eFVodDlSLTlPS0hBSjNR?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSzNVNnhEeXhzQmZYRWF5WVRBYUZKMXZJUTIyZGdWNnkyQkFpSVp3ck1IdzNkS3pkNUtBZHFwRTNSVnhwdV8zejVEYUlyTlJhVEVlRS1RSWlORmJ5TklYcUtyV1RGN0Rxbm81WHBLeHFNSUVKcWNiN3VQUEp6bzFuQl9aVHFzdmZ1?oc=5"
-   ],
-   "service": "Cloudflare",
-   "kind": "news",
-   "severity": "reported",
-   "sources": [
-    "news"
-   ],
-   "started_at": "2026-11-17T00:00:00Z",
-   "resolved_at": null,
-   "time_precision": "day",
-   "ai_service_affected": false,
-   "life_impact": "work"
   },
   {
    "key": "news:Gmail:2026-11-17",
@@ -2148,7 +2148,7 @@
     "manual",
     "news"
    ],
-   "articles": 578,
+   "articles": 584,
    "first_reported": "2026-11-12",
    "last_reported": "2026-11-14",
    "other_industry": true,
