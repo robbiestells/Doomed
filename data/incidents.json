@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T22:22:41Z",
+ "generated_at": "2026-12-13T03:19:18Z",
  "count": 1278,
  "incidents": [
   {
@@ -251,16 +251,21 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric and Long Codes to Orange Israel",
+   "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender IDs and Long Codes to Orange Israel",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-11T23:01:08Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-12T22:46:42Z",
+   "duration_min": 1425,
    "components": [
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-12T22:46:42Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio Alphanumeric Sender IDs and Long Codes to Orange network subscribers in Israel is operating normally."
+    },
     {
      "at": "2026-12-12T17:33:27Z",
      "status": "monitoring",
@@ -313,7 +318,7 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Failures from Twilio Phone Numbers to Telenor Bulgaria",
+   "title": "Voice Call Failures From Twilio Phone Numbers to Telenor Bulgaria",
    "severity": "minor",
    "status": "monitoring",
    "started_at": "2026-12-11T20:17:08Z",
@@ -323,6 +328,11 @@
     "Voice, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-12T23:15:25Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-12T21:11:19Z",
      "status": "monitoring",

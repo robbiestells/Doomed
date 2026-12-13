@@ -1,6 +1,326 @@
 {
  "articles": [
   {
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVdUbUVKd0x1LVo2T2hpM2hhVlZRSVNxNURBNXBkSm1rcmpRN3lzbE5rdU0tQnh1Zkp5cW16NW9UaVpnemQwZm5aY1ZfbEVBRkVuREZHZnVOQm9rMzNXS2oxVy02eXlXdURsTHo1aE5hNTdvSWdoS1BNZUgxZ2hPUm1OYTFzQ01tZDU2Q29EUHJQbWQ4UGJhREpPei1nNHRpelE?oc=5",
+   "title": "From JPMorgan to LG: Tracking cyberattacks and outages",
+   "outlet": "Moneyweb",
+   "published_at": "2026-12-13T02:00:12Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSk81Sjg4S3dYSlV3djJ2TWlLLTZzZnFLeE1qUGhaNVpTMFJoWUdyamI0QmlySVJFV25sR1gyM05iZndCc2czdmlFaGlzSy16STRQMDBJMThXT0V6UDJuRzdRaG9XNEhxNWZHdWN5a0hLb2FDYzlQb1liQXI0UHhXbG5fSnMxWV9nODlQcEhVelhHZmlYUGJCLXFOOVhEbmVoaGNidThOMDFvVXptZm84?oc=5",
+   "title": "Was HotSchedules hacked? Fourth has reported no breach, and still gives no cause for the outage",
+   "outlet": "Nacionale",
+   "published_at": "2026-12-13T01:35:00Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM05VeXdWVzBqSlo1MVlvUmtSQ1FWSlB0YUtlckNYU1FvYURwV3dqMmNxb3U4bnk4VmgzVHhuRF80SkpZN2cwOWMzYjdNZk1GMGxCR3ZkMnV2dmJJWFlmRHEtQlljRmZJeVZNcFItYWJSaXc1LWxLd0N6VXhhb3hSbDBULWRDb3pfS0xfbE1TdHZtQXRyMTFDdW1IdnlQNWhVQ2wwVG1YNEdPc3BnM0ZPU0YtZlVqOFZfZ0hrLTJR?oc=5",
+   "title": "Is the HotSchedules outage part of the Microsoft flaw fallout? Why apps are going offline this week",
+   "outlet": "Nacionale",
+   "published_at": "2026-12-13T01:32:00Z",
+   "entity": "Microsoft",
+   "category": "saas",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUzBXNU5BOHdmbm40UGZia1N2dlFqX1B4WGZ1Q08tWWtLbklPY3dlWWFLQ1VGczhjblhjRlVQbi1ZQUdsdkZOOWdKSWc1b3FQYmxvZ1NEZEI1UGsxa1dSNDd3eE1HcXRZWUNRSnBXbTg1NGNBam9PbVk4ME9KRHN0Nkl5WVMxUmdvYldEbE5xLTl4b1VoUnFaNkZOSTlmYU5EZGppVF9zOVR3dw?oc=5",
+   "title": "Kansas unemployment system remains offline after recent cyberattack",
+   "outlet": "WIBW",
+   "published_at": "2026-12-13T00:15:00Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSdzAwZENPM3gzMFBRcF9rVFJ4M1dYby1QNHM3WHo3WWVuMWZxWFdoWThRNjh1WUVpa2pZQXd0VUlGWGtIT1VEY2dkVVI5bGN4Z2NuaUllTks2a0o1NUpTTjI2eC1kUS05QmRaNTVGVHN0V05MZVFz?oc=5",
+   "title": "Marketplace Outage",
+   "outlet": "Chicago Health Magazine",
+   "published_at": "2026-12-12T23:26:15Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORkhPUUZjcTF2NWlHYjE5MHFDMHJqVjZuX3NnVnd4V05Ddlh3ZkkxNVU5ZEVNaHVPd0Y5aGh0Qkx0bG5DV0xnVm1oWVJ4bWNKOWxNTXEwYzFSMGVIM1Ztd1oyNFRSOHkzc2NiWXhnVU5WNTk5U3ljY1VQZ0huRVZNam1IbVQ2U3F6M3UxVXpmaGFDRlZmaDRTRHhWc29MREZwWkc4dzQzT283c3lVODdGeWZyRQ?oc=5",
+   "title": "How do I see my schedule while HotSchedules is down? What workers and managers can do",
+   "outlet": "Nacionale",
+   "published_at": "2026-12-12T22:32:58Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYjRYMnkwSGNtQ1dzeEZ2RzBqTlpIRkxWQl9pN1NjdkZ3Y1pBVXdpSDRjYThWLU85QW5pSGRoaUE0eXVwbXNkN24yMWVod0VZNEIzbm5EZnB5M2dhbTkzaDRtaU4tV3BUd2hNd3JmVkpPNEoxMWNFWEx6cHd6OUY4NTZ2XzhSX2xaaEpnYmgtM0N5TGxCMkxVRi1Iek55aWV1M0Zseg?oc=5",
+   "title": "Which restaurants use HotSchedules? The chains Fourth lists as customers, and who the outage hits",
+   "outlet": "Nacionale",
+   "published_at": "2026-12-12T20:31:23Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQklBc0JFcGdfSW5qeWJpamxpWllhSEtqSmdlQWRYVjhXRmxVajB3bG9HbW04QTBPV1BZSkdaRnJuNkNDV24zdmtEc3pVN2gyMndMS19URERJUUFZai0ybzRndzZTREtRTTV5TlNnU1JSMmtIc1RoRXNRTzVuVTlmb1cteHo5UkxhV3ZudzZsZXh2bUhJQWdrakE0QnU3VjJ2dUxLQlpzV0l3N1QzVmFJVkdmQ3A?oc=5",
+   "title": "What caused the HotSchedules outage? No cause given, but it follows days of emergency Microsoft patching",
+   "outlet": "Nacionale",
+   "published_at": "2026-12-12T19:31:07Z",
+   "entity": "Microsoft",
+   "category": "saas",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmpMZnNYTGE4Z3BmeUVudVp5Z0pZMmdoTURRNEpORExsdldzYVhQWTBtdWF0ekgya1YxM28ybHI3ekpwS0o3UTJjMjU2RWFod0xyVFNPQlRhWXcxY01NLTMtSUJKUzAyTFNJNUVTX0Y4M1pqV0Q3NXBjdGxfUWVwZUZPcw?oc=5",
+   "title": "Microsoft 365's weekend outage is resolved now",
+   "outlet": "Mashable",
+   "published_at": "2026-12-12T18:58:50Z",
+   "entity": "Microsoft",
+   "category": "saas",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORmtETmN5MmdEYlkxNmpXdF9wcE92TWtpU0x1RTVmLW9hYl81aHEwT1Ezb1R4bHh6TmE0WVkxZ2NISFdsbnJyS0dMWEItUXhCZGkwS1VnYXE0V3lMbmVfZ3FPMl9GZHl1aHhSMEhjYjdoNU8xYWJNcDBGRmRxTDVEaG1xdmljVVRud3pORndDLUZpWFdYSmdPcDNKU0RpTDZIbE9MZWh6VnVsWWlSUHNRN0tlLXR0QdIBygFBVV95cUxPdkwyX3dxcjFnV29YU2ozSHphM1dRa1kwUnhHZGtVSWlpclJHZXh3VVRmSEdkX3ZLNVhvVFN2TUc0R0NpV1A1TFR0NUU4TDE5Wkt5N1JtZVI5X2E3Tl9SU21KeHltM2hNMWdmNnR2YW9tVTVmUVdCd1ZfS2xTZHJ2cjJmcXR1S1VfVjVMcUU5OGNNbktfOUQtWE1NTmx3ZzJrSE9KUjkyUTZ4WXRzQ29FU01RaTNVekVNWXpUcE1DSzh2ZWl4X0gwRXJR?oc=5",
+   "title": "Principal Financial Group CEO updates customers on outage; cybersecurity expert weighs in",
+   "outlet": "KCRG",
+   "published_at": "2026-12-12T17:53:00Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQXzF5TVlGd0RhQXJ3VnV0SkNpTERueTAyNUh2TFRmd2pIbnNlQXp2a2VkRFlrVXBlOHhlMGNnMEE5NHVZaHdJbHRTdk9zc3pqSVg5NEZ0eDVoVFZ1WVZlWHBUS0VKRWpkRUpQR3ZvX1U4NWFSanFvdFJjSGtNV0ZDVk1Md2w1bFprWjgyZjl3YlZOdzQ?oc=5",
+   "title": "Microsoft 365 hit by desktop sign-in outage under incident OP1589375",
+   "outlet": "MLQ.ai",
+   "published_at": "2026-12-12T17:37:38Z",
+   "entity": "Microsoft",
+   "category": "saas",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZzl3dFdRZS01YWFwemNBUzVzWmFmMzBiZFFzTGtWWHdKS0x0TTdTRTJMOFV4cHZlb1UxMm1KQVJBc2picU5DdzdzbmRBVXhhb01URzFUYS1kRHRLLXp4b1hES2FZRm9tNkwzcEJpYlZGRXZBQVVvcGdyQlNYSlpvMjhTeEZ0N2R3bXhiYU9femVIOWlKNW1MN0ktbV93MUVHZnZkMUJCcw?oc=5",
+   "title": "Still locked out of CommBank online banking after the outage? How to re-register your device",
+   "outlet": "Nacionale",
+   "published_at": "2026-12-12T17:15:40Z",
+   "entity": "Banks",
+   "category": "bank",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMUQxOGhyTVlnRFBHblNZeHZic0VQUEF6R1R1cnZiRU9NbWRFWmxWenZsLUdUMXJ3bFZReTRVSFNrTkIzRUxzSnh0QU1yaUEzSllMSEpzN0RzdldUbGRMazFjd2FWd2drTTBqZ21ORmNQMERiQ3hOU1ZlMzNxVEY1bEhVNGQ1MlFwT3o1SzdES3RmcXBhWFlLQlpib1pKV1FlczFhdjZ0MDN5SmhmSkt2Nk5Bb3RTSF9Y?oc=5",
+   "title": "Microsoft 365 outage hits desktop clients, company says",
+   "outlet": "TradingView",
+   "published_at": "2026-12-12T17:01:42Z",
+   "entity": "Microsoft",
+   "category": "saas",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNUxvcEhhdVRxVmJCcERMZ1hlYkxNWURwbERFSm5oNVVLeDNJdVRaa2R2ZXNyTTgzT1hXdjI5c1dQQXZXczJxaVpFMzRWZ1Iwa3MxYXo1bE01V29nTTJhTFhfTUk0U2FDX19TcTdNNDdzWW5aSXdNTFpnUEc3Nm1UXzVTWDFyVXBJZFBHd3RTRVIteXZPVGZDYVVwZlNyVDJiMmZ2WkRvV2g4NHMzZW5RbmZ2STdpc0ducGRmQ2dxa01UdUlzTzF0ajlnYWlySWs?oc=5",
+   "title": "Can't Sign In To Outlook Or Word? Microsoft Confirms It's Investigating 365 Sign-In Errors",
+   "outlet": "NDTV Profit",
+   "published_at": "2026-12-12T16:51:50Z",
+   "entity": "Microsoft",
+   "category": "saas",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNRlFQR3dETm1haFZuaWpHdFdSOVN6QkpIZW5YOXVFQWdXdnJrVHJnU3dzT19Oc01YYnBVOWNtZFR5OFgtS25oeG0xVFowMzBsVGtCQlJlM1AxSGtxVU9falVGVTA5SV9taXpibHBiNWhvcXNKQlhHZEUxbHcycGhhV3J1TEVJeDRSN2lYek1OTk53dHFRcU1nMy03LVJfTUFCWUc1T1Rsbk5xZkFoamhpZlUyem9GWUlFcnlPOFo2TTdkQVpJUlY0amg5ZndMNXJabmppVDRHbVlQRTdMVDZTejRFQnZ6a3ZzS1BWSVIxcGVPeUtjZ0otUV9CWkR2MDBGdEY4amc0UzA5b0ZkQjdOLURUS2NBaVFXNERUS0hyMGZ0STl2UkUtODBNMF93akxmZDlTTHR6eVhwYWhBTGdPX0ltMVhvcmg5VE1Xa0c4VzBVQdIB1wJBVV95cUxOU1kxSW1uQThoR3ZTMjRTX0VIUEQ2eDJmMmpCc2FpcGNkYmltQmZMeS1Cd3p4Vk1ial82bjQ1X3ZCdHZ2MDBkemJPbGRHQ2dzLVg1SlNBVC1pbnF0SmJrYkdEZUdsY0t3bm85Smp0aVNRWWh0U1QzbWVsaUE2UmFhT3lQLWhQSHU1RWY2d0xkcmpyeDlNNHFkVUNqbzg4ZXJ1R0dRanppNUFMX0NwN09BQmZaMjJxM1AtVUJyVll4amdjR3dTM3JJSkZfNEJuTWVEWWtZNUZoM1ZWeHhOdHdmc1FOZ1p0RWdoWG5BRUdlLXZ1eEl1NW95VFRCalBhaFZ1cDJBbWstSm1lRHM1RW9MMG1INXJJOFMwLWpSR1ZnaUNvZDF0WmRRY2VwR1R2dlplYTcwd0pxRFRjRXdkbnJfRFZCVHlkeFRkSDBwZzN2M3RMak92UnVN?oc=5",
+   "title": "Yearender 2026: Microsoft, YouTube, Meta, And Other Biggest Tech Outages Of The Year",
+   "outlet": "ETV Bharat",
+   "published_at": "2026-12-12T15:16:47Z",
+   "entity": "Microsoft",
+   "category": "saas",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IR1FxVGtXYmpaX2d4b291WC1SNzRaQ3EyWDBLODcySldWUXc1Y2xrVmlrMEJkamNHRlRMd3ZVU2lWYndfSk9xSU9tQl9XUS12OF9MSTdDbi05MXBNVGVmWmhlUmFBUWR6clVYVWFPVVhfc040eEE?oc=5",
+   "title": "Commonwealth Bank Restores App and NetBank After Saturday Evening Outage, Rules Out Cyberattack",
+   "outlet": "BigGo Finance",
+   "published_at": "2026-12-12T13:55:00Z",
+   "entity": "Banks",
+   "category": "bank",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM01qQ1BVWDJkZnF0S0ltUjRUNldrQTN4aEVLeEwxY1BtWXpVVDliMmw2YWFRbjd6Y0hhM3lzOTNzbW9Rb0ZjVXctaHVCcV9VNVNUQ25WeEdMRzdtT0l2WEh0dG02YVR0UURVWURHbmJRU1d1UFhzQk9YMXZVUzVCbS01SUhHbUJCeElQeEFmRHdkUEdYNDlZczdtUGpodUhVRUZKeFVIS3Rhb0Jq?oc=5",
+   "title": "Amazon cloud suffers outage after \u2018objects\u2019 hit UAE data centre",
+   "outlet": "The Straits Times",
+   "published_at": "2026-12-12T13:35:00Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "hardware-datacenter",
+   "cause_evidence": "...azon cloud suffers outage after \u2018objects\u2019 hit UAE data centre..."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYUwxWVNsQ0ZNX1RtSE9HZzVQQ0dvLWhubjhxSHEtRkl4UkV6djJuTDBrQXpJbGg4QVpiMGxHZTY5NDNPNThtaTJIQ2JMRkNhUS0wdW5jQ3VXdWpLbnZSZ1VEOVI0MzRlVWJ1ZVJ0bHE3OVRrb2hoTmxKanhGTURIX09tOEJlc0Mwc3h0T2NLN2JEQ0l0N1N4UUtHUUl2YVVMMUxkQ0kzbndMTnd3VWh5cW1VVXcyUXcyNUh0RWdOeVplbEVNWjJUdDR0ZHZ6d9IB0gFBVV95cUxQLXhnQjgtdjcxeFpaY3lBWW83blBuOFlQRFIzQTNLU2gzZUF6ZXJoczA4dElSbTRnUllqRmVOVUM5b1hLMHhuS2FUMXl0VUl1RjJPYlp3dGFxUTlvS2h1eUNRcUNSb29ZbWhKVy1XSlNUMVgxNDJ1UTBWbTR1LXBDMWREeHZVbXQ1V1VELWtPcXBJUFFJbnA4alMtM2pnZmEzQzI3b05CLWRRQ3pNSm1ZaGRQby1DNkNETzBIOVdzUVE1NnZreWRxMzJ4bDUzV0FWRnc?oc=5",
+   "title": "DGCA puts airlines on alert over IT outages, seeks backup plans to prevent flight disruptions",
+   "outlet": "The Tribune",
+   "published_at": "2026-12-12T13:13:24Z",
+   "entity": "Airlines",
+   "category": "transport",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObEctUUtZWHBreVFweWs2bHFXUVVsVWxLNTZfNGNCUXNGYjFocHFfYUdiek4teDBHZ0hTRGJaWHJpYzR4WjBwTkJqY0hQY3Q2WlRVZmQ3RUc0NzF0Q19RM042Q1k2dHl1czgyeWs1TDZ6WVZuUXNtWlpDZVdXSEZQd1kxMlJ0Z3hWY2lRLXFUM0hRcDdqNzJGeF9XYnk1WkV4MFZMM2ZpdUswMmZZcUx6alZhUnp4WjROcEFneFQtcC1pM1VaTERaOWEzNGNuQmpM?oc=5",
+   "title": "MTN outage caused by faulty cooling system, not cyberattack \u2013 Sam George",
+   "outlet": "GhanaWeb",
+   "published_at": "2026-12-12T12:10:23Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "hardware-datacenter",
+   "cause_evidence": "...MTN outage caused by faulty cooling system,   \u2013 Sam George..."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOGRGY2laRDRMSjJZRlRjbXpYNUVCVi1VMDhUX1NmcEhRaUdhX2JPTmtkOFhnTTE4WHZEcjdhQUJqZFJBMFJmcVZ4MkFQRWViWTlSdjJzdXZ0U0piSnBzNXI0aVJkbDRjcjdKcHdLU3lFOGhwMFdHUWtYNEtsdzVNRkNlVXl4LXJkVzhJTDd4dTZOa0drMHhwUUpIaHhMVUMzMGFGSl9jYWQwSU9sS0twYTMyU3E1bEpBdXVoSXFodUVHSURFSTBsWFNXdw?oc=5",
+   "title": "Cyberattack? Commonwealth Bank says technical glitch caused outage",
+   "outlet": "NewsBytes",
+   "published_at": "2026-12-12T11:52:45Z",
+   "entity": "Banks",
+   "category": "bank",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SSmVnaXdiX2huQ21SenFXTXpHdjdYX2pmUVEwUjVYbnh5MGRuaEdVeUJzTURjQUNhSkJ5RnM1T05mdGhRSlA5SldLdDlxUDRJWV8ySmFVQ2FENVFsRFl5TTNYNVF5M0ZsR1RNbUptVTlNWWZhbFE?oc=5",
+   "title": "ANA Mileage Club member site down, disrupting bookings and changes; Japan's ANA probing possible cyberattack",
+   "outlet": "BigGo Finance",
+   "published_at": "2026-12-12T10:35:00Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTzdMZ2RFcHNCdlpaQzBTcUtUNXU4Y3BLaWo0X1JGVl9sQ0lfSnFaZkpXc21vSTdTbVo5dHJ2ZlU0eXNmRDBWenl1M0pIWU5fWEhCd3QwTUEwOFYtV3lXc3BJLVNUenNFckljRFdpNkFKMDFyTWliX3FUbE1Yb3R5a2dqT00xN1ZCb1lGQWd3T3h6VEJWQTN5UDJmTDNkUXZGdlhoX29ydG1scVMxbzNiWWJadENqcHNvVXpteWV5TkhLa3dNaTNyaWZyRUk?oc=5",
+   "title": "Big call after major Aus bank outage",
+   "outlet": "The Australian",
+   "published_at": "2026-12-12T10:01:22Z",
+   "entity": "Banks",
+   "category": "bank",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQblEzNDFOQ1F0QmdaOUV6YnVMUTVGTlJXS08zS25lVUFLemZfNlVrMi1qMVZUVW51bUpwb0lnc090VmQxc2dzYV93bFBSWld0R2JxcVFud1p3QmloY2Q2RjV3RHV0QklYQVFaSmRncWZ5LUU5Y3kzUkR1UkE3QThNSGFBYVFGN25aQ1MxeW5pMEppWXk4dy1hOVc2bjI?oc=5",
+   "title": "Was CommBank hacked? What the bank has said about the outage, your money and scams",
+   "outlet": "Nacionale",
+   "published_at": "2026-12-12T09:00:53Z",
+   "entity": "Banks",
+   "category": "bank",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb1JzOVlobmhYRjZ2V2laUXltaEw1Z0l6U0YtNDFNUEtjWVhLMFZ2czZlcTF2UjVFUmRLNk51dS1YTGMzeDNzYzRJNUdmaU9PTVZRSDVsbHRydWdNNVI0eWZhZUQtTERHaEp4Vm85ckF1ZXJjSFZUVU1fbFBsU2lzRWNBOVRWc1dkOGJBWV9GYVVKRHZzTU1yNThqcFlzZ2taVHBrOTl6bFYxN3hrWm5zaW0ySi1sNWpvVW1QWHFjMFVVMnZzUDNGSmQ5U0xvQdIB0wFBVV95cUxPMDZyVjZuOHNjLUJ3ZWZSS2M4VElaQXNiMjJMcnZfRmNZYWFENmY0ZE95czFnUlRFRF95eTEzQjhZckRsaG1uQXJSWkxhYkVNa0dTU0llN191aWV6RjV3UWRPVnZEYjhPZ0FzTldjUlozb1hBZk5DeURLal9qVHBpZFh1YmxRanFYSGdMWUtFTHNTeUF6RjBVM0JMc1d5Y0d2Sm45MFRPaGxBRDQyQjZ2bFlqSzBKMHNlRXFMTHpna3hzQ2hZdEU4TnhmeWhmalhzMFM4?oc=5",
+   "title": "Commonwealth Bank outage leaves customers unable to access CommBank app and NetBank",
+   "outlet": "7NEWS",
+   "published_at": "2026-12-12T08:27:00Z",
+   "entity": "Banks",
+   "category": "bank",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbDJHY1U1b3h6T2UwcmlKaFNWdGJkRkVGMl9MZmtveDF4QWZtTVZPRENLSDlZLUVLN2pHdk9zcVBuVXAyUFg1R2ZGeW1TUXRkMktwRV9OLXplYl9YXzlIMDh4cnlzd2hpOVhmazhuRWtyZWVqT09hUjZncG5jWGtpOWdaRWpoYUptNUtCSXpSN0s4VFlpelU1dW9aVFRKLVNMVUpWT0lWRTQ5dkJOQUJzZWcwY0FXUmhlSTdjTmJVeTBuQkR5SmZGR2txUQ?oc=5",
+   "title": "Suspected cyberattack cripples eRecept. S\u00daKL took system offline as a precaution; some services may be disrupted",
+   "outlet": "www.aktu.news",
+   "published_at": "2026-12-12T07:54:00Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZHh6NzNSY1k5ZlFSMm9rOFVIMDlaa0FKa0dfeEpPN3FNTUMwVkprZmE4c3VpaTNFcHItMENDS1lrSWZGMm93MnZBQm1NQ081cVl6YVNWaVVuQllLUGpBSnpxRGFEY2lpUGQtdkx5WGVMQzB5Z1kzYWJFckVhdWd3ZTV1Q3h6MktVdngxUEdKZWRWbjNnZV9Ia3ROekxkcGJUWDBLUXNhbGl2Nm1lOENneVJIZUVNT0lpUU5HODUxeFhSZW9BWWpET1RpNTl5dVBp?oc=5",
+   "title": "\u2018Error\u2019: Major Aus bank hit with outage",
+   "outlet": "The Weekly Times",
+   "published_at": "2026-12-12T07:52:07Z",
+   "entity": "Banks",
+   "category": "bank",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS2dGUWtPNXlVYklNYU00Q3UyMi1uaHhUd2M4bDkzUTBEUjFnMUF2LUZwX2lMVWxHenRRU1A3VkhmYjBfRDMzNXpmU0Jia2szb2xoNmJvMW9DNVNkaVFRNDJvdnJSSlZmeVZKMFVNaUpUTlFuVWhvMnVIYUlST0RWc3ZTZjM?oc=5",
+   "title": "Commonwealth Bank Customers Report App and Website Outage Amid Reported Systems Issues",
+   "outlet": "Wisevoter",
+   "published_at": "2026-12-12T07:52:00Z",
+   "entity": "Banks",
+   "category": "bank",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbDhMakxqczUxS0V5RGNPTVNnb2JhckN3RXZHbWNTME5kSWd2NzJCMlZYeUNjRXBPME9nUlY2RmREaF84NEFtMENoWkEtdnphR1ZKWWdRR0JrcDFsTHl3U3ZESU1tUmpjVWIxc2lYNDJRbUZWQ2plUm1zMmVSLUhqeDR1TG1GSWtTMFdTOTVNVVV1cll4S3ZMWFpBWUhUYU3SAaQBQVVfeXFMTjZCdWkzZUs4cDVrTVlqREZZRUxBcGVrR2dtNEMzVjAyMmdwTmRYRGpGVVQ1dm9EcmloX2owbEpxQ0FZWkZfTy1wSWx6SXlPM1hiRGlZQ1EwWmxMMWhWN0swVllnWGZad2RDYVlKOWltY1h6YkJhY25UT1dmUEtjTTRxVkZfb2xGMjFCYzJsTXFHZ0ZaOTR0NnBEWGhqb3pRZWdMQ3U?oc=5",
+   "title": "Employees at several large companies shut out from 401(k) access amid provider outage",
+   "outlet": "ABC News - Breaking News, Latest News and Videos",
+   "published_at": "2026-12-12T06:52:45Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "third-party",
+   "cause_evidence": "...large companies shut out from 401(k) access amid provider outage..."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUnFkQUg3ZTNWNzJTNHN5dFNTVXI4eGRneFh2UDB2UjF4bXZMLVNkT0ROdTNvUUZwMV9sbTdlck5QQWdZVF82MFo0SXIyaGd6aGdKZXR1dUxqdkhyWnIzbHBkUUlfLXNHMHd5U3k3N1gwanJ5TFNoUE0tVE5VSVhPdUJCTUdBcDEtNm1QVkF1WkU5bnR0blhFLTlTVnY1dW1jaWRrVkZIWFBZclMyYVNaaDVHX2ZsZ0U?oc=5",
+   "title": "MTN Ghana ordered to automatically compensate 2.8M customers after massive outage",
+   "outlet": "Pulse Ghana",
+   "published_at": "2026-12-12T06:05:19Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc2VUR2NNWEktNHZRVEdGME5jazkxRDFtRGxQbVk5OWx3Y3I3dG9qSFg4dmxTMlJkQTJndmpUUG9PRWF3OU1yb3VRVXlySkhacW02Yjk2LVk0SllZR296aEUxaFAtY1VBYm00SklTOTNXbkdwZ0lNbzkxSDRlaEFNTGZzMXl0YnV2RERiZkY3b0xySE14RkdLM2tWdUd3ZmVIWTJQYzJB?oc=5",
+   "title": "No Service? These Are 2026's Biggest Tech Outages. How Many Hit You?",
+   "outlet": "PCMag Middle East",
+   "published_at": "2026-12-12T04:11:54Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMXUwS0F5NG9pYm1sX05aakllMTRJTFZkRUlJUFBoY01hNG5MZXEyZWtpN3p1TWZnb241YkRsbHdqZVowYXRBSjBRQWk0cW1iUFBJV3VUYUFzRFZZdjRBdmpKSi03emM2Z19SeEZBcW5MMlI0MVdJYU16bWgzVE1EbnFfZDJrMGwwS0Nld2xOaEk0YzQ?oc=5",
+   "title": "Principal outage in Des Moines leads to multiple lawsuits",
+   "outlet": "KCCI",
+   "published_at": "2026-12-12T03:20:00Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUjljUnBraU94a0pfN3ZGb3dGclhhaVVlNGM1QVo2Zzk0YzVIbjNZOEpSMTR0NHotVGxwNjd3LTc5OUt6cG5mbWk1UkQ4SWZBNFVEdzVuUE9xbnN3RWtMOFpDc2xRaUkxbmZSYWxwVVNDMWtjUnhtSm1qZ1Bmd3BXdURFNFlGZ2tzMWhWd3dJdUZ1SU9y?oc=5",
+   "title": "Pacific Northwest renter fears a noisy generator could advertise their supplies during an outage",
+   "outlet": "The Cool Down",
+   "published_at": "2026-12-12T01:10:00Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTk9OTm4zWU43eHJlbTFWYkJTUlNueUFIaS1iRF9vOFBXamltNkUxMW1QXzdycmVmd29rZGlmMXp5QS12UFJKX2J3VHItSFhLTjl1RnRMbVBHejhCczVOcVAyR29ld29FWm1BYkEwblZ2MHh4R3lLcDNIS3JyLVlxWDh2ZFFqUDJ6WllGRTYtOXRoUHlkWTB1Zk10VTlScHhRbmtRbXBOUGJqMGw3THJiSQ?oc=5",
    "title": "Exclusive | Tech Outage Disrupts Affordable Care Act Sign-Ups in Nine States",
    "outlet": "WSJ",
@@ -31,6 +351,26 @@
    "cause_evidence": null
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUlllajl4a2N2NTlqTU95b3JIanJoTTBSQ3NIbzdqQ3ZNZzA2VzZpRHM3eEVSNzZxY0o0TVJlN2tjVjRLS2JSR2tzc2pzNmktRkpoaDNFaHB4VXJyMDRuaG5VQW5ST1JSdWVvd2FxYlktTXg5bFY1TG9hUEJjcE9sdlpZNzJmbUFJZUdzZVJUTHNCMEk?oc=5",
+   "title": "Amid Accounting Outage, Illinois Works to Protect Payroll",
+   "outlet": "GovTech",
+   "published_at": "2026-12-11T22:50:47Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbFduYzlsU3FZTERNN2J5S2hoVGdkTE4wOXFaYm1RbHdtT0NPY3dvdmpEVHJxbWZFNWZTLXVFTVZfZ0x1aWROay1BSjlVWXhIX0pwOVhvMDBLamxJX3pDR0licWJfWjJYZ2NIRkxTclNZZ01FMC11dWdndTVkYlhFTDEtZklHTXdVZmxhenVYMkNmUQ?oc=5",
+   "title": "IT Outage Persists at Texas Agency After \u2018Cyber Incident\u2019",
+   "outlet": "GovTech",
+   "published_at": "2026-12-11T22:44:18Z",
+   "entity": "Government",
+   "category": "government",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ2RmU0FCTlJzM1A0dFBrV2NBOHMzUnlJbWRoRzhvY3dMcXdVQjVQZWk1TGtnNDVGRUdaYTBqcmNBT2pGWUhjZjd0UENFUXVzUjRBWjBIbHNqVkhoUV9rU0d4Wi1hNFAtSWVicG91MlNHa2tPck9NeU9uVkFBdFlqQUtuS2g1QnppQzlhLUVqTG1TbXc?oc=5",
    "title": "UC Health MyChart outage disrupts access to medical records, pharmacy services",
    "outlet": "WLWT",
@@ -57,6 +397,16 @@
    "published_at": "2026-12-11T22:04:00Z",
    "entity": "Other",
    "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4d3JjSXRiYlExd3hhY3hWQTRaVjRQTnJISlkyaFhzeWo4MnNGam9QVkRvRERCdHlQVjJNQTdWbmlyMWREWDlsXzFiZHl0WkM4MXNIamxJckJHVFo0VmZPNF9tMVJJTEliMXdTT1FqMFhjYm1lcWxoMXF3cnNQdw?oc=5",
+   "title": "Global Microsoft outage affects campus technology",
+   "outlet": "The Exponent",
+   "published_at": "2026-12-11T20:52:30Z",
+   "entity": "Microsoft",
+   "category": "saas",
    "cause": "unknown",
    "cause_evidence": null
   },
@@ -111,6 +461,16 @@
    "cause_evidence": null
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZlcwYnBNNGtaYmVFX3Y1V0FnQlJTdmtTOXNiV1U0VkxVc25saFFrS193QUNCVjZQb1ZOV0NuUGl4dGk1bjJjZjBfZjF0YVFLbWNfd3prdGxfTlowTi1sendNMzBoYlVzbXZQV19XWXNKQjlVZU5LUGY3MVF1dFBHWUR3REdLX0xLRGZsLWJjcDIzd1QtZ0NDeEVTellhSHJrYkxyLUttS3BvNC1yMXY1TkwyU1FReFJxaXR6ai1uMll0RDRvWUVNYnRoVktPMjZtbjFONk8yeVhLQmRuQWNaa0FHM1p1eDRhMUdwSS1rUW5YbFV5ZHhRcE4yYzgyZnBSR3dxRWxCUS16Q1lM?oc=5",
+   "title": "Major 401(K) Outage Forces American Express, McCormick to Issue Warnings as Principal Financial Systems Remain Down for 10th Day",
+   "outlet": "Barchart.com",
+   "published_at": "2026-12-11T19:37:03Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYThJSEJjWHp5V3NFZ25Na3haS21kR05WaWxpdk80X25qY2M2NE43VjE1MlNWNGI2bVlMRkxiMFNjcEhzRlFVUC16Z1kySVV6UE9vWXNxTzJwYUZKbzYyWkNiTkx2Q3FLXzhXMWRIMFJ2LUZsMC1sMHJnV0VaWTk4eTJnSnNidHBiMDY3ZmVCSTROcVdkcHpEdEoxYXc0aEhwUUduRnhSemhtaGVaT0l3TXF1ZmRhUQ?oc=5",
    "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
    "outlet": "BleepingComputer",
@@ -135,6 +495,16 @@
    "title": "Principal Financial Group outage: Is your retirement money safe?",
    "outlet": "Yahoo Finance",
    "published_at": "2026-12-11T19:21:27Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNXNIZUQwRmZlM1ZfeHZuVmdIbHJWVHRybkhreERIcGVicmllTUtOeTBUT1VoLWJDaGVoX0p6SzloVU9nVzhNdGZiTjhaZ0ZrdGZuY3Q2Z2hQc2pqMjBlRWxuRlpkTGdiMFFtT1BFUWNoSGRxdkZxeW82MWZ5SGRiZjRqOGl5SVpoNzc3dDNxaXJ5WHRlRXJJUFZB?oc=5",
+   "title": "CGI cyber incident knocks state payroll systems offline in several states",
+   "outlet": "MLQ.ai",
+   "published_at": "2026-12-11T19:12:32Z",
    "entity": "Other",
    "category": "other",
    "cause": "unknown",
@@ -261,6 +631,16 @@
    "cause_evidence": "...Widespread vendor outage delays payments in Illinois, Michigan, and..."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS1NLcXlQenAwblYzNU1oQ3FIa3hnaWYzZ1VJV2lWZ1FPVnFnSHl1cC1sQUhOSmo4SlJic01VQS1YZUk0QzdsVjVvLUdwN25SWm11UFZoVHFWdVVYQlgxRXFDcmphZ21aakhPZGdRWGMxWWFRSElKQUlUb18wM0ZVcUgyaw?oc=5",
+   "title": "Principal Sued Over 401(k) Outage as Lockout Enters Second Week",
+   "outlet": "Men's Journal",
+   "published_at": "2026-12-11T15:12:13Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUDV4RTNkbHF6blYtVHBLOVFtSEd4NkhZdFgxbC11Z0p1djh1V3c2WGRBMUtfQngyOFktZ0J1aTRtTkd5MDZWYlZIVGJfY2V3V19wZXpXeEloOVpyZUgwVU9tSkZLQjIwU3Z3ZV9qb1NtNnBMLU5LUXZJQW5EQWI0MVV1amx6LXVXUGRqRHBUTHlGSWRjWV9mbWRaUVNlUERvbDNzRHE4Y1ZtQQ?oc=5",
    "title": "MTN outage was caused by a technical malfunction, not a cyberattack \u2013 Sam George",
    "outlet": "MyJoyOnline",
@@ -287,6 +667,26 @@
    "published_at": "2026-12-11T13:55:56Z",
    "entity": "Other",
    "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56TkV5S1lHQjBqYjRQTU5WYW5JNlB5SUp0eV9KdUY4N2tPTTJPYWxadmpQYzI5c0w4TXBRMkJwUkxNQXc0V09xbUh1NF9YY3dTcnFtemtFNEFWZldTcFZ1aVd6TlBKN3YwX2dRVnkyOGRYZ1FYM1lR?oc=5",
+   "title": "Principal Financial Outage Disrupts Retirement Plan Access at Several Companies",
+   "outlet": "Insurance Journal",
+   "published_at": "2026-12-11T13:31:38Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNUTFQOGg0VHBQSmVvd3h3YXB4UmQ0ZEw0ak1GMjZ2NkQtRU93cjdiRTA4X1JuZ2IzdGdPdHdFRmRtWnFSOW1jb0ZaTk9uZHh2eGJwM3FzcjlPUXBDenQ4aDdBYk16Rnl3bnJ4NnI2Qk1jc3FsOGprOHdjZjhMb0ViQmstRy1XaGstcEJVcUxjRGoxZ2hUektITkJ2ZFlxUlN0NkJ6d0tWVmJOTWRjS0dMaUFicDU1V2NZUFZMVENiRlRqdDZZTGJMaGJWOWFvdEVlWFUwbWx1bU9XT2NZQnVtWVhkUm8yY3MxNjJlR0ZOWkVobW5YTDNPX2dldmw2UUdVMUNUcV9nYldWUGJsNU4zM1dGdk9iUGhVVThRN0dtZGJSNUMzT1BhTHVkOWtfbTJqWVU0YzMzTmVLNktaYVNNVlgzamdYVE1Fb0ww0gHQAkFVX3lxTE5FNldkX3lLeEgyMmtDWERHRXo0cm5FN2pwRV9mRHJtUUh4a0tvV2FEZlh1dXowMW91WDhiU3BNdDg5VUpybkV1aGlDQzM0TXpHRWxvTUpGd0IwblMzVXRBMEFaUG5wcUZoZnMtTzFGb2tOSGhyNmVPbE9ZVDFlTXBGWEpSYVRPdWFqdF9hT1doRF80RS1WV3JXRHF6Y1dOT2pvNklRbmE1SXd2bVo5Nk1LS05ZUXZJRzZqVDAxQXpBTmFnajZLNkhGS2o5WkthczJCQ1dhRFBmZ0Zid000ck9lX3lYWFZENFZtcElaU0ZhdUFzX1FTRFhBaTNuOER2dDhsNG43WkNsNHAxd0tyTEJROUY2M0o2dW5iTzhXb1A4Y2xyMXU1ODlicWFic2Z5SkxSV2FZbC1xajlocl9tVDVDZ1dINjBKSVFmal9NQVMwNg?oc=5",
+   "title": "Salary Finance Outage Today: Is Salary Finance Down in the UK? Users Report Loan Application, Account Login, Payment, Savings and Online Banking Issues | Check Latest Downdetector Status",
+   "outlet": "The Sunday Guardian",
+   "published_at": "2026-12-11T13:07:40Z",
+   "entity": "Banks",
+   "category": "bank",
    "cause": "unknown",
    "cause_evidence": null
   },
@@ -331,6 +731,26 @@
    "cause_evidence": null
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPakU3Uy12NDNOU2FMNDhnYlhiMG1uZmVlYUlhWVA3YkVPbGNmUFRyQTA1bUlSNHZKNHRBdV83RURPcWFMVzdLWFREYWFvRlB1VUdNbnRoMi1ieDJUWS1sMUdndDdTTFlILUFfUi1YNElTQngwMW1JTlJ6WTR1WUdPbEJ5RFBMOUNyNVJkeFI0YWpiVkRWOExCV2hmWXM?oc=5",
+   "title": "Amadeus outage cancels 116 JAL flights and disrupts travel in Japan",
+   "outlet": "https://www.thetraveler.org/",
+   "published_at": "2026-12-11T10:30:41Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPZ0xPcXZ3SmJMR1lTTFp2UG12ODFVcVdMM3NIdTdjNk8xemIwTjhoVzdhdldDUHRfZ0piUXU3YUhIdGdIdTZ1WERuaTR4bk5jUE1kVFdqb1dqMDJ2ZV9KcjVFVVhfQkpxREo3R05vUUVJY1c5LU41Y2JQWXFLeGlsTVRSWGluOVJKMmNJRVZBWDlaMTB1MFptSGJUMWRORUF1NnlYUng1TWYwM1NCckY4QUZLdC1XY0JQajhHUkc4ckxvMzR1QlZtV1h5amtheE9UaUwxd1BLZzQ4dF9pbFlsN1NuSU5jUnBZczYyUFhxejkyaG9GMzJIUUFKQUk0b2RJRnJZWGYxNlN1eEMtbXNQZzBDOG5mTEdDRjRWcUVEUmRTOExHd0FjbkRVYzFrUjVYUVM0V1lWNjJ4d0pYc3ZSZTJpSS0zaUHSAccCQVVfeXFMT2dMT3F2d0piTEdZU0xadlBtdjgxVXFXTDNzSHU3YzZPMXpiME44aFc3YXZXQ1B0X2dKYlF1N2FISHRnSHU2dVhEbmk0eG5OY1BNZFRXam9XajAydmVfSnI1RVVYX0JKcURKN0dOb1FFSWNXOS1ONWNiUFlxS3hpbE1UUlhpbjlSSjJjSUVWQVg5WjEwdTBabUhiVDFkTkVBdTZ5WFJ4NU1mMDNTQnJGOEFGS3QtV2NCUGo4R1JHOHJMbzM0dUJWbVdYeWprYXhPVGlMMXdQS2c0OHRfaWxZbDdTbklOY1JwWXM2MlBYcXo5MmhvRjMySFFBSkFJNG9kSUZyWVhmMTZTdXhDLW1zUGcwQzhuZkxHQ0Y0VnFFRFJkUzhMR3dBY25EVWMxa1I1WFFTNFdZVjYyeHdKWHN2UmUyaUktM2lB?oc=5",
+   "title": "Barclays Outage Today: Is Barclays Down in the UK? Users Report Online Banking, Mobile App Login, Account Access and Payment Transaction Issues | Check Latest Downdetector Status",
+   "outlet": "The Sunday Guardian",
+   "published_at": "2026-12-11T09:55:46Z",
+   "entity": "Banks",
+   "category": "bank",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY1J4eXJfX2hMX1VDd0VxMjZJYXlWNkE3aWo4aTAwbnFsamFHSzROS3I3ektnUV9kMEtPbXdUa2Q4ai15MkNORDN4cGp2ZnVWdDdUd18tRFVoT2xHTThPczUxTW1rQmtQMGhZZFFPeXZRX3REXy1aaXBsVkFGWDk2VFhwRnlNMEhReC1FTzFoVDlnQXNCZVB6bUJFT184ZTN6N0hoWkZpelQ?oc=5",
    "title": "Microsoft suffered the biggest outage across Middle East and Africa this year",
    "outlet": "htxt.africa",
@@ -345,6 +765,16 @@
    "title": "Puget Sound\u2019s \u2018air traffic control\u2019 for ships suffered repeat outages, prompting safety concerns",
    "outlet": "KING5.com",
    "published_at": "2026-12-11T06:47:00Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbDBJYnpxVE5DTExKVGRoa3N3aVByTkZ1QlFxQUo3NVFieUJvT3JpWmNQYzBiUWFnWmlINVdGREMyTm1YbEluc2FwQWsxUENCTDJkb1A1WVcyUlo5XzdESW41aE9fbjI3S01LV3ZiUl9lUkZ6SzJkclhuN2pMVEZibnh3VV9BU01FQ3RvaE5pNzJiNmhsTzB4eDk4U3FkUHpkU19PTVpfR3pTWEZW?oc=5",
+   "title": "Officeworks, Big W and Harvey Norman photo services down as Fujifilm investigates",
+   "outlet": "SBS",
+   "published_at": "2026-12-11T06:30:26Z",
    "entity": "Other",
    "category": "other",
    "cause": "unknown",
@@ -367,6 +797,16 @@
    "published_at": "2026-12-11T05:43:58Z",
    "entity": "Microsoft",
    "category": "saas",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNNUJuTDloMEtWOGxrT1FVRno3TUxOTmNLdjVqaUNPQ0REQkc5UkNRNDZpVEZUbkRUR0Vfc0U3UVMza3RtbUVteERZRngtRXlsZ29GMWtIMXZUaW1YQlRfOXFhZFE1ZDZuN3VjLXdxVHFWZE43Uy0tNC1OeEJud19EQmtyVDJCZHNCREdud054QnJfS1ViRXJJUzRGOG5GWk5NOEllcWtFejBxU3JWVzRLU040ei1ZZUFwYXpuRUd1MG5KLXhKdEVWSG9OcHZIeFNoR0NIT0pwdEtHdEJNdUJ0LWQ1ZjdlX29zYzlTZ2EtNlUwV3dMemFHWG1TLVN5NXRWWmoxetIBigJBVV95cUxOSHYtWF9nSkgxZmpoUlFoelVFVmlHYUd2aFhXSEtZM2VWTmE1LTZBUnZTQkZzTjRPVGMxaHpkSU5ZMWFYN1BsRGt5aFJPZjBHcnFJOXpGcnZ1VnFmQTc3Q0FhMzduMTFWT2tUWG1mZUt4Ym5uazBaX2hTX0NmX2U2eXRaWlJfblluUlBIb2dVZ0pMWnBxQV9ERkhwVXJBcnlvWjMzaXp2cmxIamxlVmJsdzZUUUZLS1lYc0J0UFpTY3BCeVhzOGcwRlFpenV5WkxuX0ZSQTdjU2lOVzFXeEJ1ZWprMG1UTVVJVW9GRHVzWEpYVG1KUThEVVZNR2RDSzFxNG1xR3FNZWhrdw?oc=5",
+   "title": "ExamSoft outage fixed? Here\u2019s what students need to know as online exam portal service disruption hampers",
+   "outlet": "The Economic Times",
+   "published_at": "2026-12-11T05:08:14Z",
+   "entity": "Other",
+   "category": "other",
    "cause": "unknown",
    "cause_evidence": null
   },
@@ -441,6 +881,16 @@
    "cause_evidence": "...Iowa Payroll Processing Resumes After Vendor Outage, With Completion Expected Dec. 11..."
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVDRWTHVaeUJzNWhzQnNlMHpUNnhOVXdaZ3BBQmZqaVpSZDdNb29YTzBYM09GZjJkRGZWVERZMFpQa0NDT3pCeERFSHhBWWlZdlBYMkxhRlZpY1RuVmIwT2xkbW1QQTdOZHBpbzdkZjAybEJTbTRHRFAyU21iU0d4b3ViSEtyTHoza0FqNnJyQTJfSTY3S1VhRTU4c2RIM1g3d3dzU2I1enB3cE1PendvTFZuS1dxMFppVXc?oc=5",
+   "title": "AARP down: Some services taken offline after AI security concerns",
+   "outlet": "Fast Company",
+   "published_at": "2026-12-11T00:12:45Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVWdvU01zZ1F0dW1RTVhBUWI5NWRwMTQ2QUhFLUZwUDVreXNxbGQzT1pPN2Utc2loRXphOXpkNHFrTmp3V0hZWmhCMlgyR1JseWZYMjBlcGs1Z2hkc2l2aUNWa2xLQzJNS0U5UDBRSk10RU1iMkpiWG5TTVdYYXJ0anBnZFpMdmNiWFVrT2c3d2t6SE8xVEpXVnRXc3lBZFpoanZQMEtRU3FSNjV2QjNJc0czTWQ?oc=5",
    "title": "Maine accounting system taken offline after cybersecurity incident, impacting payments",
    "outlet": "WGME",
@@ -495,6 +945,16 @@
    "title": "How CISOs can build resilience against communications outages",
    "outlet": "TechTarget",
    "published_at": "2026-12-10T23:19:14Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HX0V0TnpCRV82X0JYb2tPMUROYVRhTjhydnFPbTFtMmp2WkRRSGVVbmVIcG0zZjVGYVc5d01SYm5YbVJtbkJFN3dEYWhwTWxKUm5yZktadlJIZlNSLVVZaTdR?oc=5",
+   "title": "Grok (Web) Outage by...?",
+   "outlet": "Decrypt",
+   "published_at": "2026-12-10T23:19:00Z",
    "entity": "Other",
    "category": "other",
    "cause": "unknown",
@@ -559,6 +1019,16 @@
    "category": "other",
    "cause": "third-party",
    "cause_evidence": "...CORE.NV outage continues after vendor takes systems offline amid suspicious activity..."
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONnJwbjRHWWxKNWJfTGprLXI0UFNlSGQ2TUU0WnJjZWdDbndmOVJaek5TY0psaVhsTm9rV2R0eHFoeGlqQTVBNlNPNXlSRnB6Vlpkb2d0WlA5Mi1pVmRBWm9VQU1DUldNOHJNWExURF9lQlVaZnEwVGp4cS11Z1VScjROYUw4MjBSMDg4OXpPc2drandFMnRNYWQtV0pIY0F4ZnY2VS15YXdIZmtlOXVPUUtBT3dFa0pVQjNmbGM1UHZhMXlqX2VVLQ?oc=5",
+   "title": "Officials confirm Arizona payroll outage part of cyberattack wave",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "published_at": "2026-12-10T22:14:44Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
   },
   {
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWjhFd3BtM1lqa3pVWnV6eGJPbUNMRUdkdl95djY4Y3IxZ1Joa1lkeVBHZl9Gall4UHpLdjRfZkdkZ19jcm9IMjQ5Q1RCMXN6WDFoV3U5c0hPSTU5Y18xN1NXQU41UEEtNUZpVjFUWWdSQkJrQlctdGRQMFFlQzc5Qk1WRjRnWWttUU5tSGlrbTJEendfUzRoT3pTcm5ZUmJUMWQxLXRLSEY?oc=5",
@@ -841,6 +1311,16 @@
    "cause_evidence": null
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90ek13eFRDOGMzYWdhUnNWbUVUbm9aejBreVRQeXBMY2hzWDZHOFJMSG1QN0JJTzJmcFYxTUk1Rzc3YlNjckpyaUZFTzRCdUhTbC1GMjJwRmZ3RUJDYnBMX0E4QnRURFA1dEFwR0Z2M1dOSEk?oc=5",
+   "title": "From JPMorgan to Nestle: Tracking Cyberattacks and Outages",
+   "outlet": "Claims Journal",
+   "published_at": "2026-12-10T14:55:42Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNWnYtZEtGbUVUZWxIUjlmQS1FMmFXdS1NMnlWc3JtNlZ2UXdUZ0tFUzJtbmFROU1iUUhDUk0zUE1LOW5iTXVJUEYtT3V5emJPdGRYNGMtaXdXNjlNNElpa1RVMk9sUFJodTJ2azA5Y0hVbW00ZHM4ZWpiNHJOQzJzMEYwZFF1QTBKMEtBeDFLd05zWDVpdE1wc3BWNFBwallzYUNoSmhERkd1UEZMNkZTOGtEVUFodGNoQmNPVmd5VmRYU0Q2WnVDRWw2MmY4bHdjdTNkeFc1OFN1SmpYOFJBbGkzTWhJRVVBM0hFVEYxTWRIejA1b0JudzQzeEl2aHhkUlItaGZB?oc=5",
    "title": "Switches from Microsoft 365 to Google hit nearly 2.5 times a typical weekday on the final day of the Exchange Online outage",
    "outlet": "USA Today",
@@ -1005,6 +1485,16 @@
    "title": "Amadeus Outage: 116 Japan Airlines Flights Cancelled in One Day",
    "outlet": "MiGFlug",
    "published_at": "2026-12-10T11:05:58Z",
+   "entity": "Airlines",
+   "category": "transport",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOE1YQnduWDJhT0sySmJCTTh0Y29SM1EwR3BteXdHV3gzTzRhakFyYzVPVGRLUy1ncGVOS2F1T3lmWW4wdmMzTGVEQzUyUGVHSDhMMlRfekhjWVlxcEZYaWlOeGhWVTBQYUxTNGgwMUVuZF80YlVVYWpVX1JGdW9lOWdtVF9vc0dlR3g0T1YzY3VXaVBJeDNDdW9BUUJxUEVjZWV4clp4YjdTRTlaS2IwczRSb0h5dw?oc=5",
+   "title": "Amadeus Outage: 116 Japan Airlines Flights Cancelled in One Day",
+   "outlet": "MiGFlug",
+   "published_at": "2026-12-10T11:02:19Z",
    "entity": "Airlines",
    "category": "transport",
    "cause": "unknown",
@@ -1185,6 +1675,16 @@
    "title": "Microsoft Outlook Restored After Temporary Outage Affecting Email Delivery and Service Availability",
    "outlet": "KarloBag.eu",
    "published_at": "2026-12-10T06:33:28Z",
+   "entity": "Microsoft",
+   "category": "saas",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNSWRZdmlGN0xDLWpLb0t6YnpERjd2STFpZm5xb2JtYWRMWFJOdmU5QXRRaVJ4Q193TGFLZ2l6bDV6WmMwd2hPckk5N3ZRbDJocm9seUdFZ2dhX05lc1Bkb1BrRzN5YkN4T1pPN01tRUdxU3A4RzFHY3pDajNBYU1pQ3lKWXFFUUNJR1dCRUQ2azBvREVyNVJkenFyYmhaMGJSV0JIUmlfc3FlYW1yUFRINnYxWGVFUmdDQWxDX083NFR4ekdRMWJpV3J0UWtxUVZVQ1FsTWwycl9xZFhKNjZOYWtLRkRoWk1HeHJ1Z19lSG9TRlNWNE9pcU11eEZtU0p2a3pLRktmdmFBNEtRV284NHhzZXI1OFNOaFB5MElBSzF0V2F2SF91SUo1WGVNY05WMWkxcU96ak5BSS03eWNCNnZwRWdnM2VTSEM3dlBYeVZSLVVMa1JMLVBB0gHaAkFVX3lxTE1JZFl2aUY3TEMtaktvS3piekRGN3ZJMWlmbnFvYm1hZExYUk52ZTlBdFFpUnhDX3dMYUtnaXpsNXpaYzB3aE9ySTk3dlFsMmhyb2x5R0VnZ2FfTmVzUGRvUGtHM3liQ3hPWk83TW1FR3FTcDhHMUdjekNqM0FhTWlDeUpZcUVRQ0lHV0JFRDZrMG9ERXI1UmR6cXJiaFowYlJXQkhSaV9zcWVhbXJQVEg2djFYZUVSZ0NBbENfTzc0VHh6R1ExYmlXcnRRa3FRVlVDUWxNbDJyX3FkWEo2Nk5ha0tGRGhaTUd4cnVnX2VIb1NGU1Y0T2lxTXV4Rm1TSnZrektGS2Z2YUE0S1FXbzg0eHNlcjU4U05oUHkwSUFLMXRXYXZIX3VJSjVYZU1jTlYxaTFxT3pqTkFJLTd5Y0I2dnBFZ2czZVNIQzd2UFh5VlItVUxrUkwtUEE?oc=5",
+   "title": "Microsoft Outlook Outage Today: Is Outlook Down Today? Users Report Email Errors, Service Restoration, Delivery Problems, Website & App Issues After November\u2019s 7.4 Million Report | Check Latest Status",
+   "outlet": "The Sunday Guardian",
+   "published_at": "2026-12-10T06:24:43Z",
    "entity": "Microsoft",
    "category": "saas",
    "cause": "unknown",
@@ -1931,6 +2431,16 @@
    "cause_evidence": null
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMllnaDl5TDZoRktxTVFhTjNQNno5YTNVRG00am5tZGt0WlpkcV9FTk9MeHY0dmdFWWpwZ1NEX3pQTkhHcnpwVW9qYlpjbVpKRW5kSXRVeFNKUEs1dzUwdklCYnptWng5QlBzMFFXWEJfMEczQmVoMHFJQjRQTURFT1ZUZi1pS0FqM00xSHFRUm9Jb2huVEtYQzhERl9DOUpPT1VJ?oc=5",
+   "title": "No Service? These Are 2026's Biggest Tech Outages. How Many Hit You?",
+   "outlet": "PCMag UK",
+   "published_at": "2026-12-09T15:56:29Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNkdMRnBoU3ZBcTMxV2g0c25hWlNBNW1YSmR3RnZoRWRQVUpzV0FoSGs1VUFiSkQxNHVEVlJ0cUNoc0pWUkx2UGhqVWg3YnFJNzdjOUw1Y09ZeXdTR241cEZtcG1taTI2aUc5Z1ZUQmlQRlFNVnRGVjFzX1kyc1pzMDBldDlsc1EwNlRDY0pYRS1ZeEtnV1I1aDY5RDdOLUxadDA5bmo3WXJBanZYOExOdnRZMlZCcTZaUjFrVdIBwgFBVV95cUxQaWc3WVNUUDNZcVJNd05MTUpsMWUyLW43TjZPMFc0enlacjlfbDdFejVTd3pjMEYzTGdVZ3JUTFVqNGU1N1ZHS19MN2ljUkI4U1B6X2FqdEZqOThHbGFxVllTWm5LcDBzdHA1Nm9mQkFoY2dXZ3JwU0Q0TEV0UHlsMGgwMm9pbmJ2RGhrWVB0LWpqUWcwU1NSUnZRM2JnLTJ3TUlEamZTbXZPYlVDV0p4eS1kSjhIWEJLRm5fT3NvUEViQQ?oc=5",
    "title": "Nigerian banks face customer communication issues amid Microsoft outage",
    "outlet": "Business News Nigeria",
@@ -2271,6 +2781,16 @@
    "cause_evidence": null
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9LVW9yRFFmRkd2RVZ5UXJFWlhWWWpJUVhwME5uR0lPb0JCTzhCWVdWRzNQQ3QwM2RwUmx0alpUdldmU25HYlVkQ1dSRE9SVDQ0d1FkcGI1a0tnQzNXMTlCelVPMnJwT1JJeV9ndE45ZkM1R1BESmRWZnhn?oc=5",
+   "title": "Downdetector's Biggest Outages of 2026: Microsoft Tops the List",
+   "outlet": "ShiftDelete.Net",
+   "published_at": "2026-12-09T12:14:56Z",
+   "entity": "Microsoft",
+   "category": "saas",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSXI4djNTQ29YejNrYmZRZXBFTG9wblp4Qk1iRjFvRVctaEV3M2drZmNVNnB4cXdXbEstRFVWUjlNbkV4SDB3QVpNZkRRTVgwVjI1cm91R2VCUHEtczNucFBkV2pURXpEaXVVd05TMGo4VFhwUENGdWsxdE5PUnFqaDJPT09SeGctNy1XRTk2OHl3WFFEb2Q5ekVzQ1dzSjhxcnVicmxXa0FBNnM?oc=5",
    "title": "Japan Airport System Outage Cancels More Than 110 Flights, Disrupts 14,000 Passengers",
    "outlet": "TVC News",
@@ -2471,6 +2991,16 @@
    "cause_evidence": null
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdzRiSmpnU0lMamw1VHhuMVdOZGVqOW5pUC1VUXFRYnRpTkd0QzFVWE9OcW5wa1cwano4WWp6UTI4UERzcFl4Q2xvYkhWTWxNWnBwQlJSZkltVDdMQUFva2M3aHV6SlJjVGRPMGNjWFVwajdLc3VMQWl2bXp0cVkteWtkbHN1TGNKMzZZTDAwajEydGZsdmlTb2tRS0NOeXpvc2xWMVBOYTBOdWJU?oc=5",
+   "title": "Cloudflare Confirms Normal Operations Following Reports of Service Disruptions",
+   "outlet": "Yahoo Finance",
+   "published_at": "2026-12-09T11:02:28Z",
+   "entity": "Cloudflare",
+   "category": "cdn-network",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOelpUSERQUWZ3NE5nTDduanRLdTRLSlpDM0RmU1dtcG9femVZMmNacHBRNWtSdWg3ejhoTEdyY2c5QVhZY3dtR2hKOVNQaVRqSlVqc3VlZDNNYl9YNkFoMzJxeUQxdU9yYVpoYU85OU52N184Y05icXJ0bjZQbDJOVkRHN1RVeHExU3lCalhKNWg0VEM3Y01hNi1lczNPT3BOUENYWEtrUGZSOEZ0dWI4bm0zWmpRS0NaVWNuVTZQZFkwSm9TX3VEMmtmUTcyc2ItckpqemFpbHo4V0UtQS1Yd2J1NElvdUtFeDAyQTg5WDNCcmxpMU5lR0pCVk5ocGl6UF8xUzJEbE5EeXZGOFRyWEtlbHB3Z9IBmwJBVV95cUxNNEZTSkVKQjNUcGNzeEtBX010Z1V4Q2tPR0wxTTNkbTZoek52V1JlZlpuYldtNnFXMlg3NjA3WTlfaG5yc0FuYTZPeFhaRlZENmFkQnNORVRGN0ZMVkVzNS1jV1k0T0pRWjhRYmJVSi13amZmTE5rZ0lnX1BFc2g3Tk9UaU9kLVV2SV91c1VRa0JYVjZnMEtSUEd5c05FTi1XWVRseTd0MUtaUUU2TThVU09NRVhaTGxPNERYZVE5cHlOVUxzREZQb1hFNHVIRW5oMWw3MzhESWxzRHctQjBvU0hIZHhuMDRxMExMbGhBZ2MzemlfQ1FpbzJFUUpFaU9IY2dkNUpHR3UzRWpYVVBaSS1FWGJDUFVvalY0?oc=5",
    "title": "Amadeus software outage disrupts Japan flights; 116 flights reportedly cancelled and over 14,000 passenger",
    "outlet": "The Economic Times",
@@ -2647,6 +3177,16 @@
    "published_at": "2026-12-09T10:05:49Z",
    "entity": "Other",
    "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQnZ5akd1bWtDUzk4VEZjbllSc1JERWFOOVN1TGktNnVoNlNVeWtRSGsyZGItbTVoN19zVmxYakpkMHdEV1poZHNJOFMtMFVKblNYSWlkNFB6QS12N2YwazVuUS1hUDhodjJXbnRJbWwzZE9yWmM1eHhYU3pPSlVEQzJmcEsydC0waXhxYy1jMDhZX0R4SlMwRHA2cjlFLV80MC1WZmd0VGx0YVU0X0w0YXFMRmRRV29uSjhRVtIBwgFBVV95cUxQaWVCYUJibWk5VFhwRjRtVVRWMHhvT1RJdHhIS0tkTW5vdlpLNF9uZkdDY0J1RWVTTkEwVC1TXzFBTGJYazVEUl9WYkRUNXhhRGM2WHR1Y3plczhVZ3VITUM0RzJUU05SWjREUFZPeXZUN29nSkhONnVzMW9DNTJ6Nkd1VGVybklYTERVLXJ2MEpsNXZIQk8tUW5Ib09PLUZ2OEF2TlNYdlJqOEZOM1JXT1N5b3k0SUFmY3NHMEt5R2NWQQ?oc=5",
+   "title": "Japan Airport Outage: 84 Flights Cancelled, Over 9,000 Passengers Affected",
+   "outlet": "News18",
+   "published_at": "2026-12-09T10:04:00Z",
+   "entity": "Airlines",
+   "category": "transport",
    "cause": "unknown",
    "cause_evidence": null
   },
@@ -2881,6 +3421,16 @@
    "cause_evidence": null
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPZEVtWTFQSzZjZXpNbHBoeUJFSnRncTFNYnNweklFVDlwckVEX0RnTlpRUFM3RmJUMU5iNUxYM1dlR3l1bFNheXZBVzNuTndtZHNzZFQ2by1UMkljWEk2TXoxYWVOeHM1dkpkREV4QUVzVFh4NDJndV9Nc1VZQktqc0hHaWpxYXJtUWJFWGltaWlYVE1jWldyaGpwOHpnQ05zUkRXUG84aGM4TzI2SnRNTi1GS3kxZFc5QmJKX1d2ajZVUTlfdjN0emd5NU9qR0xPQVotcUxyUkFUcGVYMy1BSEVMVEFrYktvZVFWTEVSR2g3V1NBLVN4NHNhUDJhdXViam5HeTFrUzE1OVRJZ3FOWEQzSU8xQ25iZDEzVHA5QWVEZEpaeGtPUm1NMm40aXg4OG40UVJjQkltUdIBugJBVV95cUxPZEVtWTFQSzZjZXpNbHBoeUJFSnRncTFNYnNweklFVDlwckVEX0RnTlpRUFM3RmJUMU5iNUxYM1dlR3l1bFNheXZBVzNuTndtZHNzZFQ2by1UMkljWEk2TXoxYWVOeHM1dkpkREV4QUVzVFh4NDJndV9Nc1VZQktqc0hHaWpxYXJtUWJFWGltaWlYVE1jWldyaGpwOHpnQ05zUkRXUG84aGM4TzI2SnRNTi1GS3kxZFc5QmJKX1d2ajZVUTlfdjN0emd5NU9qR0xPQVotcUxyUkFUcGVYMy1BSEVMVEFrYktvZVFWTEVSR2g3V1NBLVN4NHNhUDJhdXViam5HeTFrUzE1OVRJZ3FOWEQzSU8xQ25iZDEzVHA5QWVEZEpaeGtPUm1NMm40aXg4OG40UVJjQkltUQ?oc=5",
+   "title": "National Lottery Outage Today: Is National Lottery down in UK? Users Report App, Login, Website and Withdrawal Issues; Check Affected Services & Latest Downdetector Updates",
+   "outlet": "The Sunday Guardian",
+   "published_at": "2026-12-09T07:32:16Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjFuSEJSTzV3Z0dkaHNqYUgxX0RsdVNXZE9nV2EyQ080LTczeG1PNXNuRy13Um9INWZiRGF3QUdHUVM1WF9SSXBGUVFzaGJFLTFGb0h2VWd5dC1DSDNzUmhLbzN5SS1uQ2FOdDk1RTdIME00dEpIOER0UlFTd1hRS0JFNGl2WFhZd0NQdW42YzRfUzZVdmRJdXIyaUd4eFdaZXlhbQ?oc=5",
    "title": "NAB internet banking access being restored after customers locked out of online accounts",
    "outlet": "inkl",
@@ -2912,6 +3462,16 @@
   },
   {
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQ012bm5sLWxfemE2NDRNcWtqYnlIcURYdDE1REhwT1lXeEFMN0Jnc2t3a2pPdnZBb2FnWjVuSzZTMTNHY1BXMkpaOHF0VGlIZmJLM09rTVNIQjh3a0MxY0hDLW8zZ1JyWFF4RFZBN0ZFM1ctZkc4SUMweHJ5a1VvNlBoalhGTFdJNlJBSmJsU2ZHX1M5eEFvMHB5anBvcmVEakYtMGF0bkpxWHBSVURyNlVrelhJeW1hcjc4U3VZSGcyWVdZVUFBM2ZpNGVseHEtRWNEaDBZR3hkY0FoN0lHQkdvcVNueU3SAecBQVVfeXFMTUNNdm5ubC1sX3phNjQ0TXFramJ5SHFEWHQxNURIcE9ZV3hBTDdCZ3Nrd2tqT3Z2QW9hZ1o1bks2UzEzR2NQVzJKWjhxdFRpSGZiSzNPa01TSEI4d2tDMWNIQy1vM2dSclhReERWQTdGRTNXLWZHOElDMHhyeWtVbzZQaGpYRkxXSTZSQUpibFNmR19TOXhBbzBweWpwb3JlRGpGLTBhdG5KcVhwUlVEcjZVa3pYSXltYXI3OFN1WUhnMllXWVVBQTNmaTRlbHhxLUVjRGgwWUd4ZGNBaDdJR0JHb3FTbnlN?oc=5",
+   "title": "Cloudflare Outage: Apple Users Face Trouble Worldwide- App Store, Apple Music And Apple TV Services Disrupt",
+   "outlet": "News18",
+   "published_at": "2026-12-09T07:18:30Z",
+   "entity": "Cloudflare",
+   "category": "cdn-network",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYU0tWEdrMk1HNldwX0tiejdMOGlCRUpSVHJZaExsdzZnWDVwRnpKU3NuYjhWYkFvRElqcDMyS0RzUW0wRHE5azNkWHkxUExfS2RMYTZUbENxT2h5ekJkUjlSZ1Nob21Dd2pBMzIzY0hvY2dueGhoR1VyMkhfYUROeDBmRE1fRzBOb3dfNjF3NEY5cDFQTVk1TVI1aDBvZ2RvSmtZRkMta0QxM1ZRUU1RRFNodmVyV01Kd185RjJ4Y043UGJkLTdHaFJMbW9zMzNJTnlGNXpSalpkQTVTRFY4eXNR0gHnAUFVX3lxTE1DTXZubmwtbF96YTY0NE1xa2pieUhxRFh0MTVESHBPWVd4QUw3Qmdza3drak92dkFvYWdaNW5LNlMxM0djUFcySlo4cXRUaUhmYkszT2tNU0hCOHdrQzFjSEMtbzNnUnJYUXhEVkE3RkUzVy1mRzhJQzB4cnlrVW82UGhqWEZMV0k2UkFKYmxTZkdfUzl4QW8wcHlqcG9yZURqRi0wYXRuSnFYcFJVRHI2VWt6WEl5bWFyNzhTdVlIZzJZV1lVQUEzZmk0ZWx4cS1FY0RoMFlHeGRjQWg3SUdCR29xU255TQ?oc=5",
    "title": "Cloudflare Outage: Apple Users Face Trouble Worldwide- App Store, Apple Music And Apple TV Services Disrupt",
    "outlet": "News18",
    "published_at": "2026-12-09T07:18:30Z",
@@ -3252,6 +3812,16 @@
   },
   {
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPM29wN1NsNGtBQng5VzNHQjU2WVJLODkyeFhwZHRURHZaaHFvd3oxOXVDdWJ4aTN3WmtCVmNsYXFnVnFMVlpvMzdPNWkyQlRJWjJwWlBob0pWaTd4NENoSGc3Nl9SMGZoQkRHdTlBWXVCYWlVZDJYOXF4RFVkTkQzU1NwdXhPVjRQQVRUenA4OWNxdV80TXVGWThPa3N0LTZwRDJaOGhSY3JNR2tKU2pDM1dnVUhmTnZ4UlhSY29GalpLampKYWdrTHo0QklkMlFqZVJ5bi1tbWZfTHFhbVY1NmNpdXBOSng1QU50cjI2eTNXaEVZMEdHQ1lsVjBvUm1DOTlTemVn0gGLAkFVX3lxTE9mYnFhZ2MtWWpXUWhlb0IxRHlzbWF6blNwRU9LSklzLV8zemZfMmhzUmplalktcktKU0pIZnUxM1I3VlhhUlFIV1k2SlJVZEZVWlNuLUVZT20xdlp5dmt5dHlVQVR5a2E4TksxWVBERklCRGZYMkFHSzZEa3JTR0RVb2tPcVVOaDdoaHd3NzluaTU1VlN2NGhUeDNsNHRZWW9oZGc1SVRxb3cxUDdSUkZQb3VOZHV6cjFFM3RYUVNCUkdwSlQxdlljcUxsWGxIQ0Z2SHZSb25iQi1oNnJicVlBb1BUbXRHeUY3b3o2V1lyVEhhS250ekl0ZmM1YVFPY0RNcE1QRzR2Ni1xNA?oc=5",
+   "title": "Apple services face major outage as App store, Apple music and other services go down",
+   "outlet": "India.com",
+   "published_at": "2026-12-09T04:26:44Z",
+   "entity": "Apple",
+   "category": "consumer-app",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZmJxYWdjLVlqV1FoZW9CMUR5c21hem5TcEVPS0pJcy1fM3pmXzJoc1JqZWpZLXJLSlNKSGZ1MTNSN1ZYYVJRSFdZNkpSVWRGVVpTbi1FWU9tMXZaeXZreXR5VUFUeWthOE5LMVlQREZJQkRmWDJBR0s2RGtyU0dEVW9rT3FVTmg3aGh3dzc5bmk1NVZTdjRoVHgzbDR0WVlvaGRnNUlUcW93MVA3UlJGUG91TmR1enIxRTN0WFFTQlJHcEpUMXZZY3FMbFhsSENGdkh2Um9uYkItaDZyYnFZQW9QVG10R3lGN296NldZclRIYUtudHpJdGZjNWFRT2NETXBNUEc0djYtcTTSAYsCQVVfeXFMT2ZicWFnYy1ZaldRaGVvQjFEeXNtYXpuU3BFT0tKSXMtXzN6Zl8yaHNSamVqWS1yS0pTSkhmdTEzUjdWWGFSUUhXWTZKUlVkRlVaU24tRVlPbTF2Wnl2a3l0eVVBVHlrYThOSzFZUERGSUJEZlgyQUdLNkRrclNHRFVva09xVU5oN2hod3c3OW5pNTVWU3Y0aFR4M2w0dFlZb2hkZzVJVHFvdzFQN1JSRlBvdU5kdXpyMUUzdFhRU0JSR3BKVDF2WWNxTGxYbEhDRnZIdlJvbmJCLWg2cmJxWUFvUFRtdEd5RjdvejZXWXJUSGFLbnR6SXRmYzVhUU9jRE1wTVBHNHY2LXE0?oc=5",
    "title": "Apple services face major outage as App store, Apple music and other services go down",
    "outlet": "India.com",
    "published_at": "2026-12-09T04:26:44Z",
@@ -3665,6 +4235,26 @@
    "title": "Principal Financial Group systems still down days later",
    "outlet": "Yahoo Finance",
    "published_at": "2026-12-08T22:34:25Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZVRyUzcyVWZlLUU2VUdFQXp0VUpRbWZNYlFHbW85Q1lEaURQRUFqdzR2V0NubjRmNmU3WjV4cVVnVTU2Z2xrRTZtODNEUlZlWUZZZEo2V21aSGpyT0pNVGdIMmJ3TUlwOF9XT3BwdDlIemEzMWZaNTZzcXlLSHY1dlpUaEFLd29jTllaZEZSSDBwcmxTcDluWWFhcFpHLXRyNzFDZlE3Qks3TmxhWkY1QWVPQTVkclpjb3RHQQ?oc=5",
+   "title": "Bell, Telus service being restored after cellular outage in Ontario and Manitoba",
+   "outlet": "CTV News",
+   "published_at": "2026-12-08T22:33:43Z",
+   "entity": "Other",
+   "category": "other",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU0ZGOTFzODFFQjJTTk9hamZiMmlpanhmdWNFMTVlWHhfWkJybUlUWWsyb1hfRGNQYTBhMWhfSmlKUk0wdzk0ZnN3Tk1Ha0JOako3bllKWm5QbEU3WDVSRV9VTjdQdE5Wb2ZyZFRHSnRhSVhMMVlxZXRiOG5zRjRzUXlNTFh4VUpRN1dHLVRQQ2c5OXExajVwaGZaVmNCRjlFNWZYd1oycEFfNE4wY2tOTDh2VlNtcU9iNDZjZXJ3LTlpWnRlT2Q4eTFxTG5ac2xZN3c?oc=5",
+   "title": "Bell begins restoring wireless service after customers in Ontario, Manitoba hit by outage",
+   "outlet": "Radio-Canada",
+   "published_at": "2026-12-08T22:25:19Z",
    "entity": "Other",
    "category": "other",
    "cause": "unknown",
@@ -4951,6 +5541,16 @@
    "cause_evidence": null
   },
   {
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUUJ4UXJ5YXg1V3hsSEZsQXJUU0ExZU9EYmZENkxSS3I4Wlk2eXphbE80cjN1b1ktMmdtT3YtYmJzMjFSaUZETHZWRUR5OTFkWmNid1FCcWJSc1pJaFAzZ05rWHowZzB5Q1BuRENlYUNkVmEzdzNzeGxBR3AyNzhzRVdGeHpvSTBkSkhRaWl3YkNLbHIyN2NDTmw0V3RQOURDV280MDVsbG9yMXhndVo2VnJZSHRWNHZlNW85MjdWUGhDRXhCcjlJTUtsbnU3YXM?oc=5",
+   "title": "Microsoft outage shows perils of relying on overseas businesses, says Yorkshire expert",
+   "outlet": "Yorkshire Post",
+   "published_at": "2026-12-07T06:00:00Z",
+   "entity": "Microsoft",
+   "category": "saas",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUZWY1M2REgtRTUzWE16VWRoUkxoWmpiTmFocGpwMGtfaFZjbmJrbU4tYnBHckNfZ2VVNG0tQkx3LXY2eTV1V3hVbEhQRzdmUVNQUEcyZGJ4N295Tzh3aXd5QUZfUTNUY20yajdyYzFjTmRHa2dxb0JHejAyTmEtY1FCS3J2a1lUa04xRmdUdUJpTjV1SlZfU3VhdVg2cDRrbWx4SDkyaEZxMWoxSHZDMXd4VGdyZ9IBuwFBVV95cUxOb01CclVvdTlYdjJ2TGVLYU5uODA1YXpsb09BRHphVWxBZlRTYXRGS1dIekVRTTB0NUdxRmRuWmVKLThidkotM3hua1NyejBmU0IyT1pJWlVxcmZHYkUtODRrSEZwZHFQN0JOLVdHYk9WX2FkMk5rYW1GdGVaRVpBR0lDN0REQWhidmpKUkFEVlhBYVdsY0JBcGJPdEg3VnNYZGIzN0Q4aXNHc2JLTUNMa0I3SjVzNUx2T2tF?oc=5",
    "title": "Standard Chartered Banking Outage: Internet Banking Down for Over 24 Hours",
    "outlet": "The Hans India",
@@ -5097,6 +5697,16 @@
    "published_at": "2026-12-07T03:19:01Z",
    "entity": "Banks",
    "category": "bank",
+   "cause": "unknown",
+   "cause_evidence": null
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZnhsMF9nSVNlbF9GdHRuOF9fRUlQeUItdERVT1U1ZDFCeVA1LWxPNGpPQTE3VGpjaEtFUVRCNFpDWTZVR2RIdWI1UFhnbmxEMUprYndPRFVKSDFfODd3NmhkTEpOWjJMTkdfUFJENGthM2xSTm1vYks1eDNoRFhhVHVBMDlmTk5VTWZGdEcwVnpicldrbFJsT3QwUU5EODVuN0JnRVUtMGc?oc=5",
+   "title": "Greece takes tax portal offline following cyberattack on government systems",
+   "outlet": "SC Media",
+   "published_at": "2026-12-07T03:02:18Z",
+   "entity": "Government",
+   "category": "government",
    "cause": "unknown",
    "cause_evidence": null
   },
@@ -37985,22 +38595,91 @@
   {
    "entity": "Other",
    "category": "other",
-   "date": "2026-12-12",
-   "articles": 1,
-   "outlets": 1,
-   "headline": "Exclusive | Tech Outage Disrupts Affordable Care Act Sign-Ups in Nine States",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTk9OTm4zWU43eHJlbTFWYkJTUlNueUFIaS1iRF9vOFBXamltNkUxMW1QXzdycmVmd29rZGlmMXp5QS12UFJKX2J3VHItSFhLTjl1RnRMbVBHejhCczVOcVAyR29ld29FWm1BYkEwblZ2MHh4R3lLcDNIS3JyLVlxWDh2ZFFqUDJ6WllGRTYtOXRoUHlkWTB1Zk10VTlScHhRbmtRbXBOUGJqMGw3THJiSQ?oc=5",
+   "date": "2026-12-13",
+   "articles": 3,
+   "outlets": 3,
+   "headline": "From JPMorgan to LG: Tracking cyberattacks and outages",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVdUbUVKd0x1LVo2T2hpM2hhVlZRSVNxNURBNXBkSm1rcmpRN3lzbE5rdU0tQnh1Zkp5cW16NW9UaVpnemQwZm5aY1ZfbEVBRkVuREZHZnVOQm9rMzNXS2oxVy02eXlXdURsTHo1aE5hNTdvSWdoS1BNZUgxZ2hPUm1OYTFzQ01tZDU2Q29EUHJQbWQ4UGJhREpPei1nNHRpelE?oc=5",
    "cause": "unknown",
    "cause_basis": null,
    "cause_evidence": null,
+   "key": "news:Other:2026-12-13"
+  },
+  {
+   "entity": "Microsoft",
+   "category": "saas",
+   "date": "2026-12-13",
+   "articles": 1,
+   "outlets": 1,
+   "headline": "Is the HotSchedules outage part of the Microsoft flaw fallout? Why apps are going offline this week",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM05VeXdWVzBqSlo1MVlvUmtSQ1FWSlB0YUtlckNYU1FvYURwV3dqMmNxb3U4bnk4VmgzVHhuRF80SkpZN2cwOWMzYjdNZk1GMGxCR3ZkMnV2dmJJWFlmRHEtQlljRmZJeVZNcFItYWJSaXc1LWxLd0N6VXhhb3hSbDBULWRDb3pfS0xfbE1TdHZtQXRyMTFDdW1IdnlQNWhVQ2wwVG1YNEdPc3BnM0ZPU0YtZlVqOFZfZ0hrLTJR?oc=5",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "key": "news:Microsoft:2026-12-13"
+  },
+  {
+   "entity": "Other",
+   "category": "other",
+   "date": "2026-12-12",
+   "articles": 14,
+   "outlets": 13,
+   "headline": "Marketplace Outage",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSdzAwZENPM3gzMFBRcF9rVFJ4M1dYby1QNHM3WHo3WWVuMWZxWFdoWThRNjh1WUVpa2pZQXd0VUlGWGtIT1VEY2dkVVI5bGN4Z2NuaUllTks2a0o1NUpTTjI2eC1kUS05QmRaNTVGVHN0V05MZVFz?oc=5",
+   "ev": {
+    "hardware-datacenter": "...azon cloud suffers outage after \u2018objects\u2019 hit UAE data centre...",
+    "third-party": "...large companies shut out from 401(k) access amid provider outage..."
+   },
+   "cause": "hardware-datacenter",
+   "cause_basis": "press",
+   "cause_evidence": "...azon cloud suffers outage after \u2018objects\u2019 hit UAE data centre...",
    "key": "news:Other:2026-12-12"
+  },
+  {
+   "entity": "Banks",
+   "category": "bank",
+   "date": "2026-12-12",
+   "articles": 8,
+   "outlets": 7,
+   "headline": "Still locked out of CommBank online banking after the outage? How to re-register your device",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZzl3dFdRZS01YWFwemNBUzVzWmFmMzBiZFFzTGtWWHdKS0x0TTdTRTJMOFV4cHZlb1UxMm1KQVJBc2picU5DdzdzbmRBVXhhb01URzFUYS1kRHRLLXp4b1hES2FZRm9tNkwzcEJpYlZGRXZBQVVvcGdyQlNYSlpvMjhTeEZ0N2R3bXhiYU9femVIOWlKNW1MN0ktbV93MUVHZnZkMUJCcw?oc=5",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "key": "news:Banks:2026-12-12"
+  },
+  {
+   "entity": "Microsoft",
+   "category": "saas",
+   "date": "2026-12-12",
+   "articles": 6,
+   "outlets": 6,
+   "headline": "What caused the HotSchedules outage? No cause given, but it follows days of emergency Microsoft patching",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQklBc0JFcGdfSW5qeWJpamxpWllhSEtqSmdlQWRYVjhXRmxVajB3bG9HbW04QTBPV1BZSkdaRnJuNkNDV24zdmtEc3pVN2gyMndMS19URERJUUFZai0ybzRndzZTREtRTTV5TlNnU1JSMmtIc1RoRXNRTzVuVTlmb1cteHo5UkxhV3ZudzZsZXh2bUhJQWdrakE0QnU3VjJ2dUxLQlpzV0l3N1QzVmFJVkdmQ3A?oc=5",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "key": "news:Microsoft:2026-12-12"
+  },
+  {
+   "entity": "Airlines",
+   "category": "transport",
+   "date": "2026-12-12",
+   "articles": 1,
+   "outlets": 1,
+   "headline": "DGCA puts airlines on alert over IT outages, seeks backup plans to prevent flight disruptions",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYUwxWVNsQ0ZNX1RtSE9HZzVQQ0dvLWhubjhxSHEtRkl4UkV6djJuTDBrQXpJbGg4QVpiMGxHZTY5NDNPNThtaTJIQ2JMRkNhUS0wdW5jQ3VXdWpLbnZSZ1VEOVI0MzRlVWJ1ZVJ0bHE3OVRrb2hoTmxKanhGTURIX09tOEJlc0Mwc3h0T2NLN2JEQ0l0N1N4UUtHUUl2YVVMMUxkQ0kzbndMTnd3VWh5cW1VVXcyUXcyNUh0RWdOeVplbEVNWjJUdDR0ZHZ6d9IB0gFBVV95cUxQLXhnQjgtdjcxeFpaY3lBWW83blBuOFlQRFIzQTNLU2gzZUF6ZXJoczA4dElSbTRnUllqRmVOVUM5b1hLMHhuS2FUMXl0VUl1RjJPYlp3dGFxUTlvS2h1eUNRcUNSb29ZbWhKVy1XSlNUMVgxNDJ1UTBWbTR1LXBDMWREeHZVbXQ1V1VELWtPcXBJUFFJbnA4alMtM2pnZmEzQzI3b05CLWRRQ3pNSm1ZaGRQby1DNkNETzBIOVdzUVE1NnZreWRxMzJ4bDUzV0FWRnc?oc=5",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "key": "news:Airlines:2026-12-12"
   },
   {
    "entity": "Other",
    "category": "other",
    "date": "2026-12-11",
-   "articles": 39,
-   "outlets": 35,
+   "articles": 48,
+   "outlets": 43,
    "headline": "Logitech Harmony cloud service outage disrupts global device connectivity",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQmo1YUxNZ281aVd4T3psRnF3ZGxrR2tiVlo2djJ3WEk1UnNLU1R5cGwzN19Sb0tCZThyZTNIUGp0aS1pSDRrUkFpZzI2NVlKV2gtclNmZkc0STJ4RE9CeTZqYVZVQkZnTHNIbTB4SE1TUEZzRUdkbXZFUmtIc211X0IteUV5cFg0Z1hhZURiVXpIUXVVNm52TC1LMUhQU19IMHR2WGt3?oc=5",
    "ev": {
@@ -38017,10 +38696,10 @@
    "entity": "Microsoft",
    "category": "saas",
    "date": "2026-12-11",
-   "articles": 3,
-   "outlets": 3,
-   "headline": "Microsoft suffered the biggest outage across Middle East and Africa this year",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY1J4eXJfX2hMX1VDd0VxMjZJYXlWNkE3aWo4aTAwbnFsamFHSzROS3I3ektnUV9kMEtPbXdUa2Q4ai15MkNORDN4cGp2ZnVWdDdUd18tRFVoT2xHTThPczUxTW1rQmtQMGhZZFFPeXZRX3REXy1aaXBsVkFGWDk2VFhwRnlNMEhReC1FTzFoVDlnQXNCZVB6bUJFT184ZTN6N0hoWkZpelQ?oc=5",
+   "articles": 4,
+   "outlets": 4,
+   "headline": "Global Microsoft outage affects campus technology",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4d3JjSXRiYlExd3hhY3hWQTRaVjRQTnJISlkyaFhzeWo4MnNGam9QVkRvRERCdHlQVjJNQTdWbmlyMWREWDlsXzFiZHl0WkM4MXNIamxJckJHVFo0VmZPNF9tMVJJTEliMXdTT1FqMFhjYm1lcWxoMXF3cnNQdw?oc=5",
    "cause": "unknown",
    "cause_basis": null,
    "cause_evidence": null,
@@ -38030,8 +38709,8 @@
    "entity": "Banks",
    "category": "bank",
    "date": "2026-12-11",
-   "articles": 2,
-   "outlets": 2,
+   "articles": 4,
+   "outlets": 3,
    "headline": "Senior News Line: Amid bank outages and scam calls, extra cash, caution make comeback",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVWRtSWFObW9uVjVvLVBOaEdRbFZpaXJyaEE0TUtucnZaVlEyUmxlT3M1d1lkYkI5bGJvVENsVmlhRXJzWC1GRndOZmFVejVYTXc5VGprRnA2V01LQnVrM2FCQ0NjWGhlVml4WFp0SGZNNVNUYTlubDZSSldtZFFmcEN5Ylc4VUowV0xwMEljbjdQdW01dkFpbFg2WjFKajQ2R0NpYlV3NGdFeXVhWHluaUphTk5RZ0ZfZTVGUEVSRnVtVjFTU3V0SF9UNFl4UQ?oc=5",
    "cause": "unknown",
@@ -38043,10 +38722,10 @@
    "entity": "Government",
    "category": "government",
    "date": "2026-12-11",
-   "articles": 1,
-   "outlets": 1,
-   "headline": "Cyber Command Hack: NBC Says Pentagon Took Software Offline After Vendor Reported Code Tampering",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNd1lLdl84RlI0ZGhQYXRFcDc2SnVVSG1PLWotQ2hWX3pkc09DZmZUblFqUUVzWVpIVzZGbHpRWm1fOVNvSjItQ0tpcUU0WDVMMHpCTUQwWDliMm9LbmpmdEZRaF9EMVNJRlcxQ1pyZUNmVFRjT19aOGVVRzNpVmpHRjAzMkNuSWtvSGpDREthdldRYTFGZlRwSGZCMGNFRWZ6UW51WTB0cVloYzBLOVh6VVZ6WXJqX2dqUmwwdzJFN19uMjhwRkFhRWc2VngwSGhUVHFFbjIwdnc4RUJNRDEyeXlrVGM?oc=5",
+   "articles": 2,
+   "outlets": 2,
+   "headline": "IT Outage Persists at Texas Agency After \u2018Cyber Incident\u2019",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbFduYzlsU3FZTERNN2J5S2hoVGdkTE4wOXFaYm1RbHdtT0NPY3dvdmpEVHJxbWZFNWZTLXVFTVZfZ0x1aWROay1BSjlVWXhIX0pwOVhvMDBLamxJX3pDR0licWJfWjJYZ2NIRkxTclNZZ01FMC11dWdndTVkYlhFTDEtZklHTXdVZmxhenVYMkNmUQ?oc=5",
    "ev": {
     "third-party": "...ck: NBC Says Pentagon Took Software Offline After Vendor Reported Code Tampering..."
    },
@@ -38059,8 +38738,8 @@
    "entity": "Other",
    "category": "other",
    "date": "2026-12-10",
-   "articles": 67,
-   "outlets": 52,
+   "articles": 70,
+   "outlets": 54,
    "headline": "Principal faces potential class-action lawsuit over system outage",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDVIbWFVdGlndUl4VWtVaTY0UHJudnJfZWZYRkNhUTViYVNTcGRsU1llYV9QRGJtYm1ueU13YlE3ZlhtVkJob2pYSHN5azJmQllpbEJxS3FIcm9xdEFheDJ1VjJQRVJoNDQ4Y0tOc0VxMXpuRi05ZjVIZ3YyVW85Y2lYTlA3X282RnctSG11LTZjRTRjWC04ZjAyNkVfUkg1WXBjQk50ajZBTGEwZkE?oc=5",
    "ev": {
@@ -38076,7 +38755,7 @@
    "entity": "Microsoft",
    "category": "saas",
    "date": "2026-12-10",
-   "articles": 14,
+   "articles": 15,
    "outlets": 14,
    "headline": "Microsoft Outlook Outage Cripples Email for 365 Users",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcDR4QUVsZDlqbU1VdDE5LWl6MndMTEhla2Z0Q1FNblM0X3p0VE95dGZKT0s0VHRNNTNKZVVNSlltc05hOEQyZDBsazdiejd3YjU5TFVKMUdHcEIxbk1qdlhaREUxeS12SzFIV2dlMU43Q2lzM2dlbXVKRW9rX3AxYnA1NXoyZnJYYWcxVzlVOA?oc=5",
@@ -38089,7 +38768,7 @@
    "entity": "Airlines",
    "category": "transport",
    "date": "2026-12-10",
-   "articles": 4,
+   "articles": 5,
    "outlets": 4,
    "headline": "Experts question FAA ground stop narrative as more details emerge",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTVpxZUdjWTdkd3VDeDFaSzVWM2FKVzBOYXJkTXpqcTBwS1oxTUNHWjJkUTh3X0Rrck5RVEhYdnN4bmpkXzVWWTQ1WFZmOURQVDNpNHZtZnlPUGd5MUpaR1lmendOUDdmVmsxZm5McUl0TWRjdkRUa3FkR2NHenRBWEdqcm43dV9uMUQ3YjNMeEpHbVllcmY4WVBxY3FrRFpRS1hGRnpiTjM?oc=5",
@@ -38167,8 +38846,8 @@
    "entity": "Other",
    "category": "other",
    "date": "2026-12-09",
-   "articles": 95,
-   "outlets": 74,
+   "articles": 97,
+   "outlets": 75,
    "headline": "Nationwide outage disrupts paychecks for nearly 40,000 Arizona state employees",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ2FiUFp5XzJHVFpFZlpxWHpOYldleV95VVhmVVFTbjlrcU1WS3MwSnhuZFpHUXNTY2g1bjRCX0xLNTg3ZjZhUjgxUFZqQnp2M1QyTUpOeG84allIdzBlUkJGLW8yN3VrX1ppaXdYSjc2MXBRcHZtQnhKMVRnZFBRUEgzXzJTczFmNkxnRU5NWW9CcF9XMnJRQ0xmS3hxaURDeU50cUNENWg3TDjSAbABQVVfeXFMTTNPaEl3OFN5VVlGVWRKWTNIa25mMWlGNVpmQVFXclNTSjgwV2Fub0xBT0pCakJoTGtjQ0d3ZUJJS1RZMjdvX0tFeHd1QUxRMkxFNVQzN2hQdEQzR2tOek1aOU5UeHJXeEx4bU1sV184ZEZnRGt1TFg4djVJQnlqRUx0YVNGMGZpRXlyalZwMEYyRlZxMEdJcnE4TkxqMTlVVTJVRkpuSHBUVy1pUXBZcFQ?oc=5",
    "ev": {
@@ -38183,11 +38862,27 @@
    "key": "news:Other:2026-12-09"
   },
   {
+   "entity": "Cloudflare",
+   "category": "cdn-network",
+   "date": "2026-12-09",
+   "articles": 33,
+   "outlets": 29,
+   "headline": "How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHRaSXpXaDFPWW5SYmltZWdMV0JweTBLU1Zkd01NNjlBYXl0bE5qLVRBR1pxSTZUeTFJZGs0U0Q3aFMyV3AwaGxya2FOSmZzN09nVmM1TTNPVW5USFFwTWRIVml1dUlLWXZCbm5obUFlVUJWSXItc2RmM3FRc0U1bDhqX05SVDB2RjdISnhEdFdCQUdTVlgyQVFvRjZMa19VUTJTSw?oc=5",
+   "ev": {
+    "capacity-overload": "...mors It Was Hacked by AI Agents as Outage Reports Surge in US..."
+   },
+   "cause": "capacity-overload",
+   "cause_basis": "press",
+   "cause_evidence": "...mors It Was Hacked by AI Agents as Outage Reports Surge in US...",
+   "key": "news:Cloudflare:2026-12-09"
+  },
+  {
    "entity": "Airlines",
    "category": "transport",
    "date": "2026-12-09",
-   "articles": 32,
-   "outlets": 25,
+   "articles": 33,
+   "outlets": 26,
    "headline": "FAA ground stop in November caused by telecom routers plus a dash of AI",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQTNJRzZoX29oRExsYUp6bmtRMVVLOG1vV2ExdVhkSzQyRGgxdXlCLXlEQ3VraWIwX1dpbUx2Z1lzRDFYUGUySElLNDMxczl5QWlKbVBueTVpTzZyWlhkd2FvOXpBM2FySVVPWDhVNGQyRndNTjA4VWJxNHo1QlA1azdXcm9GXzEtSjQyM0tyYVVBazB0bzRrUWJncU5oS00yblRB?oc=5",
    "cause": "unknown",
@@ -38199,7 +38894,7 @@
    "entity": "Apple",
    "category": "consumer-app",
    "date": "2026-12-09",
-   "articles": 32,
+   "articles": 33,
    "outlets": 30,
    "headline": "Worldwide outage disrupts App Store, Apple Music, and Apple TV for over five hours",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPal95WHpxdWdiV2ItUGZUNEV6OE05WUIzSHVPRlp3b2ZDemdlT284amRpbmwxUUpxSTQ1dEN0Nlp0S1I2RVlBNW1FS1hhWXA3b0gyTU1uUE1hcFVRd1NmbUp6YXJlYnZFdEpFYzkyb1JKZUczOUlsd1hXWDgzNHhNMGVOOVhpSHBtR1lDR1pzQmxadTAzbXlGemhSd2tkM1J1NncwRnNEel9OTHl4NHRqS1hmbHMtZFNU0gG-AUFVX3lxTE9KekhPd3ZCcnNaQzcxWHhQVHFzZzlxMXY5LVVYSzlEemZjRWR1RlFaMEFyOU5IWXJoY1VQdWhkeWhJQmxScEJCdWlrSk1JRDNFMVh6dkljZkg2ODJteUl4THRwVThOYXhXaGc3WXdGa1BQMFZRVGxhQjRVaGFLcEpHaDVaSDVsQW01WGF0ZG9GRHBlTEMwVm9zOWRycDJaV1ZEdmZuelkyZV8xR2F0dm9UYlN5UG1LanRIRGNMUVE?oc=5",
@@ -38207,22 +38902,6 @@
    "cause_basis": null,
    "cause_evidence": null,
    "key": "news:Apple:2026-12-09"
-  },
-  {
-   "entity": "Cloudflare",
-   "category": "cdn-network",
-   "date": "2026-12-09",
-   "articles": 31,
-   "outlets": 29,
-   "headline": "How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHRaSXpXaDFPWW5SYmltZWdMV0JweTBLU1Zkd01NNjlBYXl0bE5qLVRBR1pxSTZUeTFJZGs0U0Q3aFMyV3AwaGxya2FOSmZzN09nVmM1TTNPVW5USFFwTWRIVml1dUlLWXZCbm5obUFlVUJWSXItc2RmM3FRc0U1bDhqX05SVDB2RjdISnhEdFdCQUdTVlgyQVFvRjZMa19VUTJTSw?oc=5",
-   "ev": {
-    "capacity-overload": "...mors It Was Hacked by AI Agents as Outage Reports Surge in US..."
-   },
-   "cause": "capacity-overload",
-   "cause_basis": "press",
-   "cause_evidence": "...mors It Was Hacked by AI Agents as Outage Reports Surge in US...",
-   "key": "news:Cloudflare:2026-12-09"
   },
   {
    "entity": "Banks",
@@ -38241,8 +38920,8 @@
    "entity": "Microsoft",
    "category": "saas",
    "date": "2026-12-09",
-   "articles": 14,
-   "outlets": 13,
+   "articles": 15,
+   "outlets": 14,
    "headline": "Microsoft\u2019s November Outage Tops Ookla\u2019s 2026 Rankings",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcHlBT3R1M201Um5DbUxqUDR0WjlsLTJkMk5QdVJ2cGRTa19DWmQzdWJoU3ZFbDcwLVpaYzBkejFfOVRObTI5VDZXbXUxN0d1R2liemhNQ3NrU0w5bWR2dlBNWnJDcDVuUC1TU2h1b1JVR0R0Yk5adl8yMWdLdGFOdmRqTjIxaW15ZW1UcHktWHJDZFhsVXlSZGpvZ1_SAZwBQVVfeXFMTXB5QU90dTNtNVJuQ21MalA0dFo5bC0yZDJOUHVSdnBkU2tfQ1pkM3ViaFN2RWw3MC1aWmMwZHoxXzlUTm0yOVQ2V211MTdHdUdpYnpoTUNza1NMOW1kdnZQTVpyQ3A1blAtU1NodW9SVUdEdGJOWnZfMjFnS3RhTnZkak4yMWlteWVtVHB5LVhyQ2RYbFV5UmRqb2df?oc=5",
    "cause": "unknown",
@@ -38267,7 +38946,7 @@
    "entity": "Other",
    "category": "other",
    "date": "2026-12-08",
-   "articles": 57,
+   "articles": 59,
    "outlets": 45,
    "headline": "Allstate CEO Says November Tech Outage Was Done Intentionally, Report Says",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSUdtMllObC1hQzI4NFpTS1FkSjFvVmxPbVpaanMzTERFMnU4MG1VckZwTzJXY290a1JYMnVoMUpQOGttX180d3l2TWw2SzRwM2dpRnNXWDdjWnRxa09BbEYzYTVNdWc0dWtyY2FqX1FfZGVsaTdQVmh3bmZiQ0I2TFhnd3czZ0dDN0E?oc=5",
@@ -38400,8 +39079,8 @@
    "entity": "Microsoft",
    "category": "saas",
    "date": "2026-12-07",
-   "articles": 8,
-   "outlets": 8,
+   "articles": 9,
+   "outlets": 9,
    "headline": "Vertech urges manual backups after Microsoft outage",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ0pwTTh3VGU0bGRDVlVMaERrYVNaWFhucHlMTmtrYVBmNFpoN01YR25zdGktQWx0WUNIeE9GMkFNZnhsZ0x6a2d3QWcwUHAzQmdzMXhVVXE0eWwwZHRlZnBqdExmckRCLTNTUGk0UnRXN0V5WUJrVGlJYUNiU0Z5NVZIN2JxZw?oc=5",
    "ev": {
@@ -38437,6 +39116,19 @@
    "cause_basis": null,
    "cause_evidence": null,
    "key": "news:Airlines:2026-12-07"
+  },
+  {
+   "entity": "Government",
+   "category": "government",
+   "date": "2026-12-07",
+   "articles": 1,
+   "outlets": 1,
+   "headline": "Greece takes tax portal offline following cyberattack on government systems",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZnhsMF9nSVNlbF9GdHRuOF9fRUlQeUItdERVT1U1ZDFCeVA1LWxPNGpPQTE3VGpjaEtFUVRCNFpDWTZVR2RIdWI1UFhnbmxEMUprYndPRFVKSDFfODd3NmhkTEpOWjJMTkdfUFJENGthM2xSTm1vYks1eDNoRFhhVHVBMDlmTk5VTWZGdEcwVnpicldrbFJsT3QwUU5EODVuN0JnRVUtMGc?oc=5",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "key": "news:Government:2026-12-07"
   },
   {
    "entity": "Banks",

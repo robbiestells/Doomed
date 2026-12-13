@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T22:22:41Z",
+ "generated_at": "2026-12-13T03:19:23Z",
  "count": 306,
  "events": [
   {
@@ -125,7 +125,7 @@
    "title": "How 458 Cloudflare outage reports became part of a Bitcoin cryptography panic",
    "first_reported": "2026-12-09",
    "last_reported": "2026-12-10",
-   "articles": 16,
+   "articles": 17,
    "evidence_pages": 0,
    "outlets": 13,
    "cause": "capacity-overload",
@@ -139,7 +139,7 @@
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxON0Frb3pDaDdiZ09TVnJrNVBCQ2htNVNDTzdBVkIwQ3dTMUdNVmFEQ2lTY3VVUmpJUkl1WlBOdE13djczSEx1YV9lSFNnZTRpNnNCWUp0V01WTFRad3hrSHU5cWR2VzJoQlVnUkFKUWRucUZaMzhBTEd4TVVJUnNydVlmUldWU0luSVRKd1d4ZDZoekJlRzN3Wk1TcmRFZjEwbWgtZHBDQQ?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUVpxblFWZDJSUTFNWm1BaHhMYldjOUN3aElIT2FEcDdUMHRuQTg4WWREbXFpdzZEUC1KNms1Y0g5dEhyc0syZlFKbnhieDFkZDVCbUROV1BNZzVoam0wZnlwcmJ4MEJmZkNrTnhJUWMzNjlyNndTVDBTOFlheXhIVVBES0JnWVVsUm9EbQ?oc=5",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxORE04WUFUYmg5d2NSRHZYZmhURkpoVUxUVDRBYkhLRGVnRXBSNGREQlUtTzB0ME9SWHRGYVZmWDNyY2ZUZmhSQ2dfWS1NblNINjRWa19FQW1UdDRqU1lYem5ZX0g0cHRISnY1OVVLUm1KVHdLaFcyTGNMeTdiSFhSZGtnaDNkLWc?oc=5",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1ZBU1UxS1VDWkN1T2R0bGxKZmRsclJoMWJhaWhoS254aXVjV19LM2pFZ2NoMHRHYU95UV9EWWlNLTF6a1RrYkJ2X09NTk9NY21RMTVERHJ0NFh5Yk9JbWtoakFxSFNPdDNwN0V5STJZVzFZY2JwemhKMFhTS1FPQ3dabEdCbmhpZlhRY2ZVRk5xSGc3LUtkVG5QaEw0Nl80ZnE4eHZTQXY0cThlNnc?oc=5"
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdzRiSmpnU0lMamw1VHhuMVdOZGVqOW5pUC1VUXFRYnRpTkd0QzFVWE9OcW5wa1cwano4WWp6UTI4UERzcFl4Q2xvYkhWTWxNWnBwQlJSZkltVDdMQUFva2M3aHV6SlJjVGRPMGNjWFVwajdLc3VMQWl2bXp0cVkteWtkbHN1TGNKMzZZTDAwajEydGZsdmlTb2tRS0NOeXpvc2xWMVBOYTBOdWJU?oc=5"
    ],
    "service": "Cloudflare",
    "kind": "news",
@@ -211,10 +211,10 @@
    "key": "news:Apple:2026-12-08",
    "brand": "Apple",
    "category": "consumer-app",
-   "title": "Apple recovering from major outage as Cloudflare suffers brief system failure",
+   "title": "Apple Music, Apple TV and App Store down? Apple outage hits multiple services",
    "first_reported": "2026-12-08",
    "last_reported": "2026-12-10",
-   "articles": 46,
+   "articles": 48,
    "evidence_pages": 6,
    "outlets": 43,
    "cause": "unknown",
@@ -2148,7 +2148,7 @@
     "manual",
     "news"
    ],
-   "articles": 584,
+   "articles": 594,
    "first_reported": "2026-11-12",
    "last_reported": "2026-11-14",
    "other_industry": true,
