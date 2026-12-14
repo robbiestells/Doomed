@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T02:40:01Z",
+ "generated_at": "2026-12-14T17:35:48Z",
  "count": 307,
  "events": [
   {
@@ -10,14 +10,24 @@
    "kind": "feed",
    "title": "[Medium] Issues with Box for Office",
    "severity": "major",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-13T17:49:29Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-14T04:50:45Z",
+   "duration_min": 661,
    "components": [
     "Microsoft Office Integration"
    ],
    "updates": [
+    {
+     "at": "2026-12-14T04:50:45Z",
+     "status": "resolved",
+     "body": "After further monitoring, this incident is now considered resolved. The Box for Microsoft Office desktop integration has been restored to full functionality. If you continue to experience any issues, please contact Box Support at https://support.box.com."
+    },
+    {
+     "at": "2026-12-14T04:21:48Z",
+     "status": "monitoring",
+     "body": "Remediation steps have been implemented for the Box for Microsoft Office desktop integration, and we are seeing improvement. We are continuing to monitor the service closely and will provide another update as soon as more information becomes available."
+    },
     {
      "at": "2026-12-14T01:11:34Z",
      "status": "identified",
@@ -54,7 +64,7 @@
    ],
    "articles": 0,
    "first_reported": "2026-12-13",
-   "last_reported": "2026-12-13",
+   "last_reported": "2026-12-14",
    "ai_link": "none",
    "ai_evidence": null,
    "ai_service_affected": false,
@@ -789,7 +799,7 @@
     {
      "at": "2026-12-01T23:12:41Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On December 1, 2026, between 19:45 and 23:15 UTC, notifications on GitHub were delayed. At the peak, the median delivery delay was about 44 minutes. During the worst part of the incident, about 24% of notifications were delivered within 10 minutes. The delays happened because a database cluster that stores notification subscription data ran out of available connections after a configuration change to our database throttling system. We rolled back the configuration change and added worker capacity, and all delayed notifications were delivered by 23:15 UTC. We are reducing database contention in notification subscription processing and improving how we validate database throttling changes in order to detect this condition earlier."
     },
     {
      "at": "2026-12-01T23:12:34Z",
@@ -818,9 +828,9 @@
     }
    ],
    "url": "https://stspg.io/y5qt5d0rtsxh",
-   "cause": "network",
+   "cause": "config-change",
    "cause_basis": "provider",
-   "cause_evidence": "...The issue causing increased latency for GitHub notifications has been resolved, and s...",
+   "cause_evidence": "...ion data ran out of available connections after a configuration change to our database throttling system. We   th...",
    "brand": "GitHub",
    "sources": [
     "status-page"

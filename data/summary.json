@@ -171,16 +171,16 @@
    29
   ],
   [
-   "network",
-   5
-  ],
-  [
    "capacity-overload",
    5
   ],
   [
+   "network",
+   4
+  ],
+  [
    "config-change",
-   3
+   4
   ],
   [
    "third-party",
@@ -219,6 +219,7 @@
   ]
  ],
  "median_duration_min": {
+  "Box": 88,
   "Notion": 186,
   "GitHub": 67,
   "Squarespace": 65,
@@ -228,7 +229,6 @@
   "Coinbase": 1152,
   "Vercel": 81,
   "Shopify": 53,
-  "Box": 74,
   "Discord": 62,
   "npm": 110,
   "Asana": 50,
