@@ -1,7 +1,65 @@
 {
- "generated_at": "2026-12-13T10:01:58Z",
- "count": 306,
+ "generated_at": "2026-12-14T01:59:19Z",
+ "count": 307,
  "events": [
+  {
+   "key": "box:z4z29n5t7wkr",
+   "source": "box",
+   "service": "Box",
+   "category": "saas",
+   "kind": "feed",
+   "title": "[Medium] Issues with Box for Office",
+   "severity": "major",
+   "status": "identified",
+   "started_at": "2026-12-13T17:49:29Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Microsoft Office Integration"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-14T01:11:34Z",
+     "status": "identified",
+     "body": "Box continues to work with Microsoft to restore full functionality to the Box for Microsoft Office desktop integration. Users may continue to experience degraded performance or errors when using the desktop integration, while Box for Microsoft Office for web remains unaffected. We will provide another update as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-13T20:49:27Z",
+     "status": "identified",
+     "body": "Box for Microsoft Office continues to face degraded performance, while remediation is in process. We will provide more information as soon as it is available."
+    },
+    {
+     "at": "2026-12-13T18:13:35Z",
+     "status": "identified",
+     "body": "Box continues remediation efforts to restore full functionality to Box for Microsoft Office integrations, including for desktop, iOS, and Android. Box for Microsoft Office for web remains unaffected. We are in touch with the Microsoft team and will provide more information as soon as it is available."
+    },
+    {
+     "at": "2026-12-13T17:55:10Z",
+     "status": "identified",
+     "body": "The underlying cause of the issue has been identified and efforts are underway to restore stability. Box continues remediation efforts to restore full functionality to Box for Office."
+    },
+    {
+     "at": "2026-12-13T17:49:29Z",
+     "status": "investigating",
+     "body": "We are investigating an ongoing issue affecting some features of the desktop Box for Office integration, Box for iOS and Box for Android. Box for Office online remains unaffected. We will provide more information as soon as it is available."
+    }
+   ],
+   "url": "https://stspg.io/g5bs1jm2bwls",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "brand": null,
+   "sources": [
+    "status-page"
+   ],
+   "articles": 0,
+   "first_reported": "2026-12-13",
+   "last_reported": "2026-12-13",
+   "ai_link": "none",
+   "ai_evidence": null,
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
   {
    "key": "notion:01M9GHYBXV9KXXNGWGZBZN0YVA",
    "source": "notion",

@@ -1,7 +1,373 @@
 {
- "generated_at": "2026-12-13T10:01:57Z",
- "count": 1279,
+ "generated_at": "2026-12-14T01:59:19Z",
+ "count": 1288,
  "incidents": [
+  {
+   "key": "twilio:pr5f4pgxwk2d",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to CleverENABLE Netherlands",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-14T00:26:10Z",
+   "resolved_at": "2026-12-14T00:42:19Z",
+   "duration_min": 16,
+   "components": [
+    "SMS, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-14T00:42:19Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to CleverENABLE network subscribers in the Netherlands is operating normally."
+    },
+    {
+     "at": "2026-12-14T00:41:57Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to CleverENABLE network subscribers in the Netherlands and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-14T00:34:48Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to CleverENABLE network subscribers in the Netherlands. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-14T00:26:10Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to CleverENABLE network subscribers in the Netherlands. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/8tclvh3ky5rg",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:x884ptjkqzml",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Netherlands",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-13T23:57:20Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-14T01:01:54Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to network subscribers on multiple networks in the Netherlands. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-14T00:01:29Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to network subscribers on multiple networks in the Netherlands. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-13T23:57:21Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to network subscribers on multiple networks in the Netherlands. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/yjzvvpy9fjfb",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "openai:01M9RNR3B60NGC52DM88NQ673R",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Elevated error rates in ChatGPT, Codex",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-13T21:43:07Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-13T21:56:13Z",
+     "status": "monitoring",
+     "body": "We\u2019ve applied a mitigation and are monitoring the affected services to confirm recovery."
+    },
+    {
+     "at": "2026-12-13T21:43:07Z",
+     "status": "identified",
+     "body": "We have identified that users are experiencing elevated errors for the impacted services.\n\nWe are working on implementing a mitigation."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:dt2h3s3vnq6r",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Voice Call Failures From Twilio Phone Numbers to Bulgaria",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-13T19:31:41Z",
+   "resolved_at": "2026-12-14T01:08:42Z",
+   "duration_min": 337,
+   "components": [
+    "Voice, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-14T01:08:42Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and voice calls from Twilio Phone Numbers to network subscribers in Bulgaria are operating normally."
+    },
+    {
+     "at": "2026-12-14T01:04:50Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-13T23:04:25Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from Twilio Phone Numbers to A1 network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-13T21:37:47Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to A1 network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-13T20:35:46Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to A1 network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-13T19:31:42Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to A1 network subscribers in Bulgaria. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/frgcyn6n9tww",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "github:3frb6d8ttxj6",
+   "source": "github",
+   "service": "GitHub",
+   "category": "developer",
+   "kind": "feed",
+   "title": "Incident with Webhooks",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-13T19:13:26Z",
+   "resolved_at": "2026-12-13T21:00:32Z",
+   "duration_min": 107,
+   "components": [
+    "Webhooks"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-13T21:00:32Z",
+     "status": "resolved",
+     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+    },
+    {
+     "at": "2026-12-13T19:47:00Z",
+     "status": "monitoring",
+     "body": "We have performed a system failover which has mitigated the degradation affecting Webhooks, and are monitoring for any residual impact or regressions."
+    },
+    {
+     "at": "2026-12-13T19:30:35Z",
+     "status": "monitoring",
+     "body": "The degradation affecting Webhooks has been mitigated. We are monitoring to ensure stability."
+    },
+    {
+     "at": "2026-12-13T19:13:26Z",
+     "status": "investigating",
+     "body": "We are investigating reports of degraded performance for Webhooks"
+    }
+   ],
+   "url": "https://stspg.io/33nzwkgs8tkx",
+   "cause": "software-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...ks, and are monitoring for any residual impact or regressions...."
+  },
+  {
+   "key": "twilio:jtqvdj594lhz",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Cellcom Israel",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-13T19:10:51Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Middle East & Africa"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-13T23:58:12Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Cellcom network subscribers in Israel and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-13T22:21:01Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Cellcom network subscribers in Israel. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-13T20:12:16Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Cellcom network subscribers in Israel. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-13T19:10:51Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Cellcom network subscribers in Israel. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/k1hmnkprbzl0",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "box:z4z29n5t7wkr",
+   "source": "box",
+   "service": "Box",
+   "category": "saas",
+   "kind": "feed",
+   "title": "[Medium] Issues with Box for Office",
+   "severity": "major",
+   "status": "identified",
+   "started_at": "2026-12-13T17:49:29Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Microsoft Office Integration"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-14T01:11:34Z",
+     "status": "identified",
+     "body": "Box continues to work with Microsoft to restore full functionality to the Box for Microsoft Office desktop integration. Users may continue to experience degraded performance or errors when using the desktop integration, while Box for Microsoft Office for web remains unaffected. We will provide another update as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-13T20:49:27Z",
+     "status": "identified",
+     "body": "Box for Microsoft Office continues to face degraded performance, while remediation is in process. We will provide more information as soon as it is available."
+    },
+    {
+     "at": "2026-12-13T18:13:35Z",
+     "status": "identified",
+     "body": "Box continues remediation efforts to restore full functionality to Box for Microsoft Office integrations, including for desktop, iOS, and Android. Box for Microsoft Office for web remains unaffected. We are in touch with the Microsoft team and will provide more information as soon as it is available."
+    },
+    {
+     "at": "2026-12-13T17:55:10Z",
+     "status": "identified",
+     "body": "The underlying cause of the issue has been identified and efforts are underway to restore stability. Box continues remediation efforts to restore full functionality to Box for Office."
+    },
+    {
+     "at": "2026-12-13T17:49:29Z",
+     "status": "investigating",
+     "body": "We are investigating an ongoing issue affecting some features of the desktop Box for Office integration, Box for iOS and Box for Android. Box for Office online remains unaffected. We will provide more information as soon as it is available."
+    }
+   ],
+   "url": "https://stspg.io/g5bs1jm2bwls",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:33fp900hg3tv",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Incoming Voice Call Failures for a Subset of Israel Phone Numbers",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-13T17:30:52Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "PSTN"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-14T01:10:44Z",
+     "status": "identified",
+     "body": "We have identified the issue of incoming voice call failures for a subset of Israel phone numbers. The impact appears limited to calls originating from one local carrier, while calls from other origins may continue to complete successfully. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-13T21:09:46Z",
+     "status": "identified",
+     "body": "We have identified the issue of Voice Call Failures from Network Subscribers to a Subset of Twilio Israel Phone Numbers. This appears to be limited to calls originating from one local carrier, while calls from other origins may complete successfully. We are working to restore normal service and will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-13T19:05:30Z",
+     "status": "identified",
+     "body": "We have identified the issue of Voice Call Failures from Network Subscribers to a Subset of Twilio Israel Phone Numbers. This appears to be limited to calls from one local carrier, while calls from other origins may still complete successfully. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-13T17:58:01Z",
+     "status": "identified",
+     "body": "We have identified the issue of inbound voice call failures for a subset of Israel phone numbers. We are working to restore normal service for affected calls. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-13T17:30:52Z",
+     "status": "investigating",
+     "body": "We are investigating an issue with Voice calling. Users may be unable to receive inbound calls to Israeli numbers. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/f04wm0qrtx3n",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:21nr44vfl9we",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Network Performance Issues in Paris, France",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-13T10:56:00Z",
+   "resolved_at": "2026-12-13T11:00:00Z",
+   "duration_min": 4,
+   "components": [
+    "Network"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-13T11:00:00Z",
+     "status": "resolved",
+     "body": "Cloudflare is aware that between 10:56 and 11:00 UTC, there were Network Performance issues in Paris, France (CDG) datacenter. Users may have seen an increase in HTTP errors.  This has since been recovered."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/21nr44vfl9we",
+   "cause": "hardware-datacenter",
+   "cause_basis": "provider",
+   "cause_evidence": "...Network Performance issues in Paris, France (CDG) datacenter. Users may have seen an increase in HTTP errors...."
+  },
   {
    "key": "dropbox:5jbmc5yvbknq",
    "source": "dropbox",
@@ -21,6 +387,11 @@
    ],
    "updates": [
     {
+     "at": "2026-12-13T20:34:49Z",
+     "status": "identified",
+     "body": "Microsoft is aware of an authentication issue that may affect some customers using Microsoft 365 with third-party storage providers. Fixes are ready and are being rolled out now. We\u2019ll share an update when the rollout is complete."
+    },
+    {
      "at": "2026-12-13T09:29:12Z",
      "status": "identified",
      "body": "The issue has been identified and a fix is being implemented."
@@ -32,9 +403,9 @@
     }
    ],
    "url": "https://stspg.io/c53gqz3zvbg8",
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null
+   "cause": "software-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...providers.   now. We\u2019ll share an update when the rollout is complete...."
   },
   {
    "key": "coinbase:b3stsy4l09hj",
@@ -352,16 +723,26 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+   "title": "Voice Call Failures from Twilio Phone Numbers to Telenor Bulgaria",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-11T20:17:08Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-13T16:46:51Z",
+   "duration_min": 2669,
    "components": [
     "Voice, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-13T16:46:51Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and voice calls from Twilio Phone Numbers to Telenor network subscribers in Bulgaria are operating normally."
+    },
+    {
+     "at": "2026-12-13T11:21:58Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-13T03:21:20Z",
      "status": "monitoring",
@@ -7213,8 +7594,8 @@
    "resolved_at": "2026-11-30T23:47:49Z",
    "duration_min": 16,
    "components": [
-    "Workers",
     "Dashboard",
+    "Workers",
     "API"
    ],
    "updates": [
