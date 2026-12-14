@@ -429,8 +429,24 @@
    "matched": "How to "
   }
  ],
- "evidence_only_count": 125,
+ "evidence_only_count": 128,
  "evidence_only": [
+  {
+   "published": "2026-12-14",
+   "title": "IndiGo Flight Cancelled? Check If Your Flight Is On The Affected List Amid Microsoft Outage",
+   "outlet": "NDTV Profit",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQm9zQjFrNUZJNGdOYnlsb2pWUDlKUXBIS05jUUhIR21va2F3akR0NlI5dmtfSDY0dC1Dd3RtN3lmOVlSUG00S0NOeHlhbVd0Si1HSU5ack1iWU1yWGJyWTNaZE82YjVsNGFOX0xqMU9sZF9lM21ZLXBCLVBpRVktTTNrQ0tDazFwWThKWVpIOGRqamdMazZReHJYNmlGSkIxeDNQVU41OFF1bmdCcE5ISXRGUDg4VlNOWFc2eXV6cnE5bXhmMjVVYTMydE4?oc=5",
+   "matched": "Check If",
+   "brand": "Microsoft"
+  },
+  {
+   "published": "2026-12-14",
+   "title": "Is Microsoft Azure down? A storage outage that began Sunday is still being fixed",
+   "outlet": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUXpuRjdiWThUd3JqTnpPUjhoQl9Zb1d1dWhKR3k0bWJxS3dqd2N0NVRIQWNzcHFfTDB2Zi1PUTRUUzZ4eHJkN3RzWC13TUFPNGhUczlyZUlyYk1RN2Q0MFZ0UlZPM20wLW4tMWlXZUZpbFdzNkVaLUV1VjEwNXFnUEVVQTdDa0FHMWRoQVdrR1ZaZ2FYTGNCTUo0OVd3OHhyRDl3UnZCdk8?oc=5",
+   "matched": "Is Microsoft Azure down?",
+   "brand": "Microsoft"
+  },
   {
    "published": "2026-12-10",
    "title": "OpenAI Outage Today: Is OpenAI Down in the UK? Users Report ChatGPT Access, Login, AI Chat, API, Codex and Service Issues | Check Latest Downdetector Status",
@@ -500,6 +516,14 @@
    "title": "Cloudflare Outage Today: Is Cloudflare Down in the US? Users Report Blocked WARP Errors, Failed Security Verification, API Problems as Apple Services Face Disruptions | Check Latest Status",
    "outlet": "The Sunday Guardian",
    "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPenVCZlMzTjJSRnp0RGgzSWlXUHRaZHFIdm9LMUMxV3FnRmFEUUJwZWFiM2pMYU1aeXBmdDhlb29DNWhXOTQ5Qm9aZVhYWVlWbld5aEppNENRRUlFaFd5YmdFb2wxU01oQi1xWVFoVVlzc3JJX2NlRVZmRUN6MG5tbGhXd0Rna21lREFiNHZkY0JUQ09lNFFtSlpGcGNzX1kzUlJIZDV1dEJzbnY4WGxSazJDOENkVVZkeml1dndRQ1BGbl9KVVpjWDUza2RuOXJnMFY3MUN3OVVfTFV2Ym9EajBlQllmb3pGSmxVRGE2VlZ1QnpGbjcxSFZDbUV3MFd6bEF3ZDZNZW1hV3NqeXdvNDNCb3pRZUw0b0pZc2pmQldEZ1RmTG5JV3Y4OERNR3Y1MkhjVVJhV0RkbjB1alFyVGRkNkZ6VjI5cmxmb21JQWPSAdACQVVfeXFMT3p1QmZTM04yUkZ6dERoM0lpV1B0WmRxSHZvSzFDMVdxZ0ZhRFFCcGVhYjNqTGFNWnlwZnQ4ZW9vQzVoVzk0OUJvWmVYWFlZVm5XeWhKaTRDUUVJRWhXeWJnRW9sMVNNaEItcVlRaFVZc3NySV9jZUVWZkVDejBubWxoV3dEZ2ttZURBYjR2ZGNCVENPZTRRbUpaRnBjc19ZM1JSSGQ1dXRCc252OFhsUmsyQzhDZFVWZHppdXZ3UUNQRm5fSlVaY1g1M2tkbjlyZzBWNzFDdzlVX0xVdmJvRGowZUJZZm96RkpsVURhNlZWdUJ6Rm43MUhWQ21FdzBXemxBd2Q2TWVtYVdzanl3bzQzQm96UWVMNG9KWXNqZkJXRGdUZkxuSVd2ODhETUd2NTJIY1VSYVdEZG4wdWpRclRkZDZGelYyOXJsZm9tSUFj?oc=5",
+   "matched": "Outage Today:",
+   "brand": "Apple"
+  },
+  {
+   "published": "2026-12-09",
+   "title": "Cloudflare Outage Today: Is Cloudflare Down in the US? Users Report Blocked WARP Errors, Failed Security Verification, API Problems as Apple Services Face Disruptions | Check Latest Status",
+   "outlet": "The Sunday Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOLW5ORTR3TzJiTmI1N0pOMVRUQUVqMExZbkZ6dEJtNjAxSElVMG9CVG5URXFkeVJoM1l3V0lTaWVVTFhZT0l4XzlZdlJrNHJIZ0VVNFI5Yk5BRW5vMDJoaVlzRUxuSTUyYlI2anlPM2lubHpacjU3Rk84UklhWlVTTmtwaVpOTnhTQmRiSXZkYzROUjIzZldZRFJvd1Q3SUI1elB0Z25ySjZPZ1lUWFkyRU80MlV0ckM2YTUtTXZNUUxGYzJweTB0TUlOdTlxWjRmd3JvUnVPcnJhYlVzYUlObTlKYjVPUW9pWHdhbHJLam1sSDctSG9YYVdyQkJuZzcxZkZmSWdjN1M1dWlhTmc3eVVLZW1Zc1ZEUklsNnNhSzV3V1VIbEZ1QTdsenBWcFJGNDVJT0JSempuRGpxcG5JTlJHX1NmRkU1V3N30gHQAkFVX3lxTE96dUJmUzNOMlJGenREaDNJaVdQdFpkcUh2b0sxQzFXcWdGYURRQnBlYWIzakxhTVp5cGZ0OGVvb0M1aFc5NDlCb1plWFhZWVZuV3loSmk0Q1FFSUVoV3liZ0VvbDFTTWhCLXFZUWhVWXNzcklfY2VFVmZFQ3owbm1saFd3RGdrbWVEQWI0dmRjQlRDT2U0UW1KWkZwY3NfWTNSUkhkNXV0QnNudjhYbFJrMkM4Q2RVVmR6aXV2d1FDUEZuX0pVWmNYNTNrZG45cmcwVjcxQ3c5VV9MVXZib0RqMGVCWWZvekZKbFVEYTZWVnVCekZuNzFIVkNtRXcwV3psQXdkNk1lbWFXc2p5d280M0JvelFlTDRvSllzamZCV0RnVGZMbklXdjg4RE1HdjUySGNVUmFXRGRuMHVqUXJUZGQ2RnpWMjlybGZvbUlBYw?oc=5",
    "matched": "Outage Today:",
    "brand": "Apple"
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T01:59:19Z",
+ "generated_at": "2026-12-14T02:39:56Z",
  "count": 1288,
  "incidents": [
   {
@@ -221,6 +221,11 @@
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-14T02:02:47Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Cellcom network subscribers in Israel and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-13T23:58:12Z",
      "status": "monitoring",

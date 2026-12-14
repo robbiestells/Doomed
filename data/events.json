@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T01:59:19Z",
+ "generated_at": "2026-12-14T02:40:01Z",
  "count": 307,
  "events": [
   {
@@ -269,12 +269,12 @@
    "key": "news:Apple:2026-12-08",
    "brand": "Apple",
    "category": "consumer-app",
-   "title": "Apple Music, Apple TV and App Store down? Apple outage hits multiple services",
+   "title": "Apple recovering from major outage as Cloudflare suffers brief system failure",
    "first_reported": "2026-12-08",
    "last_reported": "2026-12-10",
-   "articles": 48,
-   "evidence_pages": 6,
-   "outlets": 43,
+   "articles": 49,
+   "evidence_pages": 7,
+   "outlets": 44,
    "cause": "unknown",
    "cause_basis": null,
    "cause_evidence": null,
@@ -2206,7 +2206,7 @@
     "manual",
     "news"
    ],
-   "articles": 594,
+   "articles": 699,
    "first_reported": "2026-11-12",
    "last_reported": "2026-11-14",
    "other_industry": true,
