@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-15T08:57:15Z",
- "count": 1313,
+ "generated_at": "2026-12-15T14:04:02Z",
+ "count": 1314,
  "incidents": [
+  {
+   "key": "openai:01M9WHGEF3X6GW7EP189WBZ7A3",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Elevated errors with Responses API background mode",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-15T09:46:00Z",
+   "resolved_at": "2026-12-15T13:48:25Z",
+   "duration_min": 242,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-15T13:48:25Z",
+     "status": "resolved",
+     "body": "All affected services are operating normally again. We\u2019re sorry for the disruption, and we appreciate your patience."
+    },
+    {
+     "at": "2026-12-15T10:52:01Z",
+     "status": "monitoring",
+     "body": "We\u2019ve applied a mitigation and are monitoring the affected services to confirm recovery."
+    },
+    {
+     "at": "2026-12-15T10:22:53Z",
+     "status": "identified",
+     "body": "We\u2019re continuing to work on the mitigation. Thank you for your patience."
+    },
+    {
+     "at": "2026-12-15T09:49:00Z",
+     "status": "investigating",
+     "body": "We\u2019re investigating a potential issue for the listed services and checking how it affects users. We\u2019ll share an update when we know more."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01M9WHGEF3X6GW7EP189WBZ7A3",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "coinbase:wzct5td1z5n7",
    "source": "coinbase",
@@ -10,14 +50,19 @@
    "kind": "feed",
    "title": "Degraded Performance - Direct Buys with BLIK",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-15T07:51:45Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-15T09:04:09Z",
+   "duration_min": 72,
    "components": [
     "Blik (Poland)"
    ],
    "updates": [
+    {
+     "at": "2026-12-15T09:04:09Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
     {
      "at": "2026-12-15T07:51:45Z",
      "status": "investigating",
@@ -75,14 +120,19 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to Claro Chile",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-15T03:55:33Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-15T10:58:54Z",
+   "duration_min": 423,
    "components": [
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-15T10:58:54Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Claro network subscribers in Chile is operating normally."
+    },
     {
      "at": "2026-12-15T06:10:35Z",
      "status": "monitoring",
