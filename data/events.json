@@ -1,7 +1,92 @@
 {
- "generated_at": "2026-12-14T17:35:48Z",
- "count": 307,
+ "generated_at": "2026-12-15T08:57:21Z",
+ "count": 309,
  "events": [
+  {
+   "key": "box:cj5qqnq1r88w",
+   "source": "box",
+   "service": "Box",
+   "category": "saas",
+   "kind": "feed",
+   "title": "[Critical] Issue with Zip Downloads",
+   "severity": "critical",
+   "status": "resolved",
+   "started_at": "2026-12-15T07:15:11Z",
+   "resolved_at": "2026-12-15T07:46:20Z",
+   "duration_min": 31,
+   "components": [
+    "Uploads/Downloads",
+    "Uploads/Downloads"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-15T07:46:20Z",
+     "status": "resolved",
+     "body": "After further monitoring, this incident is now considered resolved. ZIP Downloads Service has been restored to full functionality. If you continue to experience any issues, please contact Box Support at https://support.box.com."
+    },
+    {
+     "at": "2026-12-15T07:37:19Z",
+     "status": "monitoring",
+     "body": "Our team has taken steps to remediate this issue and is seeing improvement for ZIP downloads service. We are continuing to monitor for any additional impact."
+    },
+    {
+     "at": "2026-12-15T07:15:11Z",
+     "status": "investigating",
+     "body": "Our team is investigating an issue with Zip Downloads. Users may experience errors when opening downloaded zip files or find that downloaded zip archives are missing files. We will provide additional information as it becomes available."
+    }
+   ],
+   "url": "https://stspg.io/ry7gwkjhgj47",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "brand": null,
+   "sources": [
+    "status-page"
+   ],
+   "articles": 0,
+   "first_reported": "2026-12-15",
+   "last_reported": "2026-12-15",
+   "ai_link": "none",
+   "ai_evidence": null,
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
+  {
+   "key": "box:0rhdk4zp4x9v",
+   "source": "box",
+   "service": "Box",
+   "category": "saas",
+   "kind": "feed",
+   "title": "[Medium] Issue with Uploads, Downloads, and Box API",
+   "severity": "major",
+   "status": "resolved",
+   "started_at": "2026-12-15T00:03:00Z",
+   "resolved_at": "2026-12-15T00:03:00Z",
+   "duration_min": 0,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-15T00:03:00Z",
+     "status": "resolved",
+     "body": "From approximately 4:03 PM to 4:08 PM PST on December 14, 2026, we observed an issue impacting Uploads, Downloads, and the Box API. Users may have experienced errors or degraded performance when uploading, downloading, or making API requests. There is no current impact and no further updates will be provided here. If you continue to experience any issues, please contact Support at https://support.box.com."
+    }
+   ],
+   "url": "https://stspg.io/w7861qj15q86",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "brand": null,
+   "sources": [
+    "status-page"
+   ],
+   "articles": 0,
+   "first_reported": "2026-12-15",
+   "last_reported": "2026-12-15",
+   "ai_link": "none",
+   "ai_evidence": null,
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
   {
    "key": "box:z4z29n5t7wkr",
    "source": "box",
@@ -2216,7 +2301,7 @@
     "manual",
     "news"
    ],
-   "articles": 699,
+   "articles": 887,
    "first_reported": "2026-11-12",
    "last_reported": "2026-11-14",
    "other_industry": true,

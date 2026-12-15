@@ -1,7 +1,516 @@
 {
- "generated_at": "2026-12-14T17:35:48Z",
- "count": 1299,
+ "generated_at": "2026-12-15T08:57:15Z",
+ "count": 1313,
  "incidents": [
+  {
+   "key": "coinbase:wzct5td1z5n7",
+   "source": "coinbase",
+   "service": "Coinbase",
+   "category": "bank",
+   "kind": "feed",
+   "title": "Degraded Performance - Direct Buys with BLIK",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-15T07:51:45Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Blik (Poland)"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-15T07:51:45Z",
+     "status": "investigating",
+     "body": "Some users in Poland may experience latency or degraded performance when making direct buys with BLIK due to an issue with our payment provider. Our team is investigating this issue and will provide an update shortly. Your funds are safe."
+    }
+   ],
+   "url": "https://stspg.io/47mzgsdlh69j",
+   "cause": "network",
+   "cause_basis": "provider",
+   "cause_evidence": "...Some users in Poland may experience latency or degraded performance when making direct buys w..."
+  },
+  {
+   "key": "box:cj5qqnq1r88w",
+   "source": "box",
+   "service": "Box",
+   "category": "saas",
+   "kind": "feed",
+   "title": "[Critical] Issue with Zip Downloads",
+   "severity": "critical",
+   "status": "resolved",
+   "started_at": "2026-12-15T07:15:11Z",
+   "resolved_at": "2026-12-15T07:46:20Z",
+   "duration_min": 31,
+   "components": [
+    "Uploads/Downloads",
+    "Uploads/Downloads"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-15T07:46:20Z",
+     "status": "resolved",
+     "body": "After further monitoring, this incident is now considered resolved. ZIP Downloads Service has been restored to full functionality. If you continue to experience any issues, please contact Box Support at https://support.box.com."
+    },
+    {
+     "at": "2026-12-15T07:37:19Z",
+     "status": "monitoring",
+     "body": "Our team has taken steps to remediate this issue and is seeing improvement for ZIP downloads service. We are continuing to monitor for any additional impact."
+    },
+    {
+     "at": "2026-12-15T07:15:11Z",
+     "status": "investigating",
+     "body": "Our team is investigating an issue with Zip Downloads. Users may experience errors when opening downloaded zip files or find that downloaded zip archives are missing files. We will provide additional information as it becomes available."
+    }
+   ],
+   "url": "https://stspg.io/ry7gwkjhgj47",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:xv9xtnrgk5qv",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Claro Chile",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-15T03:55:33Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Latin America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-15T06:10:35Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Claro network subscribers in Chile and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T03:57:46Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Claro network subscribers in Chile. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T03:55:33Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Claro network subscribers in Chile. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/p40kq14vw8hs",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:4dn4g36fs4xx",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Receipt Delays from a Domestic Pre-Registered Subset of Twilio Numbers to SoftBank Japan to SoftBank Mobile Japan",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-15T03:37:01Z",
+   "resolved_at": "2026-12-15T07:06:04Z",
+   "duration_min": 209,
+   "components": [
+    "SMS, APAC"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-15T07:06:04Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery receipts from a Domestic Pre-Registered Subset of Twilio Numbers to SoftBank Japan to SoftBank Mobile network subscribers in Japan are operating normally."
+    },
+    {
+     "at": "2026-12-15T05:05:40Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery receipts from a domestic Pre-Registered Subset of Twilio Numbers to SoftBank Mobile network subscribers in Japan and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T04:13:36Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery receipt delays from a domestic Pre-Registered Subset of Twilio Numbers to SoftBank network subscribers in Japan. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T03:38:59Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery receipt delays from a subset of Twilio Alphanumeric Sender Type to SoftBank Mobile network subscribers in Japan. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T03:37:01Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery receipt delays from a subset of Twilio Alphanumeric Sender Type to SoftBank Mobile network subscribers in Japan. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/jvyjk9zwnzrx",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:05716w8b8m3z",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Telenor Pakistan",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-15T03:07:45Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, APAC"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-15T03:12:52Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Telenor network subscribers in Pakistan. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T03:07:45Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Telenor network subscribers in Pakistan. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/nnrj218g51zj",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:vpn0260rkvmv",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Avea Turkey",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-15T00:52:03Z",
+   "resolved_at": "2026-12-15T06:19:19Z",
+   "duration_min": 327,
+   "components": [
+    "SMS, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-15T06:19:19Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Avea network subscribers in Turkey is operating normally."
+    },
+    {
+     "at": "2026-12-15T05:11:32Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Avea network subscribers in Turkey and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T01:03:58Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Avea network subscribers in Turkey. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T00:52:03Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Avea network subscribers in Turkey. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/8wvrcsj1jy09",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "openai:01M9VJT5YX934SDTK57YZT3N62",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Elevated error rates across ChatGPT, Codex",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-15T00:49:33Z",
+   "resolved_at": "2026-12-15T01:43:59Z",
+   "duration_min": 54,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-15T01:43:59Z",
+     "status": "resolved",
+     "body": "All affected services are operating normally again. We\u2019re sorry for the disruption, and we appreciate your patience."
+    },
+    {
+     "at": "2026-12-15T00:57:42Z",
+     "status": "monitoring",
+     "body": "We\u2019ve applied a mitigation and are monitoring the affected services to confirm recovery."
+    },
+    {
+     "at": "2026-12-15T00:49:33Z",
+     "status": "identified",
+     "body": "We have identified that users are experiencing elevated errors for ChatGPT and Codex.\n\nWe are working on implementing a mitigation."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01M9VJT5YX934SDTK57YZT3N62",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "box:0rhdk4zp4x9v",
+   "source": "box",
+   "service": "Box",
+   "category": "saas",
+   "kind": "feed",
+   "title": "[Medium] Issue with Uploads, Downloads, and Box API",
+   "severity": "major",
+   "status": "resolved",
+   "started_at": "2026-12-15T00:03:00Z",
+   "resolved_at": "2026-12-15T00:03:00Z",
+   "duration_min": 0,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-15T00:03:00Z",
+     "status": "resolved",
+     "body": "From approximately 4:03 PM to 4:08 PM PST on December 14, 2026, we observed an issue impacting Uploads, Downloads, and the Box API. Users may have experienced errors or degraded performance when uploading, downloading, or making API requests. There is no current impact and no further updates will be provided here. If you continue to experience any issues, please contact Support at https://support.box.com."
+    }
+   ],
+   "url": "https://stspg.io/w7861qj15q86",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "openai:01M9VE1PE09RNXST33PT0ZTXPT",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Delays opening and sharing files in ChatGPT",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-14T23:26:17Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-15T01:35:11Z",
+     "status": "monitoring",
+     "body": "We\u2019ve applied a mitigation and are monitoring the affected services to confirm recovery."
+    },
+    {
+     "at": "2026-12-14T23:26:17Z",
+     "status": "investigating",
+     "body": "We\u2019ve identified an issue delaying access to some uploaded files in ChatGPT, including attachments in Pages and files in shared conversations. Affected files may remain in a processing state or be temporarily unavailable to open or share after upload. We\u2019re working to reduce processing delays and restore access to affected files."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01M9VE1PE09RNXST33PT0ZTXPT",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "openai:01M9VARJQ2DT0ARA9MM5PCSP4H",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Elevated error rates for GPT-5.4 Scale Tier API requests in the US region",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-14T22:28:52Z",
+   "resolved_at": "2026-12-14T22:09:51Z",
+   "duration_min": -19,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-14T22:09:51Z",
+     "status": "resolved",
+     "body": "Customers using GPT-5.4 Scale Tier with US data residency experienced elevated rates of HTTP 503 (Service Unavailable) errors on API requests. Service has been restored, and the issue is resolved. Apologies for the disruption."
+    },
+    {
+     "at": "2026-12-14T21:35:52Z",
+     "status": "investigating",
+     "body": "We\u2019re investigating a potential issue for the listed services and checking how it affects users. We\u2019ll share an update when we know more."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01M9VARJQ2DT0ARA9MM5PCSP4H",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:y3wvc1cv27rv",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Event Webhook Delays or Expired",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-14T22:26:27Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Event Webhooks"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-15T01:57:44Z",
+     "status": "identified",
+     "body": "We have mitigated the Event Webhook expirations and resolved the majority of the delivery delays. We are continuing to work on the complete remediation. We will provide another update in 18 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T00:33:28Z",
+     "status": "identified",
+     "body": "We have identified the issue of delayed or expired Event Webhook posts for customers with shared destination endpoints. Most stuck webhooks are being attempted. We are working toward a complete fix. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-14T22:47:44Z",
+     "status": "identified",
+     "body": "We have identified the issue of delayed or expired webhook posts for Event Notifications. Customers using shared destination endpoints may continue to experience delayed or missing event notifications. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-14T22:26:27Z",
+     "status": "investigating",
+     "body": "We are investigating an issue with Event Notifications. Users may experience delayed or missing webhook posts when using shared destination endpoints. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/d000jmrv6mqf",
+   "cause": "config-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...We have identified the issue of delayed or expired Event Webhook posts for customers with shared des..."
+  },
+  {
+   "key": "zoom:v3tgxdp1pfn5",
+   "source": "zoom",
+   "service": "Zoom",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Service Degradation Affecting a subset of users with ZVA",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-14T22:21:53Z",
+   "resolved_at": "2026-12-14T22:31:08Z",
+   "duration_min": 9,
+   "components": [
+    "Zoom Virtual Agent"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-14T22:31:08Z",
+     "status": "resolved",
+     "body": "This incident has been resolved and the affected services have been restored."
+    },
+    {
+     "at": "2026-12-14T22:21:53Z",
+     "status": "monitoring",
+     "body": "On December 14, 2026 , between 21:35 - 22:07 UTC, a subset of users may have experienced issues with ZVA.\n\nThis incident has been resolved and the affected services have been restored. Our team will continue to monitor the situation closely and keep you informed of any further developments."
+    }
+   ],
+   "url": "https://stspg.io/0fjglwmnjg9r",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "coinbase:xs8hs31w8674",
+   "source": "coinbase",
+   "service": "Coinbase",
+   "category": "bank",
+   "kind": "feed",
+   "title": "Coinbase Support and Help Center",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-14T20:14:18Z",
+   "resolved_at": "2026-12-14T20:52:49Z",
+   "duration_min": 38,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-14T20:52:49Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-14T20:52:42Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-14T20:52:36Z",
+     "status": "identified",
+     "body": "The issue has been identified and a fix is being implemented."
+    },
+    {
+     "at": "2026-12-14T20:14:18Z",
+     "status": "investigating",
+     "body": "We\u2019re aware that some customers may be encountering issues when contacting support. Our team is investigating this issue and will provide an update shortly. Your funds are safe."
+    }
+   ],
+   "url": "https://stspg.io/pmjk43y9jdzq",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:2v0jzzt5x5w4",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "MMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in United States",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-14T19:55:48Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "MMS Long Code, North America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-15T07:31:02Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing MMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple small networks in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T03:15:03Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing MMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple small networks in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T01:11:39Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing MMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple small networks in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-14T23:58:05Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing MMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple networks in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-14T20:05:13Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing MMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple small networks in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-14T19:55:49Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing MMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple small networks in the United States. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/h98bx5mqnszz",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:jw4c3xnpgl3t",
    "source": "twilio",
@@ -10,14 +519,29 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to Orange Burkina Faso",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-14T17:00:58Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-15T00:36:38Z",
+   "duration_min": 455,
    "components": [
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-15T00:36:38Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Orange network subscribers in Burkina Faso is operating normally."
+    },
+    {
+     "at": "2026-12-14T22:39:16Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Orange network subscribers in Burkina Faso and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-14T18:01:15Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Orange network subscribers in Burkina Faso. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-14T17:00:58Z",
      "status": "investigating",
@@ -37,14 +561,29 @@
    "kind": "feed",
    "title": "SMS Delivery Failures from Twilio to Crnogorski Telekom Montenegro",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-14T15:55:16Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-14T22:18:25Z",
+   "duration_min": 383,
    "components": [
     "SMS, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-14T22:18:25Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Crnogorski Telekom network subscribers in Montenegro is operating normally."
+    },
+    {
+     "at": "2026-12-14T22:12:28Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Crnogorski Telekom network subscribers in Montenegro and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-14T19:27:46Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from Twilio to Crnogorski Telekom network subscribers in Montenegro. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-14T15:55:16Z",
      "status": "investigating",
@@ -62,9 +601,9 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Audio Quality Degradation from Colombia to a Subset of Twilio Phone Numbers",
+   "title": "Voice Call Audio Quality Degradation Between Twilio and Multiple Networks in Colombia",
    "severity": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started_at": "2026-12-14T15:34:11Z",
    "resolved_at": null,
    "duration_min": null,
@@ -72,6 +611,21 @@
     "Voice, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-14T23:07:39Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls between Twilio and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-14T19:48:17Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation between a subset of Twilio Phone Numbers and network subscribers in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-14T18:45:59Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers in Colombia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-14T16:42:01Z",
      "status": "identified",
@@ -128,14 +682,19 @@
    "kind": "feed",
    "title": "Service Degradation Affecting Zoom billing & payments pages.",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-14T10:39:26Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-15T01:51:56Z",
+   "duration_min": 912,
    "components": [
     "Zoom Subscriptions"
    ],
    "updates": [
+    {
+     "at": "2026-12-15T01:51:56Z",
+     "status": "resolved",
+     "body": "This incident has been resolved and the affected services have been restored."
+    },
     {
      "at": "2026-12-14T11:36:06Z",
      "status": "monitoring",
@@ -212,14 +771,19 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to GrameenPhone Bangladesh",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-14T09:48:47Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-14T19:48:40Z",
+   "duration_min": 599,
    "components": [
     "SMS, APAC"
    ],
    "updates": [
+    {
+     "at": "2026-12-14T19:48:40Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to GrameenPhone network subscribers in Bangladesh is operating normally."
+    },
     {
      "at": "2026-12-14T16:56:25Z",
      "status": "monitoring",
@@ -254,12 +818,17 @@
    "kind": "feed",
    "title": "Search errors for some users",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-14T09:46:01Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-15T02:39:08Z",
+   "duration_min": 1013,
    "components": [],
    "updates": [
+    {
+     "at": "2026-12-15T02:39:08Z",
+     "status": "resolved",
+     "body": "Search has fully recovered, and users should no longer experience errors. We mitigated the issue by rolling back a change."
+    },
     {
      "at": "2026-12-14T10:26:36Z",
      "status": "monitoring",
@@ -622,7 +1191,7 @@
     {
      "at": "2026-12-13T21:00:32Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On December 13, 2026, from 17:25 through 19:23 UTC, some requests to the webhooks REST API were slow or failed. About 0.54% of requests to the webhooks REST API failed during this period, with a peak one-minute failure rate of 1.65%. Webhook delivery itself was not affected. The requests were slowed by degraded read performance in one region of our cloud database provider. We mitigated the impact by moving reads to a healthy region. We are working to improve our regional failure detection and failover process to reduce time to mitigation."
     },
     {
      "at": "2026-12-13T19:47:00Z",
@@ -762,14 +1331,19 @@
    "kind": "feed",
    "title": "Voice Call Failures From Network Subscriber to a Subset of Twilio Israel Phone Numbers",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-13T17:30:52Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-14T23:47:49Z",
+   "duration_min": 1816,
    "components": [
     "PSTN"
    ],
    "updates": [
+    {
+     "at": "2026-12-14T23:47:49Z",
+     "status": "resolved",
+     "body": "We are no longer experiencing voice call failures from network subscribers in Israel to a subset of Twilio Israel Phone Numbers. This incident has been resolved."
+    },
     {
      "at": "2026-12-14T12:36:38Z",
      "status": "monitoring",

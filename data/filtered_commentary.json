@@ -1,6 +1,13 @@
 {
- "dropped_count": 61,
+ "dropped_count": 62,
  "dropped": [
+  {
+   "published": "2026-12-14",
+   "title": "Why does Microsoft Azure keep going down? The storage outage fits a familiar pattern",
+   "outlet": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaHMtLUgzWmU5N3owbm9uSGRBdW9SeTZkejdseGVlMHQwUjdyRUIxckhFZUJDcHJvMDU4OF9RSklpRzZLTmZZQXp4VGZ3MU1LQWV5UUN5ajdBZnhIY3NaRnRybnktdXZMM3NnMU1xV3hXODc4SUMxNHJMdTVHbTlzQ0UyWllSUHFIWFVTcXA4OE1vYXdPXzQxVk1GcXdVYjJ5YjJCLXFwdEo?oc=5",
+   "matched": "Why do"
+  },
   {
    "published": "2026-12-10",
    "title": "Why does GitHub keep going down? 12 incidents in December so far, during its move to Azure",
@@ -429,8 +436,24 @@
    "matched": "How to "
   }
  ],
- "evidence_only_count": 128,
+ "evidence_only_count": 130,
  "evidence_only": [
+  {
+   "published": "2026-12-14",
+   "title": "Is Microsoft Down? Outlook, Teams and Excel Users Report Problems as Microsoft Confirms Outage",
+   "outlet": "Men's Journal",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdDdBOUVpMTZFc3FJRXJXd2VMbEoyNkd0WFM4c0xYaUhCeUI2eFREUGFDajE0OUtYZ0xKa0JEeHBDTkxiQXpiWDlCOGRqd2JSa1dTemF0ZXk4Umd6UTNhakw1aGR6WTFfdF9FNE1raThPR1pvNVNRSjAyaUlhVkMxeU15SEFkQQ?oc=5",
+   "matched": "Is Microsoft Down?",
+   "brand": "Microsoft"
+  },
+  {
+   "published": "2026-12-14",
+   "title": "Telegram down today? Users report issues as WhatsApp, Facebook, Instagram face outage; Microsoft Azure hit",
+   "outlet": "The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPZGtJVHp0d0VrVU5OMUZUV2EwRDE3M0VSMHVGN054MlRFUF8ta01lVjBBUFgxbFN5N2MzODFyMkRad0pHUjdldGVzMzZkVldBZWZOems1d0tBQ0wyd3lhcUVldGVwSHVqN3Brc3R6QVNGZTNCblZSNXo0VXFxVGxZcWg2ck04eHUtSEJPSW1nNS1XQmkyeWNNb05tdW8weFdydVZPQjZMYkJaVS1WVG5aeWV4VnROdzBCbUtUa1FZRi1kUVVoWTJpWm1mWEFBajRoTW12cXlXMWp6TkZtcF9BZndpOGJUa0hnQTdYRzcwMDgxNDV5RUdBeklKMUpTSEM4S0UyYmt4NlVyR2RFT1FCdUhzV2lVbmQ40gGeAkFVX3lxTE12OEd4amhOYVJreVgzanI4VGJwTlp1aG9EMEx1RHlBemNrbEQ3ejJ6TGIyMl9UUnpxR3E5YVY1UXd4dVJZT3ZvcnRVX2pyYVRHZnZ2VHlUaHg2TUhtZjlwcmhuVGs2MVpqX0VHUWxZeXhMWjNmRDdXSzVlajU2WUNkNTl2TGVzckRubnRKV2tUYVZQdGJOZ19nTlEwMUZzcmR3elVYYTR5a1EwMncwX2pELW9tSG1IcmNDcTdUbEU5aWs2Uk9Qa1FPQ0NwNzVmeEhNcTlTaldCbWpFSmpzdjdDdDQ0Ym16U3VXVWxrV2tyMEFFMWZxdkVpSGoyMGxTbUdUV2VYOHE2bU9JNl9uNElsSEdOZ0NvTzRCS1NrWHc?oc=5",
+   "matched": "down today?",
+   "brand": "Microsoft"
+  },
   {
    "published": "2026-12-14",
    "title": "IndiGo Flight Cancelled? Check If Your Flight Is On The Affected List Amid Microsoft Outage",

@@ -1,8 +1,8 @@
 {
  "window_days": 90,
  "min_severity": "major",
- "total": 81,
- "per_week_avg": 6.3,
+ "total": 83,
+ "per_week_avg": 6.46,
  "by_service": [
   [
    "GitHub",
@@ -10,7 +10,7 @@
   ],
   [
    "Box",
-   10
+   12
   ],
   [
    "Discord",
@@ -76,7 +76,7 @@
  "by_category": [
   [
    "saas",
-   29
+   31
   ],
   [
    "developer",
@@ -159,12 +159,16 @@
   [
    "2026-W50",
    5
+  ],
+  [
+   "2026-W51",
+   2
   ]
  ],
  "by_cause": [
   [
    "unknown",
-   37
+   39
   ],
   [
    "software-change",
@@ -187,19 +191,19 @@
    2
   ]
  ],
- "cause_known_pct": 54.3,
+ "cause_known_pct": 53.0,
  "by_weekday": [
   [
    "Wed",
    19
   ],
   [
-   "Mon",
-   16
+   "Tue",
+   17
   ],
   [
-   "Tue",
-   15
+   "Mon",
+   16
   ],
   [
    "Thu",
@@ -219,7 +223,7 @@
   ]
  ],
  "median_duration_min": {
-  "Box": 88,
+  "Box": 74,
   "Notion": 186,
   "GitHub": 67,
   "Squarespace": 65,
