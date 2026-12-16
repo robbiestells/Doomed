@@ -1,7 +1,51 @@
 {
- "generated_at": "2026-12-16T07:00:09Z",
- "count": 310,
+ "generated_at": "2026-12-16T18:02:41Z",
+ "count": 311,
  "events": [
+  {
+   "key": "asana:zj6gycl1rsfz",
+   "source": "asana",
+   "service": "Asana",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Partial APP and API outage",
+   "severity": "major",
+   "status": "resolved",
+   "started_at": "2026-12-16T15:02:31Z",
+   "resolved_at": "2026-12-16T15:14:24Z",
+   "duration_min": 11,
+   "components": [
+    "App",
+    "API"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-16T15:14:24Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-16T15:02:31Z",
+     "status": "identified",
+     "body": "There is a partial outage affecting the App and API components for some customers in our US region. Our team has identified the source of the outage and is currently working on mitigating and resolving the issues."
+    }
+   ],
+   "url": "https://stspg.io/gjxtf76bzncb",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "brand": null,
+   "sources": [
+    "status-page"
+   ],
+   "articles": 0,
+   "first_reported": "2026-12-16",
+   "last_reported": "2026-12-16",
+   "ai_link": "none",
+   "ai_evidence": null,
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
   {
    "key": "box:39p89slnlhcz",
    "source": "box",
@@ -129,7 +173,7 @@
    "service": "Box",
    "category": "saas",
    "kind": "feed",
-   "title": "[Medium] Issues with Box for Office",
+   "title": "[Medium] Issues with Microsoft Office integrations, Notes and JWT logins",
    "severity": "major",
    "status": "resolved",
    "started_at": "2026-12-13T17:49:29Z",
