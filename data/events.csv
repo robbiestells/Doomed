@@ -1,4 +1,5 @@
 first_reported,last_reported,service,category,title,severity,cause,cause_basis,ai_link,ai_service_affected,ai_evidence,articles,sources,key
+2026-12-16,2026-12-16,Box,saas,[Critical] Issue with Microsoft Online Powerpoint,critical,unknown,,none,False,,0,status-page,box:lj0jgbgc18tp
 2026-12-16,2026-12-16,Asana,saas,Partial APP and API outage,major,unknown,,none,False,,0,status-page,asana:zj6gycl1rsfz
 2026-12-15,2026-11-25,Box,saas,[Medium] Issue with Events API,major,unknown,,none,False,,0,status-page,box:39p89slnlhcz
 2026-12-15,2026-12-15,Box,saas,[Critical] Issue with Zip Downloads,critical,unknown,,none,False,,0,status-page,box:cj5qqnq1r88w
@@ -45,7 +46,7 @@ first_reported,last_reported,service,category,title,severity,cause,cause_basis,a
 2026-11-13,2026-11-13,GitHub,developer,Incident with Pull Requests,major,config-change,provider,none,False,,0,status-page,github:1xzmt89vv61l
 2026-11-13,2026-11-22,FAA,transport,FAA ground stop sparks cyberattack questions. Here’s what officials are saying,reported,network,press,none,False,,15,news,news:FAA:2026-11-13
 2026-11-13,2026-11-15,Google Cloud,cloud,CNA938 Rewind - Google Cloud outage exposes risks: Are banks too dependent on Big Tech?,reported,unknown,,none,False,,4,news,news:Google Cloud:2026-11-13
-2026-11-12,2026-11-14,Microsoft 365 / Outlook,saas,"Outlook, Teams, Copilot outage; secure-connection process overwhelmed on servers",critical,software-change,override,cited-cause,True,Microsoft president warns of ongoing tech outages due to AI security threats,909,manual|news,manual:2026-11-12-microsoft-365
+2026-11-12,2026-11-14,Microsoft 365 / Outlook,saas,"Outlook, Teams, Copilot outage; secure-connection process overwhelmed on servers",critical,software-change,override,cited-cause,True,Microsoft president warns of ongoing tech outages due to AI security threats,933,manual|news,manual:2026-11-12-microsoft-365
 2026-11-11,2026-11-11,GitHub,developer,"Impact across multiple GitHub products including Actions, Pages, and Copilot products.",critical,software-change,provider,none,True,,0,status-page,github:dvy0t3mvh1lg
 2026-11-10,2026-11-10,Notion,saas,Some Notion Agent sessions may hang or stop updating,major,unknown,,none,False,,0,status-page,notion:01M73GD2431C577QYYH7W6TMNQ
 2026-11-10,2026-11-10,GitHub,developer,Incident with Git Operations and Pull Requests,critical,capacity-overload,provider,none,False,,0,status-page,github:hnf21m9jkl3c

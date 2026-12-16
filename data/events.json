@@ -1,7 +1,60 @@
 {
- "generated_at": "2026-12-16T18:02:41Z",
- "count": 311,
+ "generated_at": "2026-12-16T20:25:52Z",
+ "count": 312,
  "events": [
+  {
+   "key": "box:lj0jgbgc18tp",
+   "source": "box",
+   "service": "Box",
+   "category": "saas",
+   "kind": "feed",
+   "title": "[Critical] Issue with Microsoft Online Powerpoint",
+   "severity": "critical",
+   "status": "identified",
+   "started_at": "2026-12-16T18:19:43Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Microsoft Office Integration"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-16T19:24:29Z",
+     "status": "identified",
+     "body": "We are continuing to work on a fix for this issue."
+    },
+    {
+     "at": "2026-12-16T19:23:51Z",
+     "status": "identified",
+     "body": "Our team has identified the underlying cause of this issue and is working to take remediating steps. The next update will be provided at 7:30 PM PST."
+    },
+    {
+     "at": "2026-12-16T18:20:21Z",
+     "status": "investigating",
+     "body": "We are continuing to investigate this issue."
+    },
+    {
+     "at": "2026-12-16T18:19:43Z",
+     "status": "investigating",
+     "body": "Our team is investigating an issue with Microsoft Powerpoint Online. Users may encounter errors while opening Powerpoint files via Microsoft Online. We will provide additional information as it becomes available."
+    }
+   ],
+   "url": "https://stspg.io/tc4rmlwp1092",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "brand": null,
+   "sources": [
+    "status-page"
+   ],
+   "articles": 0,
+   "first_reported": "2026-12-16",
+   "last_reported": "2026-12-16",
+   "ai_link": "none",
+   "ai_evidence": null,
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
   {
    "key": "asana:zj6gycl1rsfz",
    "source": "asana",
@@ -2381,7 +2434,7 @@
     "manual",
     "news"
    ],
-   "articles": 909,
+   "articles": 933,
    "first_reported": "2026-11-12",
    "last_reported": "2026-11-14",
    "other_industry": true,

@@ -1,7 +1,81 @@
 {
- "generated_at": "2026-12-16T18:02:41Z",
- "count": 1329,
+ "generated_at": "2026-12-16T20:25:47Z",
+ "count": 1331,
  "incidents": [
+  {
+   "key": "box:lj0jgbgc18tp",
+   "source": "box",
+   "service": "Box",
+   "category": "saas",
+   "kind": "feed",
+   "title": "[Critical] Issue with Microsoft Online Powerpoint",
+   "severity": "critical",
+   "status": "identified",
+   "started_at": "2026-12-16T18:19:43Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Microsoft Office Integration"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-16T19:24:29Z",
+     "status": "identified",
+     "body": "We are continuing to work on a fix for this issue."
+    },
+    {
+     "at": "2026-12-16T19:23:51Z",
+     "status": "identified",
+     "body": "Our team has identified the underlying cause of this issue and is working to take remediating steps. The next update will be provided at 7:30 PM PST."
+    },
+    {
+     "at": "2026-12-16T18:20:21Z",
+     "status": "investigating",
+     "body": "We are continuing to investigate this issue."
+    },
+    {
+     "at": "2026-12-16T18:19:43Z",
+     "status": "investigating",
+     "body": "Our team is investigating an issue with Microsoft Powerpoint Online. Users may encounter errors while opening Powerpoint files via Microsoft Online. We will provide additional information as it becomes available."
+    }
+   ],
+   "url": "https://stspg.io/tc4rmlwp1092",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:p99730j8ttvg",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Elevated write errors for R2 Object Storage",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-16T18:10:34Z",
+   "resolved_at": "2026-12-16T19:45:38Z",
+   "duration_min": 95,
+   "components": [
+    "R2"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-16T19:45:38Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-16T18:10:34Z",
+     "status": "monitoring",
+     "body": "Some customers experienced intermittent errors when uploading objects to R2 in the San Jose and Phoenix storage regions. Write error rates have returned to normal, and we are monitoring for recurrence."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/p99730j8ttvg",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "cloudflare:228mnyxy3xlo",
    "source": "cloudflare",
@@ -10,12 +84,17 @@
    "kind": "feed",
    "title": "Magic Transit packet loss in S\u00e3o Paulo",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-16T16:20:39Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-16T18:12:19Z",
+   "duration_min": 111,
    "components": [],
    "updates": [
+    {
+     "at": "2026-12-16T18:12:19Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
     {
      "at": "2026-12-16T16:51:10Z",
      "status": "monitoring",
@@ -390,13 +469,23 @@
    "title": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
    "severity": "minor",
    "status": "identified",
-   "started_at": "2026-12-15T18:26:27Z",
+   "started_at": "2026-12-15T17:48:06Z",
    "resolved_at": null,
    "duration_min": null,
    "components": [
     "Zoom Contact Center"
    ],
    "updates": [
+    {
+     "at": "2026-12-16T18:40:48Z",
+     "status": "identified",
+     "body": "We are continuing to work on a fix for this issue."
+    },
+    {
+     "at": "2026-12-16T18:32:02Z",
+     "status": "identified",
+     "body": "We continue to work with our underlying vendor on an issue affecting a subset of Windows client users receiving inbound calls. These customers may be impacted by the recent Microsoft Edge update (version 159.) As a workaround, users can switch to the Chrome web client while we continue working toward a permanent fix.\n\nWe will keep you informed with timely updates as progress is made.\n\nThank you for your patience."
+    },
     {
      "at": "2026-12-15T18:26:27Z",
      "status": "identified",
@@ -405,13 +494,13 @@
     {
      "at": "2026-12-15T17:48:06Z",
      "status": "investigating",
-     "body": "We are currently investigating an issue affecting Inbound Calls for Zoom Contact Center in US region. \n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
+     "body": "We are currently investigating an issue affecting Inbound Calls for Zoom Contact Center. \n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
     }
    ],
    "url": "https://stspg.io/4tpr1q19vhv8",
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null
+   "cause": "third-party",
+   "cause_basis": "provider",
+   "cause_evidence": "...We continue to work with our underlying vendor on an issue affecting a subset of Windows client..."
   },
   {
    "key": "vercel:k7gbhq72cbbr",
@@ -1260,6 +1349,16 @@
     "Voice, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-16T20:19:17Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation between Twilio Phone Numbers and network subscribers on multiple networks in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-16T18:16:56Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation between Twilio Phone Numbers and network subscribers on multiple networks in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-16T17:11:22Z",
      "status": "identified",
@@ -9342,8 +9441,8 @@
    "resolved_at": "2026-11-30T23:47:49Z",
    "duration_min": 16,
    "components": [
-    "Workers",
     "Dashboard",
+    "Workers",
     "API"
    ],
    "updates": [
