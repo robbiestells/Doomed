@@ -1,6 +1,12 @@
 {
- "count": 31,
+ "count": 32,
  "events": [
+  {
+   "key": "vercel:k7gbhq72cbbr",
+   "service": "Vercel",
+   "title": "Errors sending notifications",
+   "first_reported": "2026-12-15"
+  },
   {
    "key": "vercel:l0msz49j1f81",
    "service": "Vercel",

@@ -1,7 +1,43 @@
 {
- "generated_at": "2026-12-15T14:04:02Z",
- "count": 309,
+ "generated_at": "2026-12-16T05:14:36Z",
+ "count": 310,
  "events": [
+  {
+   "key": "box:39p89slnlhcz",
+   "source": "box",
+   "service": "Box",
+   "category": "saas",
+   "kind": "feed",
+   "title": "[Medium] Issue with Events API",
+   "severity": "major",
+   "status": "resolved",
+   "started_at": "2026-12-15T18:50:51Z",
+   "resolved_at": "2026-11-25T18:00:00Z",
+   "duration_min": -28850,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-11-25T18:00:00Z",
+     "status": "resolved",
+     "body": "From approximately 10:15 AM to 12:00 PM US Pacific time, we observed a delay impacting the Box Events API. Our systems automatically detected and our teams took action to correct the underlying issue. There is no current impact. If you are experiencing any issues, please contact Box Support at https://support.box.com."
+    }
+   ],
+   "url": "https://stspg.io/vfrp5rxrdfn8",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "brand": null,
+   "sources": [
+    "status-page"
+   ],
+   "articles": 0,
+   "first_reported": "2026-12-15",
+   "last_reported": "2026-11-25",
+   "ai_link": "none",
+   "ai_evidence": null,
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
   {
    "key": "box:cj5qqnq1r88w",
    "source": "box",
@@ -367,9 +403,9 @@
    "title": "Apple recovering from major outage as Cloudflare suffers brief system failure",
    "first_reported": "2026-12-08",
    "last_reported": "2026-12-10",
-   "articles": 49,
+   "articles": 51,
    "evidence_pages": 7,
-   "outlets": 44,
+   "outlets": 45,
    "cause": "unknown",
    "cause_basis": null,
    "cause_evidence": null,
@@ -2301,7 +2337,7 @@
     "manual",
     "news"
    ],
-   "articles": 887,
+   "articles": 909,
    "first_reported": "2026-11-12",
    "last_reported": "2026-11-14",
    "other_industry": true,

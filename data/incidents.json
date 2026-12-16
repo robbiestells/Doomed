@@ -1,7 +1,372 @@
 {
- "generated_at": "2026-12-15T14:04:02Z",
- "count": 1314,
+ "generated_at": "2026-12-16T05:14:30Z",
+ "count": 1324,
  "incidents": [
+  {
+   "key": "twilio:9lythkzxljb3",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from a Subset of Twilio Phone Numbers to Brisanet Brazil",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-15T23:38:33Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Latin America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-16T05:02:54Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from a subset of Twilio Phone Numbers to Brisanet network subscribers in Brazil and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-16T02:49:22Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from a subset of Twilio Phone Numbers to Brisanet network subscribers in Brazil and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-16T00:39:01Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Phone Numbers to Brisanet network subscribers in Brazil. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T23:38:33Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Phone Numbers to Brisanet network subscribers in Brazil. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/zcy1880828x3",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:hrq93mdwsb9c",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Degraded Voice and SMS Services to Colombia",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-15T22:49:41Z",
+   "resolved_at": "2026-12-15T22:49:41Z",
+   "duration_min": 0,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-15T22:49:41Z",
+     "status": "resolved",
+     "body": "Twilio Voice and Messaging (SMS) Services were degraded for 191 minutes between 11:30 AM and 2:41 PM Pacific Time on 12/15/2026. During this period of time customers may have experienced voice call failures and SMS delivery delays on a subset of landline, mobile, and short code numbers routed to Telefonica in Colombia. The issue has now been resolved."
+    }
+   ],
+   "url": "https://stspg.io/9rwt6wrncz7z",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:4zqhgc4qwx9q",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Mexico",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-15T21:58:13Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Voice, Latin America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-16T01:18:25Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from a subset of Twilio Phone Numbers to network subscribers in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T23:17:53Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from a subset of Twilio Phone Numbers to network subscribers in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T22:16:51Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from a subset of Twilio Phone Numbers to network subscribers in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T21:58:14Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing voice call post dial delay from a subset of Twilio Phone Numbers to network subscribers in Mexico. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/jtf1q03fjf6t",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "openai:01M9XP3AVEKE64AMNNWTR9T4TC",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Some private plugin skills may not load in ChatGPT",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-15T20:25:28Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-16T01:56:12Z",
+     "status": "identified",
+     "body": "We\u2019ve started rolling out a fix. Some users may still have trouble loading private plugin skills while the rollout continues. We\u2019ll share another update as the rollout progresses."
+    },
+    {
+     "at": "2026-12-15T20:25:28Z",
+     "status": "identified",
+     "body": "We are aware of an issue that may prevent ChatGPT from loading instructions for some private plugin skills, even when they appear installed. We have identified the root cause and are rolling out a fix. We will provide another update as the rollout progresses."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01M9XP3AVEKE64AMNNWTR9T4TC",
+   "cause": "software-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...e trouble loading private plugin skills while the rollout continues. We\u2019ll share another update as the roll..."
+  },
+  {
+   "key": "box:39p89slnlhcz",
+   "source": "box",
+   "service": "Box",
+   "category": "saas",
+   "kind": "feed",
+   "title": "[Medium] Issue with Events API",
+   "severity": "major",
+   "status": "resolved",
+   "started_at": "2026-12-15T18:50:51Z",
+   "resolved_at": "2026-11-25T18:00:00Z",
+   "duration_min": -28850,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-11-25T18:00:00Z",
+     "status": "resolved",
+     "body": "From approximately 10:15 AM to 12:00 PM US Pacific time, we observed a delay impacting the Box Events API. Our systems automatically detected and our teams took action to correct the underlying issue. There is no current impact. If you are experiencing any issues, please contact Box Support at https://support.box.com."
+    }
+   ],
+   "url": "https://stspg.io/vfrp5rxrdfn8",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:opouehn312z5",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Cloudflare Workers API Error",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-15T18:34:23Z",
+   "resolved_at": "2026-12-15T18:47:31Z",
+   "duration_min": 13,
+   "components": [
+    "Workers"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-15T18:47:31Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-15T18:42:00Z",
+     "status": "monitoring",
+     "body": "API is recovering"
+    },
+    {
+     "at": "2026-12-15T18:34:23Z",
+     "status": "identified",
+     "body": "Cloudflare identified an increased errors when interacting with Workers API and Workers configuration in the dashboard. Customers might experience longer wait times on Workers endpoints, particularly when deploying a script. Workers that are already running in production are not affected. More updates to follow shortly."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/opouehn312z5",
+   "cause": "software-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...ait times on Workers endpoints, particularly when deploying a script. Workers that are already running in..."
+  },
+  {
+   "key": "zoom:4pdgpnr84hfs",
+   "source": "zoom",
+   "service": "Zoom",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-15T18:26:27Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Zoom Contact Center"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-15T18:26:27Z",
+     "status": "identified",
+     "body": "We have identified the root cause of an issue affecting a subset of Windows client users receiving inbound calls. These customers may be impacted by the recent Microsoft Edge update (version 159). As a workaround, users can switch to the Chrome web client while we continue working toward a permanent fix.\n\nOur team is actively working on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+    },
+    {
+     "at": "2026-12-15T17:48:06Z",
+     "status": "investigating",
+     "body": "We are currently investigating an issue affecting Inbound Calls for Zoom Contact Center in US region. \n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
+    }
+   ],
+   "url": "https://stspg.io/4tpr1q19vhv8",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "vercel:k7gbhq72cbbr",
+   "source": "vercel",
+   "service": "Vercel",
+   "category": "cloud",
+   "kind": "feed",
+   "title": "Errors sending notifications",
+   "severity": "major",
+   "status": "resolved",
+   "started_at": "2026-12-15T17:20:04Z",
+   "resolved_at": "2026-12-15T19:30:15Z",
+   "duration_min": 130,
+   "components": [
+    "Dashboard",
+    "API"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-15T19:30:15Z",
+     "status": "resolved",
+     "body": "Notifications, setup for multi-factor authentication (MFA), MFA recovery codes, and account deletions remain recovered.\n\nWe are working to notify a subset of affected customers and resend missing notifications."
+    },
+    {
+     "at": "2026-12-15T18:24:46Z",
+     "status": "monitoring",
+     "body": "Notifications have recovered and new notifications are continuing to be sent out. We are continuing to investigate the status of notifications that were attempted during the impact period and will provide another update shortly."
+    },
+    {
+     "at": "2026-12-15T18:01:00Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and new notifications are being sent out. We are investigating the status of notifications that were attempted during the impacted period, and we will share more details when they are available."
+    },
+    {
+     "at": "2026-12-15T17:20:04Z",
+     "status": "identified",
+     "body": "We have identified an issue causing notifications to fail to send. This began at approximately 16:28 UTC and affects all notifications. Some customers may also see errors when they set up multi-factor authentication (MFA), generate new MFA recovery codes, or request account deletion.\n\nWe are working on a fix and will share updates as they become available."
+    }
+   ],
+   "url": "https://stspg.io/zmk08z76blrl",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:7lw1kj3y849x",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Voice Call Audio Quality Degradation from Portugal to a Subset of Twilio Phone Numbers",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-15T17:03:11Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Voice, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-16T01:54:36Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from network subscribers in Portugal to a subset of Twilio Phone Numbers and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T21:48:36Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from network subscribers in Portugal to a subset of Twilio Phone Numbers and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T19:46:57Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from network subscribers in Portugal to a subset of Twilio Phone Numbers and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T18:38:50Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation from network subscribers in Portugal to a subset of Twilio Phone Numbers. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T17:38:08Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation from network subscribers in Portugal to a subset of Twilio Phone Numbers. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T17:09:59Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation from network subscribers to a subset of Twilio Portugal Phone Numbers. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T17:03:12Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation from network subscribers to a subset of Twilio Portugal Phone Numbers. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/p4l802tp50rk",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:v7x1svm4k0n6",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "AI Gateway Meta models returning 503 errors",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-15T16:23:22Z",
+   "resolved_at": "2026-12-15T23:22:36Z",
+   "duration_min": 419,
+   "components": [
+    "AI Gateway"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-15T23:22:36Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-15T16:23:22Z",
+     "status": "investigating",
+     "body": "We are currently investigating an issue where requests to Meta models through AI Gateway unified billing are returning 503 errors. \nOur team is currently investigating this issue."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/v7x1svm4k0n6",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "openai:01M9WHGEF3X6GW7EP189WBZ7A3",
    "source": "openai",
@@ -209,14 +574,29 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to Telenor Pakistan",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-15T03:07:45Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-15T21:36:38Z",
+   "duration_min": 1108,
    "components": [
     "SMS, APAC"
    ],
    "updates": [
+    {
+     "at": "2026-12-15T21:36:38Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Telenor network subscribers in Pakistan is operating normally."
+    },
+    {
+     "at": "2026-12-15T20:13:09Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Telenor network subscribers in Pakistan and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T18:07:28Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Telenor network subscribers in Pakistan and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-15T03:12:52Z",
      "status": "identified",
@@ -401,7 +781,7 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Event Webhook Delays or Expired",
+   "title": "Event Webhook Delays or Expires",
    "severity": "minor",
    "status": "identified",
    "started_at": "2026-12-14T22:26:27Z",
@@ -411,6 +791,16 @@
     "Event Webhooks"
    ],
    "updates": [
+    {
+     "at": "2026-12-16T01:21:58Z",
+     "status": "identified",
+     "body": "We have identified the issue of delayed or expired Event Webhook posts for some customers with shared destination endpoints. Some webhook posts may continue to arrive later than expected while we work toward a complete fix. As a workaround, customers may contact Support to request an export of affected events for a limited time. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T21:02:45Z",
+     "status": "identified",
+     "body": "We have identified the issue of delayed or expired Event Webhook posts for customers with shared destination endpoints. Some webhook posts may continue to arrive later than expected while we work toward a complete fix. As a workaround, affected customers may contact Support to request an export of event data for a limited timeframe. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-15T01:57:44Z",
      "status": "identified",
@@ -435,7 +825,7 @@
    "url": "https://stspg.io/d000jmrv6mqf",
    "cause": "config-change",
    "cause_basis": "provider",
-   "cause_evidence": "...We have identified the issue of delayed or expired Event Webhook posts for customers with shared des..."
+   "cause_evidence": "...We have identified the issue of delayed or expired Event Webhook posts for some customers with share..."
   },
   {
    "key": "zoom:v3tgxdp1pfn5",
@@ -517,14 +907,25 @@
    "kind": "feed",
    "title": "MMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in United States",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-14T19:55:48Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-15T21:08:35Z",
+   "duration_min": 1512,
    "components": [
+    "MMS Long Code, North America",
     "MMS Long Code, North America"
    ],
    "updates": [
+    {
+     "at": "2026-12-15T21:08:35Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and MMS delivery from a subset of Twilio Long Codes to network subscribers on affected networks in the United States is operating normally."
+    },
+    {
+     "at": "2026-12-15T19:07:19Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in MMS delivery from a subset of Twilio Long Codes to network subscribers on multiple networks in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-15T07:31:02Z",
      "status": "identified",
@@ -651,7 +1052,7 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Audio Quality Degradation Between Twilio and Multiple Networks in Colombia",
+   "title": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
    "severity": "minor",
    "status": "monitoring",
    "started_at": "2026-12-14T15:34:11Z",
@@ -661,6 +1062,36 @@
     "Voice, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-16T04:06:08Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T23:57:11Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T21:54:47Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T17:52:19Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T15:51:40Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-15T14:45:57Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation between a subset of Twilio Phone Numbers and network subscribers in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-14T23:07:39Z",
      "status": "monitoring",
@@ -2440,21 +2871,21 @@
    "title": "Incident with Multiple GitHub Services",
    "severity": "none",
    "status": "resolved",
-   "started_at": "2026-12-10T16:44:29Z",
+   "started_at": "2026-12-10T16:00:00Z",
    "resolved_at": "2026-12-10T16:00:00Z",
-   "duration_min": -44,
+   "duration_min": 0,
    "components": [],
    "updates": [
     {
      "at": "2026-12-10T16:00:00Z",
      "status": "resolved",
-     "body": "Between 15:47-15:50 UTC, user may have experienced errors across many of our services including GitHub.com, Actions, APIs. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On December 10, 2026, between 15:47 and 15:51 UTC, users experienced errors across GitHub.com, the REST and GraphQL APIs, Git operations over HTTPS, GitHub Actions, GitHub Pages, and package registries. On average, 18% of API requests and 25% of web requests failed, peaking at 60% and 65% respectively at 15:48 UTC. About 0.16% of Actions workflow runs failed to start or complete.\n\nA brief network disruption in one of our regions overloaded the internal DNS service in several of our application clusters. Services in those clusters could not reach their dependencies until DNS recovered. Service recovered automatically by 15:51 UTC.\n\nWe have since increased the capacity of our internal DNS service in the affected region and enabled it to scale based on memory pressure. We are also reducing how much DNS traffic our applications generate during network disruptions and improving our alerting so we detect this failure faster."
     }
    ],
    "url": "https://stspg.io/hq5y3z9g58bs",
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null
+   "cause": "config-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...ion in one of our regions overloaded the internal DNS service in several of our application clusters. S..."
   },
   {
    "key": "twilio:71b9qjs66nfj",
@@ -9242,16 +9673,86 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt",
+   "title": "Voice Call Post Dial Delay From Twilio Phone Numbers to Egypt",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-11-30T13:45:49Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-15T21:39:21Z",
+   "duration_min": 22073,
    "components": [
     "Voice, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-15T21:39:21Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and voice calls from Twilio Phone Numbers to network subscribers in Egypt are operating normally."
+    },
+    {
+     "at": "2026-12-15T19:32:14Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from Twilio Phone Numbers to Vodafone network subscribers in Egypt and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-14T10:35:30Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-14T08:35:01Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-14T07:31:41Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-13T10:52:54Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Egypt and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-12T18:52:21Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Egypt and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-12T10:51:41Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Egypt and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-12T06:51:20Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Egypt and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-12T04:50:52Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Egypt and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-11T22:36:08Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-10T22:35:29Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-09T22:34:59Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-08T22:33:19Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Egypt. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-07T22:32:55Z",
      "status": "identified",
