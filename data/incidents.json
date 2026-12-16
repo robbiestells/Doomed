@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:14:30Z",
+ "generated_at": "2026-12-16T07:00:08Z",
  "count": 1324,
  "incidents": [
   {
@@ -75,7 +75,7 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Mexico",
+   "title": "Voice Call Post Dial Delay From a Subset of Twilio Phone Numbers to Mexico",
    "severity": "minor",
    "status": "identified",
    "started_at": "2026-12-15T21:58:13Z",
@@ -85,6 +85,11 @@
     "Voice, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-16T05:18:53Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from a subset of Twilio Phone Numbers to network subscribers in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-16T01:18:25Z",
      "status": "identified",
@@ -119,12 +124,17 @@
    "kind": "feed",
    "title": "Some private plugin skills may not load in ChatGPT",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-15T20:25:28Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-16T06:57:32Z",
+   "duration_min": 632,
    "components": [],
    "updates": [
+    {
+     "at": "2026-12-16T06:57:32Z",
+     "status": "resolved",
+     "body": "All affected services are operating normally again. We\u2019re sorry for the disruption, and we appreciate your patience."
+    },
     {
      "at": "2026-12-16T01:56:12Z",
      "status": "identified",
@@ -723,12 +733,17 @@
    "kind": "feed",
    "title": "Delays opening and sharing files in ChatGPT",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-14T23:26:17Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-16T05:50:02Z",
+   "duration_min": 1823,
    "components": [],
    "updates": [
+    {
+     "at": "2026-12-16T05:50:02Z",
+     "status": "resolved",
+     "body": "All affected services are operating normally again. We\u2019re sorry for the disruption, and we appreciate your patience."
+    },
     {
      "at": "2026-12-15T01:35:11Z",
      "status": "monitoring",
@@ -781,9 +796,9 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Event Webhook Delays or Expires",
+   "title": "Event Webhook Delays and Expires",
    "severity": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started_at": "2026-12-14T22:26:27Z",
    "resolved_at": null,
    "duration_min": null,
@@ -791,6 +806,11 @@
     "Event Webhooks"
    ],
    "updates": [
+    {
+     "at": "2026-12-16T06:46:35Z",
+     "status": "monitoring",
+     "body": "We have observed the recovery of event webhook. For webhook posts that expired during the impact window, customers may request a data export for a limited timeframe through Support. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-16T01:21:58Z",
      "status": "identified",
@@ -825,7 +845,7 @@
    "url": "https://stspg.io/d000jmrv6mqf",
    "cause": "config-change",
    "cause_basis": "provider",
-   "cause_evidence": "...We have identified the issue of delayed or expired Event Webhook posts for some customers with share..."
+   "cause_evidence": "...recovery of event webhook. For webhook posts that expired during the impact window, customers may request a..."
   },
   {
    "key": "zoom:v3tgxdp1pfn5",
