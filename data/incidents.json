@@ -1,7 +1,52 @@
 {
- "generated_at": "2026-12-16T20:25:47Z",
- "count": 1331,
+ "generated_at": "2026-12-17T00:15:11Z",
+ "count": 1332,
  "incidents": [
+  {
+   "key": "github:d3qyz0m9fr1n",
+   "source": "github",
+   "service": "GitHub",
+   "category": "developer",
+   "kind": "feed",
+   "title": "Disruption with some GitHub services due to Docker outage",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-16T21:05:45Z",
+   "resolved_at": "2026-12-16T21:48:33Z",
+   "duration_min": 42,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-16T21:48:33Z",
+     "status": "resolved",
+     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+    },
+    {
+     "at": "2026-12-16T21:41:35Z",
+     "status": "monitoring",
+     "body": "The degradation has been mitigated. We are monitoring to ensure stability."
+    },
+    {
+     "at": "2026-12-16T21:41:30Z",
+     "status": "investigating",
+     "body": "We are seeing recovery in affected GitHub Actions runs. We are continuing to monitor for full recovery."
+    },
+    {
+     "at": "2026-12-16T21:10:50Z",
+     "status": "investigating",
+     "body": "We are investigating reports of users encountering errors doing Docker downloads using Actions Runners."
+    },
+    {
+     "at": "2026-12-16T21:05:45Z",
+     "status": "investigating",
+     "body": "We are investigating reports of impacted performance for some GitHub services."
+    }
+   ],
+   "url": "https://stspg.io/hg6l0hwynzn8",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "box:lj0jgbgc18tp",
    "source": "box",
@@ -319,7 +364,7 @@
    "kind": "feed",
    "title": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Mexico",
    "severity": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started_at": "2026-12-15T21:58:13Z",
    "resolved_at": null,
    "duration_min": null,
@@ -327,6 +372,16 @@
     "Voice, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-16T23:41:21Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Mexico and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-16T21:40:52Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Mexico and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-16T13:19:31Z",
      "status": "identified",
