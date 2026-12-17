@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:15:12Z",
+ "generated_at": "2026-12-17T06:08:42Z",
  "count": 312,
  "events": [
   {
@@ -10,14 +10,29 @@
    "kind": "feed",
    "title": "[Critical] Issue with Microsoft Online Powerpoint",
    "severity": "critical",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-16T18:19:43Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-17T06:03:23Z",
+   "duration_min": 703,
    "components": [
     "Microsoft Office Integration"
    ],
    "updates": [
+    {
+     "at": "2026-12-17T06:03:23Z",
+     "status": "resolved",
+     "body": "After further monitoring, this incident is now considered resolved. Microsoft Powerpoint Online has been restored to full functionality. If you continue to experience any issues, please contact Support at https://support.box.com."
+    },
+    {
+     "at": "2026-12-17T05:33:56Z",
+     "status": "monitoring",
+     "body": "Steps have been taken to remediate the issue with Microsoft Powerpoint Online, and we are observing significant improvement. We are continuing to monitor the service closely for any additional impact and will provide further updates as needed."
+    },
+    {
+     "at": "2026-12-17T03:30:45Z",
+     "status": "identified",
+     "body": "Remediation efforts are continuing for the issue with Microsoft Powerpoint Online. Some users may still encounter intermittent errors when opening PowerPoint files via Microsoft Online, though early signs of improvement are being observed. We will provide additional updates as they become available."
+    },
     {
      "at": "2026-12-16T19:24:29Z",
      "status": "identified",
@@ -49,7 +64,7 @@
    ],
    "articles": 0,
    "first_reported": "2026-12-16",
-   "last_reported": "2026-12-16",
+   "last_reported": "2026-12-17",
    "ai_link": "none",
    "ai_evidence": null,
    "ai_service_affected": false,

@@ -223,8 +223,8 @@
   ]
  ],
  "median_duration_min": {
+  "Box": 74,
   "Asana": 50,
-  "Box": 52,
   "Vercel": 81,
   "Notion": 186,
   "GitHub": 67,

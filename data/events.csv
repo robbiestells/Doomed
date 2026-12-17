@@ -1,5 +1,5 @@
 first_reported,last_reported,service,category,title,severity,cause,cause_basis,ai_link,ai_service_affected,ai_evidence,articles,sources,key
-2026-12-16,2026-12-16,Box,saas,[Critical] Issue with Microsoft Online Powerpoint,critical,unknown,,none,False,,0,status-page,box:lj0jgbgc18tp
+2026-12-16,2026-12-17,Box,saas,[Critical] Issue with Microsoft Online Powerpoint,critical,unknown,,none,False,,0,status-page,box:lj0jgbgc18tp
 2026-12-16,2026-12-16,Asana,saas,Partial APP and API outage,major,unknown,,none,False,,0,status-page,asana:zj6gycl1rsfz
 2026-12-15,2026-11-25,Box,saas,[Medium] Issue with Events API,major,unknown,,none,False,,0,status-page,box:39p89slnlhcz
 2026-12-15,2026-12-15,Box,saas,[Critical] Issue with Zip Downloads,critical,unknown,,none,False,,0,status-page,box:cj5qqnq1r88w

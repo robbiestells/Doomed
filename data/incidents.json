@@ -1,7 +1,39 @@
 {
- "generated_at": "2026-12-17T00:15:11Z",
- "count": 1332,
+ "generated_at": "2026-12-17T06:08:42Z",
+ "count": 1333,
  "incidents": [
+  {
+   "key": "twilio:5xhlj51d974k",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Comms API Delivery Event Issues",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-17T02:40:07Z",
+   "resolved_at": "2026-12-17T03:28:25Z",
+   "duration_min": 48,
+   "components": [
+    "Other"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-17T03:28:25Z",
+     "status": "resolved",
+     "body": "We have fully investigated the issue with the dynamic alphasender traffic, and it was determined that there is no noticeable customer impact. All systems are operational."
+    },
+    {
+     "at": "2026-12-17T02:40:07Z",
+     "status": "investigating",
+     "body": "We are investigating an issue with the dynamic alphasender traffic. Users may experience delivery events not being received. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/lc32fgrtj625",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "github:d3qyz0m9fr1n",
    "source": "github",
@@ -55,14 +87,29 @@
    "kind": "feed",
    "title": "[Critical] Issue with Microsoft Online Powerpoint",
    "severity": "critical",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-16T18:19:43Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-17T06:03:23Z",
+   "duration_min": 703,
    "components": [
     "Microsoft Office Integration"
    ],
    "updates": [
+    {
+     "at": "2026-12-17T06:03:23Z",
+     "status": "resolved",
+     "body": "After further monitoring, this incident is now considered resolved. Microsoft Powerpoint Online has been restored to full functionality. If you continue to experience any issues, please contact Support at https://support.box.com."
+    },
+    {
+     "at": "2026-12-17T05:33:56Z",
+     "status": "monitoring",
+     "body": "Steps have been taken to remediate the issue with Microsoft Powerpoint Online, and we are observing significant improvement. We are continuing to monitor the service closely for any additional impact and will provide further updates as needed."
+    },
+    {
+     "at": "2026-12-17T03:30:45Z",
+     "status": "identified",
+     "body": "Remediation efforts are continuing for the issue with Microsoft Powerpoint Online. Some users may still encounter intermittent errors when opening PowerPoint files via Microsoft Online, though early signs of improvement are being observed. We will provide additional updates as they become available."
+    },
     {
      "at": "2026-12-16T19:24:29Z",
      "status": "identified",
@@ -373,6 +420,11 @@
    ],
    "updates": [
     {
+     "at": "2026-12-17T03:41:53Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Mexico and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
+    {
      "at": "2026-12-16T23:41:21Z",
      "status": "monitoring",
      "body": "We have observed a recovery in voice calls from a subset of Twilio Phone Numbers to network subscribers in Mexico and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
@@ -616,6 +668,11 @@
     "Voice, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-17T01:57:12Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from network subscribers in Portugal to a subset of Twilio Phone Numbers and are monitoring service stability. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-16T09:56:10Z",
      "status": "monitoring",
@@ -1394,7 +1451,7 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
+   "title": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
    "severity": "minor",
    "status": "identified",
    "started_at": "2026-12-14T15:34:11Z",
@@ -1404,6 +1461,11 @@
     "Voice, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-17T00:22:09Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation between Twilio Phone Numbers and network subscribers on multiple networks in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-16T20:19:17Z",
      "status": "identified",
