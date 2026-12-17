@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T17:20:39Z",
+ "generated_at": "2026-12-17T19:05:18Z",
  "count": 1339,
  "incidents": [
   {
@@ -21,7 +21,7 @@
     {
      "at": "2026-12-17T17:15:05Z",
      "status": "investigating",
-     "body": "Cloudflare is investigating an issue causing increased response times for some HTTP requests across multiple data centers. Visitors to affected websites and applications may experience intermittent slow loading times.\n\n\nWe are working to resolve the issue and will provide further updates as more information becomes available."
+     "body": "Cloudflare is investigating an issue causing increased response times for some HTTP requests across multiple data centers. Visitors to affected websites and applications may experience intermittent slow loading times.\n\nAdditionally, some R2 requests may fail with a 409 status code.\n\nWe are working to resolve the issue and will provide further updates as more information becomes available."
     }
    ],
    "url": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
@@ -62,12 +62,17 @@
    "kind": "feed",
    "title": "Elevated errors with ChatGPT conversations",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-17T17:08:10Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-17T18:25:41Z",
+   "duration_min": 77,
    "components": [],
    "updates": [
+    {
+     "at": "2026-12-17T18:25:41Z",
+     "status": "resolved",
+     "body": "All affected services are operating normally again."
+    },
     {
      "at": "2026-12-17T17:08:10Z",
      "status": "monitoring",
