@@ -1,7 +1,128 @@
 {
- "generated_at": "2026-12-17T06:08:42Z",
- "count": 1333,
+ "generated_at": "2026-12-17T13:19:47Z",
+ "count": 1336,
  "incidents": [
+  {
+   "key": "cloudflare:yjleq6nkou95",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Network Performance Issues in Asia Pacific",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-17T12:29:27Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Network"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-17T12:52:27Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-17T12:29:27Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating network performance degradation affecting parts of the Asia Pacific region. \nWe are working to identify the cause and mitigate the impact. \nWe will provide further updates as more information becomes available."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:31mqh59ts0ml",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-17T10:15:57Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Middle East & Africa"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-17T11:30:23Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily network subscribers in Saudi Arabia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-17T10:29:53Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily network subscribers in Saudi Arabia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-17T10:15:57Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily network subscribers in Saudi Arabia. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/mtdgzr8xq0pj",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:ph0qbp9vljr2",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "MMS Delivery Delays from Twilio Short Codes to AT&T United States",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-17T08:13:53Z",
+   "resolved_at": "2026-12-17T12:32:11Z",
+   "duration_min": 258,
+   "components": [
+    "MMS Short Code, North America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-17T12:32:11Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and MMS delivery from Twilio Short Codes to AT&T network subscribers in the United States is operating normally."
+    },
+    {
+     "at": "2026-12-17T11:46:46Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in MMS delivery from Twilio Short Codes to AT&T network subscribers in the United States and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-17T09:46:18Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in MMS delivery from Twilio Short Codes to AT&T network subscribers in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-17T09:37:51Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing MMS delivery delays from Twilio Short Codes to AT&T network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-17T08:37:31Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing MMS delivery delays from Twilio Short Codes to AT&T network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-17T08:13:53Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing MMS delivery delays from Twilio Short Codes to AT&T network subscribers in the United States. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/fb2xhkyzfhsx",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:5xhlj51d974k",
    "source": "twilio",
@@ -411,14 +532,19 @@
    "kind": "feed",
    "title": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Mexico",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-15T21:58:13Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-17T06:44:07Z",
+   "duration_min": 1965,
    "components": [
     "Voice, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-17T06:44:07Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and voice calls from a subset of Twilio Phone Numbers to network subscribers in Mexico are operating normally."
+    },
     {
      "at": "2026-12-17T03:41:53Z",
      "status": "monitoring",
@@ -1451,7 +1577,7 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia",
+   "title": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
    "severity": "minor",
    "status": "identified",
    "started_at": "2026-12-14T15:34:11Z",
@@ -1461,6 +1587,11 @@
     "Voice, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-17T08:28:38Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-17T00:22:09Z",
      "status": "identified",
@@ -9558,8 +9689,8 @@
    "resolved_at": "2026-11-30T23:47:49Z",
    "duration_min": 16,
    "components": [
-    "Dashboard",
     "Workers",
+    "Dashboard",
     "API"
    ],
    "updates": [
