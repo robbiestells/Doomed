@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T19:05:18Z",
+ "generated_at": "2026-12-17T22:51:38Z",
  "count": 312,
  "events": [
   {
@@ -122,12 +122,17 @@
    "kind": "feed",
    "title": "[Medium] Issue with Events API",
    "severity": "major",
-   "status": "resolved",
+   "status": "postmortem",
    "started_at": "2026-12-15T18:50:51Z",
    "resolved_at": "2026-11-25T18:00:00Z",
    "duration_min": -28850,
    "components": [],
    "updates": [
+    {
+     "at": "2026-12-17T19:18:13Z",
+     "status": "postmortem",
+     "body": "We recently addressed issues affecting Events API. We would like to take the opportunity to further explain these issues and the steps we have taken to keep them from happening in the future. \n\nBetween 10:15 AM PST and 12:00 PM PST on November 25, 2026, some users may have experienced difficulties while working in Box. During this time, Events API was delayed. The issue occurred due to configuration changes being deployed out of sequence, which caused components in the Events API pipeline to stop processing events. Although the issue was detected quickly and remediation was initiated promptly, recovery was delayed due to a separate issue within the configuration pipeline. We were able to resolve this secondary issue by repairing the configuration pipeline and rolling back the problematic configuration changes. In addition, we have added validation checks to enforce the proper ordering of configuration changes and updated the configuration system to prevent future rollbacks from stalling.\n\n## **Analysis** \n\nAs part of our ongoing efforts to support product updates, we regularly make changes to our database schemas, which requires a set of configuration changes to be pushed out. While these changes are typically order-agnostic, certain cases require strict sequencing. In this case, out-of-order changes led to the disruption. To prevent recurrence, we will enforce change ordering and validation prior to deployment. A separate issue in our configuration deployment system delayed the rollback, which is now remediated.\n\n## **Corrective Actions**\n\nBox has initiated the following corrective actions:\n\n* Adding pre-deployment validation on ordering of schema configuration changes.\n* Releasing a fix for the issue in our configuration system that delayed the rollback.\n\n\u200c\n\nWe are continuously working to improve Box and want to make sure we are delivering the best product and user experience we can. We hope we have provided some clarity here and we would be happy to answer any questions you may still have regarding this matter.\u00a0 \n\nSincerely,  \nThe Box Team"
+    },
     {
      "at": "2026-11-25T18:00:00Z",
      "status": "resolved",
@@ -135,9 +140,9 @@
     }
    ],
    "url": "https://stspg.io/vfrp5rxrdfn8",
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null,
+   "cause": "software-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...l enforce change ordering and validation prior to deployment. A separate issue in our configuration deployment...",
    "brand": null,
    "sources": [
     "status-page"

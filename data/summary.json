@@ -1,8 +1,8 @@
 {
  "window_days": 90,
  "min_severity": "major",
- "total": 84,
- "per_week_avg": 6.53,
+ "total": 82,
+ "per_week_avg": 6.38,
  "by_service": [
   [
    "GitHub",
@@ -14,7 +14,7 @@
   ],
   [
    "Vercel",
-   7
+   6
   ],
   [
    "Notion",
@@ -33,16 +33,16 @@
    4
   ],
   [
-   "Squarespace",
-   3
-  ],
-  [
    "Dropbox",
    3
   ],
   [
    "1Password",
    3
+  ],
+  [
+   "Squarespace",
+   2
   ],
   [
    "Coinbase",
@@ -76,7 +76,7 @@
  "by_category": [
   [
    "saas",
-   34
+   33
   ],
   [
    "developer",
@@ -84,7 +84,7 @@
   ],
   [
    "cloud",
-   7
+   6
   ],
   [
    "cdn-network",
@@ -108,10 +108,6 @@
   ]
  ],
  "by_week": [
-  [
-   "2026-W38",
-   2
-  ],
   [
    "2026-W39",
    2
@@ -168,7 +164,7 @@
  "by_cause": [
   [
    "unknown",
-   40
+   38
   ],
   [
    "software-change",
@@ -191,7 +187,7 @@
    2
   ]
  ],
- "cause_known_pct": 52.4,
+ "cause_known_pct": 53.7,
  "by_weekday": [
   [
    "Wed",
@@ -206,12 +202,12 @@
    16
   ],
   [
-   "Fri",
-   13
-  ],
-  [
    "Thu",
    12
+  ],
+  [
+   "Fri",
+   11
   ],
   [
    "Sat",
@@ -225,7 +221,7 @@
  "median_duration_min": {
   "Box": 74,
   "Asana": 50,
-  "Vercel": 81,
+  "Vercel": 130,
   "Notion": 186,
   "GitHub": 67,
   "Squarespace": 65,
