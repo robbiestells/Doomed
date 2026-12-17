@@ -1,7 +1,84 @@
 {
- "generated_at": "2026-12-17T13:19:47Z",
- "count": 1336,
+ "generated_at": "2026-12-17T17:20:39Z",
+ "count": 1339,
  "incidents": [
+  {
+   "key": "cloudflare:kd9clyqk8rp5",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Increased HTTP Response Times",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-17T17:15:05Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "CDN/Cache"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-17T17:15:05Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating an issue causing increased response times for some HTTP requests across multiple data centers. Visitors to affected websites and applications may experience intermittent slow loading times.\n\n\nWe are working to resolve the issue and will provide further updates as more information becomes available."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
+   "cause": "hardware-datacenter",
+   "cause_basis": "provider",
+   "cause_evidence": "...onse times for some HTTP requests across multiple data centers. Visitors to affected websites and applications..."
+  },
+  {
+   "key": "github:0vblkkm11jp4",
+   "source": "github",
+   "service": "GitHub",
+   "category": "developer",
+   "kind": "feed",
+   "title": "Incident with GitHub Services",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-17T17:10:45Z",
+   "resolved_at": "2026-12-17T16:00:00Z",
+   "duration_min": -70,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-17T16:00:00Z",
+     "status": "resolved",
+     "body": "On December 17, 2026, between 15:58 and 16:06 UTC, a transient database infrastructure failure caused elevated error rates on github.com. During this time, users may have seen failed API requests, Git LFS errors, and failures on github.com.\n\nThe affected databases have been restored to a healthy state, and all services have recovered."
+    }
+   ],
+   "url": "https://stspg.io/bnq8nqh1cvg9",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "openai:01MA2FKGW2GF5JCKBP5WPB5PNC",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Elevated errors with ChatGPT conversations",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-17T17:08:10Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-17T17:08:10Z",
+     "status": "monitoring",
+     "body": "Some ChatGPT responses may end early. We are monitoring recovery as error rates improve."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01MA2FKGW2GF5JCKBP5WPB5PNC",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "cloudflare:yjleq6nkou95",
    "source": "cloudflare",
@@ -42,14 +119,29 @@
    "kind": "feed",
    "title": "SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-17T10:15:57Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-17T16:01:43Z",
+   "duration_min": 345,
    "components": [
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-17T16:01:43Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio Alphanumeric Sender IDs and Long Codes to Mobily network subscribers in Saudi Arabia is operating normally."
+    },
+    {
+     "at": "2026-12-17T14:00:36Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio Alphanumeric Sender IDs and Long Codes to Mobily network subscribers in Saudi Arabia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-17T13:30:50Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily network subscribers in Saudi Arabia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-17T11:30:23Z",
      "status": "identified",
@@ -784,16 +876,21 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Audio Quality Degradation from Portugal to a Subset of Twilio Phone Numbers",
+   "title": "Voice Call Audio Quality Degradation From Portugal to a Subset of Twilio Phone Numbers",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-15T17:03:11Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-17T15:16:06Z",
+   "duration_min": 2772,
    "components": [
     "Voice, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-17T15:16:06Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and voice calls from network subscribers in Portugal to a subset of Twilio Phone Numbers are operating normally."
+    },
     {
      "at": "2026-12-17T01:57:12Z",
      "status": "monitoring",
@@ -4749,8 +4846,8 @@
    "duration_min": 21,
    "components": [
     "Durable Objects",
-    "Artifacts",
     "AI Search",
+    "Artifacts",
     "Containers",
     "D1",
     "Workers Assets",
@@ -8104,7 +8201,7 @@
     {
      "at": "2026-12-02T23:06:36Z",
      "status": "resolved",
-     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+     "body": "On December 2, 2026, from 22:17 to 23:06 UTC, GitHub experienced delays in notification delivery for approximately 49 minutes. The notifications delays were a downstream effect of the broader incident earlier that day, in which infrastructure saturation and aggressive retry behavior caused a backlog of background jobs. Please refer to the combined incident summary for details on the impact, mitigation, and prevention measures: https://www.githubstatus.com/incidents/121bhnw0ptrb"
     },
     {
      "at": "2026-12-02T22:51:31Z",

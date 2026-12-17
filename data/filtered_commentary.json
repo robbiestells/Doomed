@@ -1,6 +1,13 @@
 {
- "dropped_count": 62,
+ "dropped_count": 63,
  "dropped": [
+  {
+   "published": "2026-12-14",
+   "title": "Fresh wave of Microsoft and Meta outages renew pressure to plan for supplier downtime",
+   "outlet": "Insurance Business",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdkRfeWhQMFpvLTZJMjZMc0RYM2RfX21SN2dnbFg2UG1CVVVDVWtMUWRxZUxiR3hha1pYRE4yN3FGTGUyWmVOVDZIblI5bTNuQ0F0dFZCTkVmcHlSX3A2MlA3bkVUVmd1cl9IVVlRd0ZSSmlXeVhYTjFtSS1fZHR2MDM2bXhfdVl6QVloYU84T1h2S21LaVZOMTVZd054UG92MF9STmlfZWxsWG5Fc1dfdUVVbWxieGZid1d1VGh5SDRGU0tBQV9NZjgxZUJVbWV0MmRhaGxDTDdzYU5DMjhXWDJB?oc=5",
+   "matched": "wave of"
+  },
   {
    "published": "2026-12-14",
    "title": "Why does Microsoft Azure keep going down? The storage outage fits a familiar pattern",
