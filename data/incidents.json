@@ -1,7 +1,149 @@
 {
- "generated_at": "2026-12-18T02:27:12Z",
- "count": 1345,
+ "generated_at": "2026-12-18T09:46:22Z",
+ "count": 1349,
  "incidents": [
+  {
+   "key": "cloudflare:qknwl1v68721",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Incorrect geo location for some Cloudflare WARP users",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-18T07:25:49Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "WARP"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-18T07:25:49Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating issues with customers using Cloudflare WARP dedicated egress IPs being incorrectly geolocated by some third party services."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
+   "cause": "third-party",
+   "cause_basis": "provider",
+   "cause_evidence": "...d egress IPs being incorrectly geolocated by some third party services...."
+  },
+  {
+   "key": "cloudflare:2m7q8p369qhi",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Increased latency and packet loss in Mumbai and New Delhi.",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-18T06:34:29Z",
+   "resolved_at": "2026-12-18T06:54:39Z",
+   "duration_min": 20,
+   "components": [
+    "Mumbai, India - (BOM)",
+    "New Delhi, India - (DEL)"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-18T06:54:39Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-18T06:41:22Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-18T06:34:29Z",
+     "status": "investigating",
+     "body": "Cloudflare is aware of increased latency and packet loss for customers in Mumbai and New Delhi and is investigating."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/2m7q8p369qhi",
+   "cause": "network",
+   "cause_basis": "provider",
+   "cause_evidence": "...Cloudflare is aware of increased latency and packet loss for customers in Mumbai and New D..."
+  },
+  {
+   "key": "openai:01MA3JF2R6SXKN7GE5E1319J6Q",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Elevated errors with ChatGPT Work conversations",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-18T03:17:25Z",
+   "resolved_at": "2026-12-18T03:28:23Z",
+   "duration_min": 10,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-18T03:28:23Z",
+     "status": "resolved",
+     "body": "On December 17, between 6:02 PM and 7:01 PM PST, some users experienced errors or timeouts during ChatGPT Work conversations.\n\nThe issue has been resolved, and error rates have returned to normal. We apologize for the disruption."
+    },
+    {
+     "at": "2026-12-18T03:17:25Z",
+     "status": "identified",
+     "body": "We identified an issue that caused some users to experience errors or timeouts during ChatGPT Work conversations."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01MA3JF2R6SXKN7GE5E1319J6Q",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:c8hybstqzwq3",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Receipt Delays from Twilio to Digitel Venezuela",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-18T02:52:46Z",
+   "resolved_at": "2026-12-18T06:47:16Z",
+   "duration_min": 234,
+   "components": [
+    "SMS, Latin America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-18T06:47:16Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery receipts from Twilio to Digitel network subscribers in Venezuela are operating normally."
+    },
+    {
+     "at": "2026-12-18T04:46:10Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery receipts from Twilio to Digitel network subscribers in Venezuela and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-18T04:03:31Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Digitel network subscribers in Venezuela. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-18T03:03:05Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Digitel network subscribers in Venezuela. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-18T02:52:46Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Digitel network subscribers in Venezuela. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/59xyznsg0shq",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "notion:01MA3D6KH49ZJT5CZTVWVC1FZ0",
    "source": "notion",
@@ -43,16 +185,26 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Log Archive Files in Console Unavailable",
+   "title": "Voice Log Archives Page Errors in Console",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-18T01:36:33Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-18T03:16:25Z",
+   "duration_min": 99,
    "components": [
     "Console"
    ],
    "updates": [
+    {
+     "at": "2026-12-18T03:16:25Z",
+     "status": "resolved",
+     "body": "We have monitored and resolved the issue with accessing Voice Log Archives in Console. All services are now operating normally at this time."
+    },
+    {
+     "at": "2026-12-18T02:28:34Z",
+     "status": "monitoring",
+     "body": "Our engineers have mitigated the issue and are monitoring system performance. Access to the Voice Log Archives page in Console is returning to normal, and the archive table is loading again for customers. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-18T01:38:56Z",
      "status": "identified",
@@ -77,10 +229,10 @@
    "kind": "feed",
    "title": "Service Degradation Affecting Outbound Calling for a Subset of Users in Argentina",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-18T00:48:25Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-18T06:24:19Z",
+   "duration_min": 335,
    "components": [
     "Zoom Phone",
     "Zoom Contact Center",
@@ -88,6 +240,26 @@
     "Voice (Inbound/Outbound)"
    ],
    "updates": [
+    {
+     "at": "2026-12-18T06:24:19Z",
+     "status": "resolved",
+     "body": "This incident has been resolved and the affected services have been restored."
+    },
+    {
+     "at": "2026-12-18T06:11:27Z",
+     "status": "monitoring",
+     "body": "The issue affecting subset of users in Argentina with outbound calling has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments."
+    },
+    {
+     "at": "2026-12-18T04:44:28Z",
+     "status": "identified",
+     "body": "We have successfully identified the root cause of the Service Degradation Affecting a Subset of Users in Argentina with outbound calling. Inbound calling is not affected.\n\nOur team continues to work with our underlying carrier on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+    },
+    {
+     "at": "2026-12-18T02:39:59Z",
+     "status": "identified",
+     "body": "We have successfully identified the root cause of the Service Degradation Affecting a Subset of Users in Argentina with outbound calling. Inbound calling is not affected.\n\nOur team continues to work with our underlying carrier on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+    },
     {
      "at": "2026-12-18T01:38:23Z",
      "status": "identified",
@@ -118,6 +290,11 @@
    "duration_min": null,
    "components": [],
    "updates": [
+    {
+     "at": "2026-12-18T04:06:59Z",
+     "status": "monitoring",
+     "body": "New support requests continue to be processed. We are working to identify and recover requests affected by the earlier disruption. Some customers may experience longer response times than usual. We will provide further updates as our recovery efforts progress."
+    },
     {
      "at": "2026-12-18T02:16:33Z",
      "status": "monitoring",
@@ -152,14 +329,24 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to Tigo Bolivia",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-17T22:55:46Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-18T06:24:37Z",
+   "duration_min": 448,
    "components": [
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-18T06:24:37Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Tigo network subscribers in Bolivia is operating normally."
+    },
+    {
+     "at": "2026-12-18T04:45:12Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Bolivia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-18T02:04:33Z",
      "status": "investigating",
@@ -241,7 +428,7 @@
    "kind": "feed",
    "title": "Increased HTTP Response Times",
    "severity": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started_at": "2026-12-17T17:15:05Z",
    "resolved_at": null,
    "duration_min": null,
@@ -250,15 +437,20 @@
    ],
    "updates": [
     {
+     "at": "2026-12-18T02:33:55Z",
+     "status": "identified",
+     "body": "We're deploying a fix starting Friday 18 December 2026 at 06:00 UTC.  While the fix is being deployed, you might see: \nBrief slow requests: a small share of requests may take 2\u201310 seconds to start responding. This can include cached content.\n499 status codes in your logs: visitors with short timeouts may abandon a slow request. A visitor that retries will succeed."
+    },
+    {
      "at": "2026-12-17T17:15:05Z",
      "status": "investigating",
      "body": "Cloudflare is investigating an issue causing increased response times for some HTTP requests across multiple data centers. Visitors to affected websites and applications may experience intermittent slow loading times.\n\nAdditionally, some R2 requests may fail with a 409 status code.\n\nWe are working to resolve the issue and will provide further updates as more information becomes available."
     }
    ],
    "url": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
-   "cause": "hardware-datacenter",
+   "cause": "software-change",
    "cause_basis": "provider",
-   "cause_evidence": "...onse times for some HTTP requests across multiple data centers. Visitors to affected websites and applications..."
+   "cause_evidence": "...We're deploying a fix starting Friday 18 December 2026 at 06:0..."
   },
   {
    "key": "github:0vblkkm11jp4",
@@ -323,14 +515,19 @@
    "kind": "feed",
    "title": "Network Performance Issues in Asia Pacific",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-17T12:29:27Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-18T05:26:09Z",
+   "duration_min": 1016,
    "components": [
     "Network"
    ],
    "updates": [
+    {
+     "at": "2026-12-18T05:26:09Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
     {
      "at": "2026-12-17T12:52:27Z",
      "status": "monitoring",
@@ -1034,7 +1231,7 @@
    "kind": "feed",
    "title": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
    "severity": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started_at": "2026-12-15T17:48:06Z",
    "resolved_at": null,
    "duration_min": null,
@@ -1042,6 +1239,11 @@
     "Zoom Contact Center"
    ],
    "updates": [
+    {
+     "at": "2026-12-18T03:21:09Z",
+     "status": "monitoring",
+     "body": "A subset of Windows client users were affected by a recent Microsoft Edge WebView2 update (version 159). Microsoft has since released version 159.0.4402.70, which resolves the Zoom Contact Center white screen and call acceptance issue. This updated version will be gradually rolled out to all Windows users worldwide within 36 hours.\n\nCustomers who want to receive the update sooner can manually download and install the latest version from the official Microsoft Edge WebView2 download page: \nhttps://developer.microsoft.com/en-us/microsoft-edge/webview2?form=MA13LH&cs=937784660"
+    },
     {
      "at": "2026-12-18T00:09:36Z",
      "status": "identified",
@@ -1069,9 +1271,9 @@
     }
    ],
    "url": "https://stspg.io/4tpr1q19vhv8",
-   "cause": "third-party",
+   "cause": "software-change",
    "cause_basis": "provider",
-   "cause_evidence": "...We continue to work with our underlying vendor on an issue affecting a subset of Windows client..."
+   "cause_evidence": "...ebView2 update (version 159). Microsoft has since released version 159.0.4402.70, which resolves the Zoom C..."
   },
   {
    "key": "vercel:k7gbhq72cbbr",
@@ -5097,8 +5299,8 @@
    "duration_min": 21,
    "components": [
     "Durable Objects",
-    "AI Search",
     "Artifacts",
+    "AI Search",
     "Containers",
     "D1",
     "Workers Assets",
@@ -23435,12 +23637,17 @@
    "kind": "feed",
    "title": "INR withdrawals are now available",
    "severity": "none",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-11-09T11:07:44Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-18T07:08:22Z",
+   "duration_min": 55920,
    "components": [],
    "updates": [
+    {
+     "at": "2026-12-18T07:08:22Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
     {
      "at": "2026-12-11T05:00:27Z",
      "status": "identified",
