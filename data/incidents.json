@@ -1,7 +1,254 @@
 {
- "generated_at": "2026-12-18T09:46:22Z",
- "count": 1349,
+ "generated_at": "2026-12-18T16:20:13Z",
+ "count": 1356,
  "incidents": [
+  {
+   "key": "dropbox:7m184t13hrw5",
+   "source": "dropbox",
+   "service": "Dropbox",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Dropbox Chat is not working as expected for some users",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-18T15:52:58Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Website",
+    "Desktop Application",
+    "Mobile Application",
+    "Dash"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-18T15:52:58Z",
+     "status": "investigating",
+     "body": "We are currently investigating this issue."
+    }
+   ],
+   "url": "https://stspg.io/cwqhlcdx6zyx",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "anthropic:2bh29nlrjdcv",
+   "source": "anthropic",
+   "service": "Anthropic",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
+   "severity": "major",
+   "status": "resolved",
+   "started_at": "2026-12-18T15:27:46Z",
+   "resolved_at": "2026-12-18T15:59:24Z",
+   "duration_min": 31,
+   "components": [
+    "claude.ai",
+    "Claude API (api.anthropic.com)",
+    "Claude Code",
+    "Claude Cowork"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-18T15:59:24Z",
+     "status": "resolved",
+     "body": "The issue affecting Claude Fable 5.2 and Claude Mythos 5.2 has been resolved. Impact occurred from 07:08 PT / 15:08 UTC to 07:27 PT / 15:27 UTC."
+    },
+    {
+     "at": "2026-12-18T15:32:27Z",
+     "status": "monitoring",
+     "body": "A fix has been deployed for the issue affecting Claude services and we are monitoring for recovery."
+    },
+    {
+     "at": "2026-12-18T15:27:46Z",
+     "status": "identified",
+     "body": "We are investigating elevated errors on requests to Claude Fable 5.2 and Claude Mythos 5.2. We will provide an update as soon as possible."
+    }
+   ],
+   "url": "https://stspg.io/k6r9sjm5jcsg",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "coinbase:wqgxnggqfm38",
+   "source": "coinbase",
+   "service": "Coinbase",
+   "category": "bank",
+   "kind": "feed",
+   "title": "Site Performance - Base DEX, Borrow, Lend, and Collectibles Transactions",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-18T12:58:28Z",
+   "resolved_at": "2026-12-18T13:29:51Z",
+   "duration_min": 31,
+   "components": [
+    "Coinbase - Website",
+    "Coinbase - Mobile",
+    "Coinbase Borrow"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-18T13:29:51Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-18T12:58:28Z",
+     "status": "investigating",
+     "body": "We are aware that customers may be unable to complete Base DEX trades, borrow actions, lending actions, and Collectibles actions at this time. Customers may see a transaction error. Our team is investigating this issue and will provide an update. Your funds are safe."
+    }
+   ],
+   "url": "https://stspg.io/0cdhvbxs0c8k",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "zoom:83qcp5krjj71",
+   "source": "zoom",
+   "service": "Zoom",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Service Degradation Affecting Zoom Simulive Webinar",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-18T11:50:30Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Zoom Webinars"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-18T11:56:54Z",
+     "status": "identified",
+     "body": "We have successfully identified the root cause affecting service degradation affecting Zoom Simulive Webinar. \n\nOur team is actively working on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+    },
+    {
+     "at": "2026-12-18T11:50:30Z",
+     "status": "investigating",
+     "body": "We are currently investigating a service degradation affecting Zoom Simulive Webinar.\n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
+    }
+   ],
+   "url": "https://stspg.io/zbrxcnzrgn0k",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:z7fbx3jvcxhs",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Messaging Delivery Status Information Issues",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-18T11:20:10Z",
+   "resolved_at": "2026-12-18T14:04:11Z",
+   "duration_min": 164,
+   "components": [
+    "Other"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-18T14:04:11Z",
+     "status": "resolved",
+     "body": "We have monitored and resolved the issue with Messaging delivery status information. All services are now operating normally at this time."
+    },
+    {
+     "at": "2026-12-18T13:35:05Z",
+     "status": "monitoring",
+     "body": "Our engineers have mitigated the issue and are monitoring system performance. Delivery status updates for SMS messages sent between Twilio numbers in different regions are returning to normal. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-18T12:43:01Z",
+     "status": "identified",
+     "body": "We have identified the issue of missing delivery status information for some SMS messages in Messaging. We are working toward a fix, and validation has been completed in a test environment. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-18T11:41:05Z",
+     "status": "identified",
+     "body": "We have identified the issue of missing delivery status information for some SMS messages in Messaging. We are working toward a fix. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-18T11:20:10Z",
+     "status": "investigating",
+     "body": "Our monitoring systems have detected a potential issue with missing delivery status information for some SMS messages. Our engineers have been alerted and are investigating. We will provide an update when we have more details."
+    }
+   ],
+   "url": "https://stspg.io/076m5t1rlvnj",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "coinbase:tj28vdjjnpky",
+   "source": "coinbase",
+   "service": "Coinbase",
+   "category": "bank",
+   "kind": "feed",
+   "title": "Delayed Sends and Receives - Solana",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-18T11:04:24Z",
+   "resolved_at": "2026-12-18T11:15:49Z",
+   "duration_min": 11,
+   "components": [
+    "Coinbase - Website",
+    "Coinbase - Mobile",
+    "Solana"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-18T11:15:49Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-18T11:04:25Z",
+     "status": "investigating",
+     "body": "We are aware that some users may be experiencing delayed sends and receives on the Solana network. Buys, Sells, and Fiat withdrawals/deposits remain unaffected. We are working on this issue and will provide updates as the situation changes. Your funds are safe."
+    }
+   ],
+   "url": "https://stspg.io/cpbbmx0hc8zs",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:ypmk5zb1vtkj",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Automated Alert: No Customer Impact",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-18T10:23:45Z",
+   "resolved_at": "2026-12-18T11:02:17Z",
+   "duration_min": 38,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-18T11:02:17Z",
+     "status": "resolved",
+     "body": "We have fully investigated the issue with creating new SIP trunks in the console triggered by our automated alert, and it was determined that there is no noticeable customer impact. All systems are operational."
+    },
+    {
+     "at": "2026-12-18T10:23:45Z",
+     "status": "investigating",
+     "body": "Our monitoring systems have detected a potential issue with creating new SIP Trunks in the Console. Our engineers have been alerted and are investigating. We will provide an update when we have more details."
+    }
+   ],
+   "url": "https://stspg.io/npzlg5q1q71y",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "cloudflare:qknwl1v68721",
    "source": "cloudflare",
@@ -284,12 +531,17 @@
    "kind": "feed",
    "title": "Issue creating new support requests",
    "severity": "none",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-18T00:02:26Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-18T11:08:05Z",
+   "duration_min": 665,
    "components": [],
    "updates": [
+    {
+     "at": "2026-12-18T11:08:05Z",
+     "status": "resolved",
+     "body": "All affected services are operating normally again. We\u2019re sorry for the disruption, and we appreciate your patience."
+    },
     {
      "at": "2026-12-18T04:06:59Z",
      "status": "monitoring",

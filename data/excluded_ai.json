@@ -1,6 +1,12 @@
 {
- "count": 51,
+ "count": 52,
  "events": [
+  {
+   "key": "anthropic:2bh29nlrjdcv",
+   "service": "Anthropic",
+   "title": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
+   "first_reported": "2026-12-18"
+  },
   {
    "key": "anthropic:ny2cxjf1b0hr",
    "service": "Anthropic",
