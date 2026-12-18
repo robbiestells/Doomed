@@ -1,7 +1,186 @@
 {
- "generated_at": "2026-12-17T22:51:38Z",
- "count": 1340,
+ "generated_at": "2026-12-18T02:27:12Z",
+ "count": 1345,
  "incidents": [
+  {
+   "key": "notion:01MA3D6KH49ZJT5CZTVWVC1FZ0",
+   "source": "notion",
+   "service": "Notion",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Issues loading images and files",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-18T01:45:24Z",
+   "resolved_at": "2026-12-18T01:58:01Z",
+   "duration_min": 12,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-18T02:22:57Z",
+     "status": "resolved",
+     "body": "On December 17, between 5:17pm and 5:39pm PST, some users experienced requests hanging or failing to load when opening Notion, loading pages, saving edits, loading images and files, receiving real-time updates, using search, receiving notifications, and using Notion AI. Service has returned to normal. This update clarifies the full scope of the earlier incident."
+    },
+    {
+     "at": "2026-12-18T01:58:01Z",
+     "status": "resolved",
+     "body": "Service has returned to normal."
+    },
+    {
+     "at": "2026-12-18T01:47:00Z",
+     "status": "investigating",
+     "body": "Some users may experience issues loading images and files in Notion. We\u2019re investigating the issue and working to restore normal service as quickly as possible."
+    }
+   ],
+   "url": "https://www.notion-status.com/incidents/01MA3D6KH49ZJT5CZTVWVC1FZ0",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:63cnwf7b411l",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Voice Log Archive Files in Console Unavailable",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-18T01:36:33Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Console"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-18T01:38:56Z",
+     "status": "identified",
+     "body": "We have identified the issue of users being unable to load Voice Log Archive Files in Console. Customers may see an error message instead of the archive table while viewing the Voice Log Archives page. We are working toward a fix. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-18T01:36:33Z",
+     "status": "investigating",
+     "body": "We are investigating an issue with Voice Log Archive files in Console. Users may experience an error message when attempting to view the Voice Log Archives page, and archive tables may not load as expected. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/7q3s6tbytb3j",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "zoom:n6t0tqnx4cvd",
+   "source": "zoom",
+   "service": "Zoom",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Service Degradation Affecting Outbound Calling for a Subset of Users in Argentina",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-18T00:48:25Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Zoom Phone",
+    "Zoom Contact Center",
+    "Calling (Inbound/Outbound)",
+    "Voice (Inbound/Outbound)"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-18T01:38:23Z",
+     "status": "identified",
+     "body": "We have successfully identified the root cause of the Service Degradation Affecting a Subset of Users in Argentina with outbound calling. Inbound calling is not affected.\n\nOur team is actively working with our underlying carrier on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+    },
+    {
+     "at": "2026-12-18T00:48:25Z",
+     "status": "investigating",
+     "body": "We are currently investigating a Service Degradation Affecting a Subset of Users in Argentina with outbound calling. Inbound calling is not affected.\n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
+    }
+   ],
+   "url": "https://stspg.io/vj2qm6rfhj96",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "openai:01MA37A2APHTRAC9CNQQN6MNJP",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Issue creating new support requests",
+   "severity": "none",
+   "status": "monitoring",
+   "started_at": "2026-12-18T00:02:26Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-18T02:16:33Z",
+     "status": "monitoring",
+     "body": "New support requests are being processed again. We continue to monitor service stability and investigate the impact on requests submitted during the disruption.\nResponse times may be longer than usual. We will provide further updates as more information becomes available."
+    },
+    {
+     "at": "2026-12-18T01:12:11Z",
+     "status": "monitoring",
+     "body": "We\u2019ve applied a fix, and new support requests are being processed again. We\u2019re monitoring to ensure full recovery and working through the backlog of requests affected by this incident.\n\nResponse times may be longer than usual while we address the backlog."
+    },
+    {
+     "at": "2026-12-18T00:31:50Z",
+     "status": "identified",
+     "body": "We\u2019ve identified the issue preventing new support cases from being created and are working to restore service. Please continue to email [support@openai.com](mailto:support@openai.com) for assistance. Emails are being queued for processing, and response times may be longer than usual. If you\u2019ve already emailed us, there\u2019s no need to resend your request."
+    },
+    {
+     "at": "2026-12-18T00:02:26Z",
+     "status": "investigating",
+     "body": "We\u2019re investigating an issue that is preventing new support cases from being created.\n\nIn the meantime, please send support requests to **[support@openai.com](mailto:support@openai.com)**. Emails are being queued for processing, and response times may be longer than usual. If you\u2019ve already emailed us, there\u2019s no need to resend your request."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:8nd48zzlslsb",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Tigo Bolivia",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-17T22:55:46Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Latin America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-18T02:04:33Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Bolivia. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-17T23:58:31Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Bolivia. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-17T22:55:46Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Bolivia. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/qfhm4c6zjtyl",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:h27bfrc0pgmr",
    "source": "twilio",
@@ -10,14 +189,34 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to Tigo Guatemala",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-17T21:49:55Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-18T02:24:14Z",
+   "duration_min": 274,
    "components": [
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-18T02:24:14Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Tigo network subscribers in Guatemala is operating normally."
+    },
+    {
+     "at": "2026-12-18T02:23:40Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Guatemala and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-18T00:23:03Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Tigo network subscribers in Guatemala and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-17T22:59:08Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tigo network subscribers in Guatemala. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-17T21:58:45Z",
      "status": "identified",
@@ -843,6 +1042,11 @@
     "Zoom Contact Center"
    ],
    "updates": [
+    {
+     "at": "2026-12-18T00:09:36Z",
+     "status": "identified",
+     "body": "We continue to work with our underlying vendor on an issue affecting a subset of Windows client users receiving inbound calls. These customers may be impacted by the recent Microsoft Edge update (version 159.) As a workaround, users can switch to the Chrome web client while we continue working toward a permanent fix.\n\nWe will keep you informed with timely updates as progress is made.\n\nThank you for your patience."
+    },
     {
      "at": "2026-12-16T18:40:48Z",
      "status": "identified",
@@ -1716,7 +1920,7 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+   "title": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
    "severity": "minor",
    "status": "identified",
    "started_at": "2026-12-14T15:34:11Z",
@@ -1726,6 +1930,11 @@
     "Voice, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-18T00:29:07Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-17T08:28:38Z",
      "status": "identified",
