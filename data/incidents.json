@@ -1,23 +1,144 @@
 {
- "generated_at": "2026-12-19T00:38:31Z",
- "count": 1360,
+ "generated_at": "2026-12-19T06:23:47Z",
+ "count": 1363,
  "incidents": [
+  {
+   "key": "twilio:ctt3y4fd1702",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-19T05:39:49Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, APAC"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-19T05:46:34Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tune Talk and XOX network subscribers in Malaysia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-19T05:39:49Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tune Talk and XOX network subscribers in Malaysia. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/5lmhy3mscgr3",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:x5ycyxnt2byq",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Freedom Canada",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-19T04:53:57Z",
+   "resolved_at": "2026-12-19T05:46:42Z",
+   "duration_min": 52,
+   "components": [
+    "Other"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-19T05:46:42Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Freedom network subscribers in Canada is operating normally."
+    },
+    {
+     "at": "2026-12-19T05:00:05Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Freedom network subscribers in Canada and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-19T04:53:57Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Freedom network subscribers in Canada. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/85xf77pxm995",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "zoom:my0j4p2w7cvb",
+   "source": "zoom",
+   "service": "Zoom",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Service Degradation Affecting Zoom Contact Center Chat Messages",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-19T03:43:02Z",
+   "resolved_at": "2026-12-19T04:44:55Z",
+   "duration_min": 61,
+   "components": [
+    "Chat (Inbound/Outbound)"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-19T04:44:55Z",
+     "status": "resolved",
+     "body": "This incident has been resolved and the affected services have been restored."
+    },
+    {
+     "at": "2026-12-19T04:33:17Z",
+     "status": "monitoring",
+     "body": "The issue affecting Zoom Contact Center Chat messages has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments."
+    },
+    {
+     "at": "2026-12-19T03:52:21Z",
+     "status": "identified",
+     "body": "We have successfully identified the root cause affecting Zoom Contact Center Chat messages \n\nOur team is actively working on a resolution, and we will keep you informed with timely updates as progress is made. \n\nThank you for your patience."
+    },
+    {
+     "at": "2026-12-19T03:43:02Z",
+     "status": "investigating",
+     "body": "We are currently investigating a service degradation affecting Zoom Contact Center Chat messages \n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
+    }
+   ],
+   "url": "https://stspg.io/q1tnngyfdf50",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:v0gnxq8tksrv",
    "source": "twilio",
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Insights Events and Metrics API Errors in US East, Ireland, and Australia",
+   "title": "Voice Insights Events and Metrics Issues in US East and Ireland",
    "severity": "none",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-18T22:34:54Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-19T03:50:12Z",
+   "duration_min": 315,
    "components": [
     "Voice Insights"
    ],
    "updates": [
+    {
+     "at": "2026-12-19T03:50:12Z",
+     "status": "resolved",
+     "body": "All Voice Insights Events and Metrics records in the IE1 region have been successfully updated. In the US1 region, Events and Metrics records for calls that ended between Dec 17, 17:00 UTC and Dec 18, 00:15 UTC may remain inaccessible via the Console and API."
+    },
+    {
+     "at": "2026-12-19T01:22:50Z",
+     "status": "monitoring",
+     "body": "Our engineers have mitigated the issue and are monitoring system performance. Voice Insights Events and Metrics for a subset of calls may continue to show invalid timestamps in the Console and API while we update impacted records. Calls in Australia are not affected. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-18T22:34:54Z",
      "status": "monitoring",
