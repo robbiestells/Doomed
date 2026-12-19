@@ -1,7 +1,49 @@
 {
- "generated_at": "2026-12-19T06:23:47Z",
- "count": 1363,
+ "generated_at": "2026-12-19T13:20:09Z",
+ "count": 1364,
  "incidents": [
+  {
+   "key": "twilio:6r6y9897tqhd",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-19T06:42:19Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, APAC"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-19T09:54:45Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio to Celcom network subscribers in Malaysia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-19T07:52:14Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio to Celcom network subscribers in Malaysia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-19T06:51:18Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio to Celcom network subscribers in Malaysia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-19T06:42:19Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio to Celcom network subscribers in Malaysia. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/ptnjcr3jkzml",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:ctt3y4fd1702",
    "source": "twilio",
@@ -10,7 +52,7 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
    "severity": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started_at": "2026-12-19T05:39:49Z",
    "resolved_at": null,
    "duration_min": null,
@@ -18,6 +60,21 @@
     "SMS, APAC"
    ],
    "updates": [
+    {
+     "at": "2026-12-19T12:17:56Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Tune Talk and XOX network subscribers in Malaysia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-19T08:47:31Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tune Talk and XOX network subscribers in Malaysia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-19T06:46:56Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Tune Talk and XOX network subscribers in Malaysia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-19T05:46:34Z",
      "status": "identified",
