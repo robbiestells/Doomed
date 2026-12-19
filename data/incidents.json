@@ -1,7 +1,34 @@
 {
- "generated_at": "2026-12-18T21:13:08Z",
- "count": 1359,
+ "generated_at": "2026-12-19T00:38:31Z",
+ "count": 1360,
  "incidents": [
+  {
+   "key": "twilio:v0gnxq8tksrv",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Voice Insights Events and Metrics API Errors in US East, Ireland, and Australia",
+   "severity": "none",
+   "status": "monitoring",
+   "started_at": "2026-12-18T22:34:54Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Voice Insights"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-18T22:34:54Z",
+     "status": "monitoring",
+     "body": "Voice Insights Events and Metrics for a subset of calls that ended between Dec 17th 17:07 UTC and Dec 18th 22:15 UTC may return invalid timestamps via Console and APIs for customers homed in IE1 and US1. Events and Metrics for calls homed in AU1 were not impacted. Our engineers have mitigated the issue and are working towards updating the invalid timestamps for impacted records. We will provide another update in 2 hours or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/mvgljx1k5pcg",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "github:clgx3d626whl",
    "source": "github",
@@ -2509,7 +2536,7 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+   "title": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
    "severity": "minor",
    "status": "identified",
    "started_at": "2026-12-14T15:34:11Z",
@@ -2519,6 +2546,11 @@
     "Voice, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-19T00:29:33Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation between Twilio Phone Numbers and network subscribers on multiple networks in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-18T00:29:07Z",
      "status": "identified",
@@ -16014,8 +16046,8 @@
    "resolved_at": "2026-11-20T19:40:32Z",
    "duration_min": 52,
    "components": [
-    "Box Forms",
-    "Box Doc Gen"
+    "Box Doc Gen",
+    "Box Forms"
    ],
    "updates": [
     {
@@ -29078,9 +29110,9 @@
    "duration_min": 88,
    "components": [
     "Content API",
-    "Uploads/Downloads",
     "Box Sign",
-    "Box Sign"
+    "Box Sign",
+    "Uploads/Downloads"
    ],
    "updates": [
     {
@@ -30787,11 +30819,11 @@
    "duration_min": 5,
    "components": [
     "Content API",
-    "Login/SSO",
+    "Accessible Site (a.box.com)",
     "Web Application",
     "Content Preview",
-    "Uploads/Downloads",
     "Authentication (OAuth 2.0 / JWT)",
+    "Box AI",
     "Search",
     "Uploads/Downloads",
     "Webhooks",
@@ -30800,15 +30832,15 @@
     "Box Canvas",
     "Workflows and Automations",
     "Box Shuttle",
-    "Accessible Site (a.box.com)",
     "Box AI",
-    "Box Sign",
     "Box Doc Gen",
     "Box Apps",
+    "Box Sign",
     "Box Extract",
     "Events API",
-    "Box AI",
-    "Files Page"
+    "Files Page",
+    "Login/SSO",
+    "Uploads/Downloads"
    ],
    "updates": [
     {
@@ -36314,10 +36346,10 @@
    "duration_min": 44,
    "components": [
     "Uploads/Downloads",
-    "Uploads/Downloads",
     "Japan",
     "Japan/Singapore",
-    "Singapore"
+    "Singapore",
+    "Uploads/Downloads"
    ],
    "updates": [
     {
@@ -37282,11 +37314,11 @@
    "components": [
     "Content API",
     "Login/SSO",
-    "Login/SSO",
-    "Uploads/Downloads",
     "Authentication (OAuth 2.0 / JWT)",
+    "Box AI",
     "Box Sign",
-    "Box AI"
+    "Login/SSO",
+    "Uploads/Downloads"
    ],
    "updates": [
     {
@@ -39027,8 +39059,8 @@
    "duration_min": 128,
    "components": [
     "Search",
-    "Search",
-    "Box Sign"
+    "Box Sign",
+    "Search"
    ],
    "updates": [
     {
@@ -39770,10 +39802,10 @@
    "resolved_at": "2026-06-17T20:28:10Z",
    "duration_min": 54,
    "components": [
-    "Workflows and Automations",
-    "Box Extract",
     "Box Automate",
-    "Files Page"
+    "Box Extract",
+    "Files Page",
+    "Workflows and Automations"
    ],
    "updates": [
     {
@@ -41148,9 +41180,9 @@
    "resolved_at": "2026-05-07T03:07:43Z",
    "duration_min": 107,
    "components": [
-    "Box Shield (Auto Classification)",
+    "Box AI",
     "Box Hubs",
-    "Box AI"
+    "Box Shield (Auto Classification)"
    ],
    "updates": [
     {

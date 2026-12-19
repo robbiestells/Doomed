@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:13:08Z",
+ "generated_at": "2026-12-19T00:38:31Z",
  "count": 312,
  "events": [
   {
@@ -1818,8 +1818,8 @@
    "resolved_at": "2026-11-20T19:40:32Z",
    "duration_min": 52,
    "components": [
-    "Box Forms",
-    "Box Doc Gen"
+    "Box Doc Gen",
+    "Box Forms"
    ],
    "updates": [
     {
@@ -3839,9 +3839,9 @@
    "duration_min": 88,
    "components": [
     "Content API",
-    "Uploads/Downloads",
     "Box Sign",
-    "Box Sign"
+    "Box Sign",
+    "Uploads/Downloads"
    ],
    "updates": [
     {
@@ -4252,11 +4252,11 @@
    "duration_min": 5,
    "components": [
     "Content API",
-    "Login/SSO",
+    "Accessible Site (a.box.com)",
     "Web Application",
     "Content Preview",
-    "Uploads/Downloads",
     "Authentication (OAuth 2.0 / JWT)",
+    "Box AI",
     "Search",
     "Uploads/Downloads",
     "Webhooks",
@@ -4265,15 +4265,15 @@
     "Box Canvas",
     "Workflows and Automations",
     "Box Shuttle",
-    "Accessible Site (a.box.com)",
     "Box AI",
-    "Box Sign",
     "Box Doc Gen",
     "Box Apps",
+    "Box Sign",
     "Box Extract",
     "Events API",
-    "Box AI",
-    "Files Page"
+    "Files Page",
+    "Login/SSO",
+    "Uploads/Downloads"
    ],
    "updates": [
     {
@@ -6346,10 +6346,10 @@
    "duration_min": 44,
    "components": [
     "Uploads/Downloads",
-    "Uploads/Downloads",
     "Japan",
     "Japan/Singapore",
-    "Singapore"
+    "Singapore",
+    "Uploads/Downloads"
    ],
    "updates": [
     {
@@ -6754,11 +6754,11 @@
    "components": [
     "Content API",
     "Login/SSO",
-    "Login/SSO",
-    "Uploads/Downloads",
     "Authentication (OAuth 2.0 / JWT)",
+    "Box AI",
     "Box Sign",
-    "Box AI"
+    "Login/SSO",
+    "Uploads/Downloads"
    ],
    "updates": [
     {
@@ -7995,8 +7995,8 @@
    "duration_min": 128,
    "components": [
     "Search",
-    "Search",
-    "Box Sign"
+    "Box Sign",
+    "Search"
    ],
    "updates": [
     {
@@ -8192,10 +8192,10 @@
    "resolved_at": "2026-06-17T20:28:10Z",
    "duration_min": 54,
    "components": [
-    "Workflows and Automations",
-    "Box Extract",
     "Box Automate",
-    "Files Page"
+    "Box Extract",
+    "Files Page",
+    "Workflows and Automations"
    ],
    "updates": [
     {
@@ -9049,9 +9049,9 @@
    "resolved_at": "2026-05-07T03:07:43Z",
    "duration_min": 107,
    "components": [
-    "Box Shield (Auto Classification)",
+    "Box AI",
     "Box Hubs",
-    "Box AI"
+    "Box Shield (Auto Classification)"
    ],
    "updates": [
     {
