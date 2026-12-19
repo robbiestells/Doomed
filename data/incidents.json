@@ -1,7 +1,39 @@
 {
- "generated_at": "2026-12-19T18:30:50Z",
- "count": 1367,
+ "generated_at": "2026-12-19T22:15:19Z",
+ "count": 1368,
  "incidents": [
+  {
+   "key": "cloudflare:1se6byabmz0c",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Network Performance Issues in S\u00e3o Paulo, Brazil",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-19T19:35:20Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "S\u00e3o Paulo, Brazil - (GRU)"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-19T21:21:01Z",
+     "status": "identified",
+     "body": "The issue has been identified and a fix is being implemented."
+    },
+    {
+     "at": "2026-12-19T19:35:20Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating an issue affecting network performance in S\u00e3o Paulo, Brazil (GRU). We are working to resolve this issue."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "anthropic:km1ylh66ddcx",
    "source": "anthropic",
@@ -18,6 +50,11 @@
     "claude.ai"
    ],
    "updates": [
+    {
+     "at": "2026-12-19T19:56:07Z",
+     "status": "investigating",
+     "body": "We are continuing to investigate an issue with Sign in with Apple on the Claude iOS app. Some sign-in attempts are still failing, and trying again often works. We will provide an update as soon as possible."
+    },
     {
      "at": "2026-12-19T17:55:43Z",
      "status": "investigating",
@@ -47,6 +84,11 @@
     "SMS Toll-Free, North America"
    ],
    "updates": [
+    {
+     "at": "2026-12-19T19:29:51Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Cogeno network subscribers in Canada. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-19T17:28:57Z",
      "status": "identified",
