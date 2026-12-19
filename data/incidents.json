@@ -1,7 +1,34 @@
 {
- "generated_at": "2026-12-19T16:03:18Z",
- "count": 1366,
+ "generated_at": "2026-12-19T18:30:50Z",
+ "count": 1367,
  "incidents": [
+  {
+   "key": "anthropic:km1ylh66ddcx",
+   "source": "anthropic",
+   "service": "Anthropic",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Some users unable to sign in with Apple on the Claude iOS app",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-19T17:55:43Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "claude.ai"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-19T17:55:43Z",
+     "status": "investigating",
+     "body": "We are investigating an issue with Sign in with Apple on the Claude iOS app, which is causing some sign-in attempts to fail. Sign in with Apple on claude.ai in a web browser is not affected. We will provide an update as soon as possible."
+    }
+   ],
+   "url": "https://stspg.io/l42xrw8rf59h",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:0dqqkr2kcdk8",
    "source": "twilio",
@@ -10,7 +37,7 @@
    "kind": "feed",
    "title": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
    "severity": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started_at": "2026-12-19T15:39:06Z",
    "resolved_at": null,
    "duration_min": null,
@@ -20,6 +47,16 @@
     "SMS Toll-Free, North America"
    ],
    "updates": [
+    {
+     "at": "2026-12-19T17:28:57Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Cogeno network subscribers in Canada. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-19T16:28:05Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Cogeno network subscribers in Canada. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-19T15:39:06Z",
      "status": "investigating",
@@ -71,14 +108,19 @@
    "kind": "feed",
    "title": "SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-19T06:42:19Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-19T16:39:39Z",
+   "duration_min": 597,
    "components": [
     "SMS, APAC"
    ],
    "updates": [
+    {
+     "at": "2026-12-19T16:39:39Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Celcom network subscribers in Malaysia is operating normally."
+    },
     {
      "at": "2026-12-19T14:44:14Z",
      "status": "monitoring",
