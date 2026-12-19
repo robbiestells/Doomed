@@ -1,7 +1,75 @@
 {
- "generated_at": "2026-12-19T13:20:09Z",
- "count": 312,
+ "generated_at": "2026-12-19T16:03:24Z",
+ "count": 314,
  "events": [
+  {
+   "key": "news:FAA:2026-12-19",
+   "brand": "FAA",
+   "category": "transport",
+   "title": "FAA Imposes Ground Stop at Los Angeles Airport Over Radar Outage",
+   "first_reported": "2026-12-19",
+   "last_reported": "2026-12-19",
+   "articles": 5,
+   "evidence_pages": 0,
+   "outlets": 5,
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "other_industry": true,
+   "ai_link": "none",
+   "ai_evidence": null,
+   "urls": [
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdzBKSnVKVHE4YUJPNGhLUTlxbzNDTTFZRlZHeVJ0Vmh0NzN1ZE9kWHIxMVV4TzFSWDk5Y0J2RnctNlhxZ0JaSWoxYWJHZ00wS0tTaDlaMWRiSU5jZnJfeU1XWHpmZ0RBSURsRXRjRFlSUGo0Zzc5cmlBaHRnS0hBQi1fbjRFWWJkMEh1WW5wTEFOOTRmQWN5djU0TEVPMVFOSEptdEF5anM0dDE0bDdj?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU3RFN3M1cVBMVnNrV1dBMDJaWUVZdXBRWmxPVnd4NlpFZVhUdVpheGxfbXpYYnExTElDakgwY0NwbW9kSmtNdGltemd6TjRNdHFYMHo1T2hWaG0xWWpMZ2xSd085eExEUE9qOTF4U1R6ME1TbjJ1OVZQZm1SQWVvMXN0QTNFaVMwX1hrZ3VIOS1CV1JrUnIyM2s2Q2JjeXhPX2ZWWTVMR3FjcEpJVVdLZTNZQVAyZ0xSQnhBRtIBwgFBVV95cUxNTnc2TDNJUVd4UUN6YWl1Y1I3ejJqU3Y3aExicDRVN2NqZXNmRXNDSzJTNUJHeUFyYVl4WlJyTkdhRjAxV3B1bmpueEdYekVQSnBRQ1Zta05PekJSdEoyclhnSzA1eXRxQk5tdkl4OEtldkpSMUVUOG9TOFR3RDcxVlFoM1RZSlRSOXlvNEh6NmZKOXRWMHVCeDEyV2JlSV9VWmQ5RGFlNTgzTEcwZDFHZTZxN2JhZWcyX3ltM3MwZm83QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTTBvSnRhRFpXTWZqYkh4ZFBmVmVOcllLQnRCTThYYndWTGk2Ti1yUzBwSHd2d0Y0VmRnQTdOb0RyT1RyV0JsVXZWOS03dXRtaTV5N3VNcnVoUHlkQkt0cFFoeEpaRDZuMG10RWZ1SWFOSlp5M05Bc3BWTTdDR2hIbEhIQ1BMS3YyTmNFWVdFYXpaOHdoVFlHamZpUTVMUkxZS1E?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeEJ1ZzZYM2pGeVhXLU9VVGNWczFuYkp2TG9XZjVuNGUtZ2ttOUVlOG9FdUpNcUlyR1gwY2M4YnJZcDRPSmtTbExpSzU1U1NRVk9lcWZsclBqMURja0FPUUVfby1BQXYwYzRVbHRrZWFCLV9TeGFlOV93MkNQS3d5Um5qZktjay1Vc3lvTkxXNDZ5Wi1sVzVtVk4xajh5Z2IzaGp6UDBnekFndG5SeUl3WmVtcUtKbG9tQmhSU0V3?oc=5"
+   ],
+   "service": "FAA",
+   "kind": "news",
+   "severity": "reported",
+   "sources": [
+    "news"
+   ],
+   "started_at": "2026-12-19T00:00:00Z",
+   "resolved_at": null,
+   "time_precision": "day",
+   "ai_service_affected": false,
+   "life_impact": "daily"
+  },
+  {
+   "key": "news:Cloudflare:2026-12-17",
+   "brand": "Cloudflare",
+   "category": "cdn-network",
+   "title": "DNS Belgium warns of disruptions following Cloudflare\u2019s departure",
+   "first_reported": "2026-12-17",
+   "last_reported": "2026-12-18",
+   "articles": 3,
+   "evidence_pages": 0,
+   "outlets": 3,
+   "cause": "config-change",
+   "cause_basis": "press",
+   "cause_evidence": "...Cloudflare and RIPE NCC trace invalid BGP routes from November RPKI outage...",
+   "other_industry": false,
+   "ai_link": "none",
+   "ai_evidence": null,
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zQWJPMkYwd2k2OTZVQV9ZZW9BSGNqbHRnaEFaM1RmcTFIN0JqN1RYblNJSVc0bjdUeUxtWGpFZ3ZybzlYODMxb1Q0RXczWDc1bTJ0Unlvektvb2dw?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVDdIV0dKMXRCOUk3V1NsSmVJNWIzdWVkVzNUVUJ6S1Nzc0ZyNUxkTDBGWHZmTlNYN0pEaHU1M3U2R1NrT0xWSzBOejczS2FSU1RLeEdWd3lPUnFPb1NiNlRvUm9iUEtKb0lhNWpXY19kcDBxUWN3UmRkMkFORlNvTUxwRlRsa1Q1N2U3R09TWFEtVUNCb2tjTTNvbjMyaGRVVkk0WDlIMmdzTFJGdkF2Wnd1bmR6MFppLWc?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWjdjVTBSM0tBekpSQkJVWHRRbWhJb1pHSmxMUjJFSEFHS1UzNUZEV3NwRnUyTzlhVV8yRm5oYk1zY3RoOGJ6d1RGOGl2UXcwYlJtc3lzM2xDOXJ5TTdFdU1Ld3pTQ19HaXh4bkItR3gxa2lobU5lUU1xZDVWeG5TczBFeDFHNnNMVGNRMlM1ZjVoUTF1d19iMklCSVp4cXVkZ2JPZlhBbF92QWk0LW1NX3RubFM2U2M?oc=5"
+   ],
+   "service": "Cloudflare",
+   "kind": "news",
+   "severity": "reported",
+   "sources": [
+    "news"
+   ],
+   "started_at": "2026-12-17T00:00:00Z",
+   "resolved_at": null,
+   "time_precision": "day",
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
   {
    "key": "box:lj0jgbgc18tp",
    "source": "box",
@@ -2454,7 +2522,7 @@
     "manual",
     "news"
    ],
-   "articles": 976,
+   "articles": 988,
    "first_reported": "2026-11-12",
    "last_reported": "2026-11-14",
    "other_industry": true,
