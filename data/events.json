@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T13:29:01Z",
+ "generated_at": "2026-12-20T16:20:13Z",
  "count": 314,
  "events": [
   {
@@ -41,12 +41,12 @@
    "key": "news:Cloudflare:2026-12-17",
    "brand": "Cloudflare",
    "category": "cdn-network",
-   "title": "DNS Belgium warns of disruptions following Cloudflare\u2019s departure",
+   "title": "Cloudflare and RIPE NCC trace invalid BGP routes from November RPKI outage",
    "first_reported": "2026-12-17",
-   "last_reported": "2026-12-18",
-   "articles": 3,
+   "last_reported": "2026-12-19",
+   "articles": 4,
    "evidence_pages": 0,
-   "outlets": 3,
+   "outlets": 4,
    "cause": "config-change",
    "cause_basis": "press",
    "cause_evidence": "...Cloudflare and RIPE NCC trace invalid BGP routes from November RPKI outage...",
@@ -56,7 +56,8 @@
    "urls": [
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zQWJPMkYwd2k2OTZVQV9ZZW9BSGNqbHRnaEFaM1RmcTFIN0JqN1RYblNJSVc0bjdUeUxtWGpFZ3ZybzlYODMxb1Q0RXczWDc1bTJ0Unlvektvb2dw?oc=5",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVDdIV0dKMXRCOUk3V1NsSmVJNWIzdWVkVzNUVUJ6S1Nzc0ZyNUxkTDBGWHZmTlNYN0pEaHU1M3U2R1NrT0xWSzBOejczS2FSU1RLeEdWd3lPUnFPb1NiNlRvUm9iUEtKb0lhNWpXY19kcDBxUWN3UmRkMkFORlNvTUxwRlRsa1Q1N2U3R09TWFEtVUNCb2tjTTNvbjMyaGRVVkk0WDlIMmdzTFJGdkF2Wnd1bmR6MFppLWc?oc=5",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWjdjVTBSM0tBekpSQkJVWHRRbWhJb1pHSmxMUjJFSEFHS1UzNUZEV3NwRnUyTzlhVV8yRm5oYk1zY3RoOGJ6d1RGOGl2UXcwYlJtc3lzM2xDOXJ5TTdFdU1Ld3pTQ19HaXh4bkItR3gxa2lobU5lUU1xZDVWeG5TczBFeDFHNnNMVGNRMlM1ZjVoUTF1d19iMklCSVp4cXVkZ2JPZlhBbF92QWk0LW1NX3RubFM2U2M?oc=5"
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWjdjVTBSM0tBekpSQkJVWHRRbWhJb1pHSmxMUjJFSEFHS1UzNUZEV3NwRnUyTzlhVV8yRm5oYk1zY3RoOGJ6d1RGOGl2UXcwYlJtc3lzM2xDOXJ5TTdFdU1Ld3pTQ19HaXh4bkItR3gxa2lobU5lUU1xZDVWeG5TczBFeDFHNnNMVGNRMlM1ZjVoUTF1d19iMklCSVp4cXVkZ2JPZlhBbF92QWk0LW1NX3RubFM2U2M?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUHNveWphbDFnOUhpVzk0VVlKa2NPSFBXQ09jLUdXT0tsdFFmWFZsaXFfajFjSFNiLV80UzdqUTBfRE9NdmVkWEZCZjJRWXAxelVSc3BQUDVEWUcyMmdKTmNGUHJsN0FJY1JYcDd0WEoya3k4SGdWbG1MR3dwTjBhcklB?oc=5"
    ],
    "service": "Cloudflare",
    "kind": "news",
@@ -2522,7 +2523,7 @@
     "manual",
     "news"
    ],
-   "articles": 988,
+   "articles": 993,
    "first_reported": "2026-11-12",
    "last_reported": "2026-11-14",
    "other_industry": true,
