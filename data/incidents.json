@@ -1,7 +1,34 @@
 {
- "generated_at": "2026-12-20T06:30:19Z",
- "count": 1369,
+ "generated_at": "2026-12-20T13:29:01Z",
+ "count": 1370,
  "incidents": [
+  {
+   "key": "twilio:x23b19jqz34g",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to WOM Colombia",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-20T12:56:40Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Latin America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-20T12:56:40Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to WOM network subscribers in Colombia. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/dtjq2t9z2y02",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "openai:01MA8FJX2WRMQ34T4AB3ATABZZ",
    "source": "openai",
@@ -45,7 +72,7 @@
    "kind": "feed",
    "title": "Network Performance Issues in S\u00e3o Paulo, Brazil",
    "severity": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started_at": "2026-12-19T19:35:20Z",
    "resolved_at": null,
    "duration_min": null,
@@ -53,6 +80,11 @@
     "S\u00e3o Paulo, Brazil - (GRU)"
    ],
    "updates": [
+    {
+     "at": "2026-12-20T07:36:49Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
     {
      "at": "2026-12-19T21:21:01Z",
      "status": "identified",
@@ -124,6 +156,11 @@
     "SMS Toll-Free, North America"
    ],
    "updates": [
+    {
+     "at": "2026-12-20T07:31:01Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Cogeno network subscribers in Canada. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-19T23:30:19Z",
      "status": "identified",
