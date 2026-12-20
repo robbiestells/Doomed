@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:08:25Z",
+ "generated_at": "2026-12-20T06:30:19Z",
  "count": 1369,
  "incidents": [
   {
@@ -10,12 +10,22 @@
    "kind": "feed",
    "title": "Elevated errors and latency across several APIs",
    "severity": "major",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-20T01:03:17Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-20T03:45:50Z",
+   "duration_min": 162,
    "components": [],
    "updates": [
+    {
+     "at": "2026-12-20T03:45:50Z",
+     "status": "resolved",
+     "body": "All affected services are operating normally again. We\u2019re sorry for the disruption, and we appreciate your patience."
+    },
+    {
+     "at": "2026-12-20T01:18:34Z",
+     "status": "monitoring",
+     "body": "We\u2019ve implemented a mitigation, and error rates and latency have improved across the affected APIs. We\u2019re continuing to monitor to confirm that the improvement holds."
+    },
     {
      "at": "2026-12-20T01:03:17Z",
      "status": "investigating",
@@ -23,9 +33,9 @@
     }
    ],
    "url": "https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ",
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null
+   "cause": "network",
+   "cause_basis": "provider",
+   "cause_evidence": "...We\u2019ve  , and error rates and latency have improved across the affected APIs. We\u2019re con..."
   },
   {
    "key": "cloudflare:1se6byabmz0c",
@@ -75,6 +85,11 @@
     "claude.ai"
    ],
    "updates": [
+    {
+     "at": "2026-12-20T04:11:30Z",
+     "status": "investigating",
+     "body": "Some attempts to sign in with Apple in the Claude iOS app are still failing, and trying again often works. We are continuing to investigate. We will post an update when this changes."
+    },
     {
      "at": "2026-12-19T19:56:07Z",
      "status": "investigating",
