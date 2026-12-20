@@ -1,6 +1,12 @@
 {
- "count": 32,
+ "count": 33,
  "events": [
+  {
+   "key": "vercel:lvsvjh9pl9wm",
+   "service": "Vercel",
+   "title": "Elevated CDN request and function errors",
+   "first_reported": "2026-12-20"
+  },
   {
    "key": "vercel:k7gbhq72cbbr",
    "service": "Vercel",

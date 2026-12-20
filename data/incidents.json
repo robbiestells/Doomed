@@ -1,7 +1,52 @@
 {
- "generated_at": "2026-12-20T18:32:16Z",
- "count": 1370,
+ "generated_at": "2026-12-20T22:30:34Z",
+ "count": 1371,
  "incidents": [
+  {
+   "key": "vercel:lvsvjh9pl9wm",
+   "source": "vercel",
+   "service": "Vercel",
+   "category": "cloud",
+   "kind": "feed",
+   "title": "Elevated CDN request and function errors",
+   "severity": "major",
+   "status": "monitoring",
+   "started_at": "2026-12-20T20:19:12Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "ARN1 - Stockholm, Sweden",
+    "BOM1 - Mumbai, India",
+    "CDG1 - Paris, France, Europe",
+    "CLE1 - Cleveland, East US",
+    "CPT1 - Cape Town, South Africa",
+    "DUB1 - Dublin, Ireland",
+    "FRA1 - Frankfurt, Germany, Europe",
+    "GRU1 - S\u00e3o Paulo, Brazil",
+    "HKG1 - Hong Kong",
+    "HND1 - Tokyo, Japan",
+    "IAD1 - Washington DC, USA",
+    "ICN1 - Seoul, South Korea",
+    "KIX1 - Osaka, Japan",
+    "LHR1 - London, UK",
+    "PDX1 - Portland, West US",
+    "SFO1 - San Francisco, CA, USA",
+    "SIN1 - Singapore",
+    "SYD1 - Sydney, Australia",
+    "YUL1 - Montr\u00e9al, Canada"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-20T20:19:12Z",
+     "status": "monitoring",
+     "body": "CDN and function requests were experiencing elevated error rates from 19:40 to 20:01 UTC. Some users may have seen intermittent errors during this period. The error rates have recovered now, and we are monitoring the situation. We will share more updates as they become available."
+    }
+   ],
+   "url": "https://stspg.io/hpyv3rdptmv5",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:x23b19jqz34g",
    "source": "twilio",
@@ -10,14 +55,24 @@
    "kind": "feed",
    "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to WOM Colombia",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-20T12:56:40Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-20T21:06:44Z",
+   "duration_min": 490,
    "components": [
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-20T21:06:44Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from a subset of Twilio Long Codes to WOM network subscribers in Colombia is operating normally."
+    },
+    {
+     "at": "2026-12-20T19:08:02Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to WOM network subscribers in Colombia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-20T17:04:26Z",
      "status": "identified",
