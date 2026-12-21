@@ -1,7 +1,39 @@
 {
- "generated_at": "2026-12-21T02:15:44Z",
- "count": 1372,
+ "generated_at": "2026-12-21T09:11:30Z",
+ "count": 1373,
  "incidents": [
+  {
+   "key": "zoom:2tv1xzmbqn1k",
+   "source": "zoom",
+   "service": "Zoom",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Service Degradation Affecting Zoom Canvas in US Region",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-21T04:23:00Z",
+   "resolved_at": "2026-12-21T05:25:52Z",
+   "duration_min": 62,
+   "components": [
+    "Zoom Canvas"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-21T05:25:52Z",
+     "status": "resolved",
+     "body": "This incident has been resolved and the affected services have been restored."
+    },
+    {
+     "at": "2026-12-21T04:23:00Z",
+     "status": "monitoring",
+     "body": "On 12/21/2026, Between 03:32 UTC to 03:45 UTC, Users may have experienced issues with Zoom Canvas in US Region\n\nThis incident has been resolved and the affected services have been restored."
+    }
+   ],
+   "url": "https://stspg.io/szbt470hmzb7",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:4949qdplgtrm",
    "source": "twilio",
@@ -10,7 +42,7 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender Type to Ooredoo Kuwait",
    "severity": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started_at": "2026-12-21T02:09:38Z",
    "resolved_at": null,
    "duration_min": null,
@@ -18,6 +50,26 @@
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-21T08:15:51Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Sender Type to Ooredoo network subscribers in Kuwait and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-21T06:14:42Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Sender Type to Ooredoo network subscribers in Kuwait and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-21T05:13:42Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Alphanumeric Sender Type to Ooredoo network subscribers in Kuwait. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-21T03:13:07Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Alphanumeric Sender Type to Ooredoo network subscribers in Kuwait. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-21T02:09:38Z",
      "status": "investigating",
@@ -1672,7 +1724,7 @@
    "kind": "feed",
    "title": "[Critical] Issue with Microsoft Online Powerpoint",
    "severity": "critical",
-   "status": "resolved",
+   "status": "postmortem",
    "started_at": "2026-12-16T18:19:43Z",
    "resolved_at": "2026-12-17T06:03:23Z",
    "duration_min": 703,
@@ -1680,6 +1732,11 @@
     "Microsoft Office Integration"
    ],
    "updates": [
+    {
+     "at": "2026-12-21T04:24:06Z",
+     "status": "postmortem",
+     "body": "**Notice and disclaimer:** Box is providing this preliminary information subject to further review and analysis. To the best of our knowledge, this is the current state and we may update as more information is confirmed.\n\nBetween December 14, 2026 at 10:00 PM PST and December 16 at 9:28 PM PST, some customers may have experienced errors when opening PowerPoint for Web files from the Box Web App.\n\nIntermittently during this time, some files displayed an error page instead of opening in the editor. The cause stemmed from a change in an external service. Once they rolled back the change, access was restored by 9:28 PM PST on December 16.\n\nWe are conducting a full engineering postmortem and our overview is subject to change with further analysis and findings. In the event our continuing investigation yields further substantive findings, we may publish additional analysis after the conclusion of the full engineering postmortem.\n\nWe are continuously working to improve Box and want to make sure we are delivering the best product and user experience we can. We hope we have provided some clarity here and we would be happy to answer any questions you may still have regarding this matter.\n\nSincerely,    \nThe Box Team"
+    },
     {
      "at": "2026-12-17T06:03:23Z",
      "status": "resolved",
