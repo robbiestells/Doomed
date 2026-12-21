@@ -1,7 +1,34 @@
 {
- "generated_at": "2026-12-20T22:30:34Z",
- "count": 1371,
+ "generated_at": "2026-12-21T02:15:44Z",
+ "count": 1372,
  "incidents": [
+  {
+   "key": "twilio:4949qdplgtrm",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender Type to Ooredoo Kuwait",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-21T02:09:38Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Middle East & Africa"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-21T02:09:38Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Alphanumeric Sender Type to Ooredoo network subscribers in Kuwait. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/jhtxcb45g1zs",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "vercel:lvsvjh9pl9wm",
    "source": "vercel",
@@ -10,10 +37,10 @@
    "kind": "feed",
    "title": "Elevated CDN request and function errors",
    "severity": "major",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-20T20:19:12Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-20T23:29:23Z",
+   "duration_min": 190,
    "components": [
     "ARN1 - Stockholm, Sweden",
     "BOM1 - Mumbai, India",
@@ -36,6 +63,11 @@
     "YUL1 - Montr\u00e9al, Canada"
    ],
    "updates": [
+    {
+     "at": "2026-12-20T23:29:23Z",
+     "status": "resolved",
+     "body": "Error rates for all affected regions are back to normal, and we have put in place mitigations for the issue. This incident is resolved now."
+    },
     {
      "at": "2026-12-20T20:19:12Z",
      "status": "monitoring",
@@ -226,11 +258,14 @@
    "resolved_at": null,
    "duration_min": null,
    "components": [
-    "SMS Long Code, North America",
-    "SMS Short Code, North America",
-    "SMS Toll-Free, North America"
+    "Other"
    ],
    "updates": [
+    {
+     "at": "2026-12-20T23:36:47Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Cogeno network subscribers in Canada. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-20T07:31:01Z",
      "status": "identified",
@@ -3031,7 +3066,7 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+   "title": "Voice Call Audio Quality Degradation Between Twilio and Multiple Networks in Colombia",
    "severity": "minor",
    "status": "identified",
    "started_at": "2026-12-14T15:34:11Z",
@@ -3041,6 +3076,11 @@
     "Voice, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-21T00:31:12Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation between Twilio Phone Numbers and network subscribers on multiple networks in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-20T00:30:18Z",
      "status": "identified",
