@@ -443,8 +443,24 @@
    "matched": "How to "
   }
  ],
- "evidence_only_count": 130,
+ "evidence_only_count": 132,
  "evidence_only": [
+  {
+   "published": "2026-12-21",
+   "title": "Is Google Down? Indonesian Users Report Access Disruptions to Gmail, Gemini",
+   "outlet": "Tempo.co English",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaDl2VjFKT2NENUR1SDRXLUplc2lqejNrX3pRSEhhanZOVlBWYzNVSFhXOHhkbC12QmhMUU9hZDlBVWRZMVpXeWk1c096dmN0Z1U4U05JZnJ2clJaZ19nbndIMzJBVFFvV0ZwQkZQZkpqLTFMZUhFZkc1a1RSbUp2Y3hCSFhVQjNtRThjUG9sMVBEanBjSGVjUmUwRGxDSkUyQTNIUG0ybDIyUQ?oc=5",
+   "matched": "Is Google Down?",
+   "brand": "Gmail"
+  },
+  {
+   "published": "2026-12-20",
+   "title": "Microsoft Outlook Outage Today: Is Outlook Down in Canada? Users Report Email Login, Inbox Access, Sending and Receiving Message Issues | Check Latest Downdetector Status",
+   "outlet": "The Sunday Guardian",
+   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPSHVCeGZxYjR3Z0hPQmtLZmxlX0R4R2M3SmhLSktlak12aHg1WWVrbGZhNE1wVDJQNlhsTzVybENHd3puRXh3RDEtQ2RaUkNYYkJPd3BJSDVHN1BORlNmX0p1TnY1aFp1U2FzbU9Ya3ZkV05EdFV0LVFiaThyWFhTbEN0b0VhMWduQnY3MG5nTWJ5bjloYkFQclpxTXVpdk5Ua3k5Mi10N2pfS041N1lldEV5MTZJeUpCaXVNWFV4aWhpU1lxTlB1MWlyTlFMazRRSG50bFBIdnNWTHpvcXoxVTNRYzBIcTVURGw5RzBKZzgxVE8wUEg0UDE4cTYzZnRZNHhIclRCWlZLUDZ5M1lBR1pnSkhHMlgxYjlBTWRucHBKMEpma1dMSm9BOHJnVmxsVVp5cEJwNNIBvAJBVV95cUxOdXJ3ZEVCdGx3RVVUQldZMGFCaXJkUFBHMlFnRlpWUFRMTDYyUFN3Q01tdlBIR3FpcW44TkNfRjhHd1l1WFNQaEFyLThzMEpQTXludmppLWJsYUtfY09HOFNyTzRQSEdwNVJEVUs1d1pmQXpLV1JrMlQ4QmN2ZEN3UUZhNkY4dnY3M01IMEU1NlFrQnA1dWh2bFhZLWhTU2phWmN1SjNvOWlPNnJmWjloRzBHUVEzcnBlLUFvVktqY2xhb0lOZDc4LXdJSkQtVnBqU011Y1JURUNLc1dXLXJtWTNLY3V3ZHZfb2xENU9SUnZNWEhHWVBTbm85RkJBSllYZFB1VVNubkNvYkwybWpXWlI1WUNfVDVZM2V3ay1yRzdaTGJZNGQzQ2xLZFJWbmhuXzZzNENRaTlhNGxN?oc=5",
+   "matched": "Outage Today:",
+   "brand": "Microsoft"
+  },
   {
    "published": "2026-12-14",
    "title": "Is Microsoft Down? Outlook, Teams and Excel Users Report Problems as Microsoft Confirms Outage",
