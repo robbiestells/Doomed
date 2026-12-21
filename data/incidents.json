@@ -1,7 +1,321 @@
 {
- "generated_at": "2026-12-21T09:11:30Z",
- "count": 1373,
+ "generated_at": "2026-12-21T19:08:25Z",
+ "count": 1382,
  "incidents": [
+  {
+   "key": "zoom:ynlgp6grmqp1",
+   "source": "zoom",
+   "service": "Zoom",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Service degradation caused call drops for Zoom Contact Center and Zoom Phone in the Europe region",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-21T15:44:37Z",
+   "resolved_at": "2026-12-21T15:58:18Z",
+   "duration_min": 13,
+   "components": [
+    "Calling (Inbound/Outbound)",
+    "Voice (Inbound/Outbound)"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-21T15:58:18Z",
+     "status": "resolved",
+     "body": "This incident has been resolved and the affected services have been restored."
+    },
+    {
+     "at": "2026-12-21T15:44:37Z",
+     "status": "monitoring",
+     "body": "On 12/21/2026, Between 13:33 UTC to 13:43 UTC, Users may have experienced service degradation that resulted in call drops for Zoom Contact Center and Zoom Phone in Europe region.\n\nOur vendor has resolved the issue and the affected services have been restored."
+    }
+   ],
+   "url": "https://stspg.io/7g3yfdz8bx5m",
+   "cause": "third-party",
+   "cause_basis": "provider",
+   "cause_evidence": "...tact Center and Zoom Phone in Europe region.  Our vendor has resolved the issue and the affected services..."
+  },
+  {
+   "key": "twilio:8zhxbd4ylj91",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Lifecell Ukraine",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-21T14:46:58Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-21T17:54:52Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lifecell network subscribers in Ukraine. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-21T15:54:19Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lifecell network subscribers in Ukraine. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-21T14:53:19Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lifecell network subscribers in Ukraine. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-21T14:46:59Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lifecell network subscribers in Ukraine. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/nbxphzzy1j6y",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:afbqfnpw4xve",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Increased HTTP Errors in Amsterdam",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-21T14:27:17Z",
+   "resolved_at": "2026-12-21T18:22:07Z",
+   "duration_min": 234,
+   "components": [
+    "Amsterdam, Netherlands - (AMS)"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-21T18:22:07Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-21T14:40:33Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results.\nImpact was observed between 13:35 and 13:51 UTC."
+    },
+    {
+     "at": "2026-12-21T14:27:17Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating an increased level of HTTP errors in Amsterdam (AMS). We are working to analyse and mitigate this problem. \nMore updates to follow shortly."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "vercel:zg1kbyd1497s",
+   "source": "vercel",
+   "service": "Vercel",
+   "category": "cloud",
+   "kind": "feed",
+   "title": "Elevated latency and errors in the Blob API in Washington (iad1)",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-21T13:38:05Z",
+   "resolved_at": "2026-12-21T13:52:16Z",
+   "duration_min": 14,
+   "components": [
+    "Blob"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-21T13:52:16Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-21T13:38:05Z",
+     "status": "monitoring",
+     "body": "On December 21, 2026, from 10:00 to 13:00 UTC, some customers experienced elevated latency and errors when using the Vercel Blob API in Washington (iad1). Error rates have recovered, and we are monitoring the situation."
+    }
+   ],
+   "url": "https://stspg.io/dgfx36qnw3x5",
+   "cause": "network",
+   "cause_basis": "provider",
+   "cause_evidence": "...to 13:00 UTC, some customers experienced elevated latency and errors when using the Vercel Blob API in Wash..."
+  },
+  {
+   "key": "twilio:9mzdh6m4gnh4",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Issues Accessing the Plugins Tab in Flex Contact Center Settings",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-21T12:27:19Z",
+   "resolved_at": "2026-12-21T13:37:17Z",
+   "duration_min": 69,
+   "components": [
+    "Flex Admin Console"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-21T13:37:17Z",
+     "status": "resolved",
+     "body": "The issue causing the Plugins tab under Flex Contact Center settings in the New Console to return a \"page not found\" error has been fully resolved. Access has been restored, and all related services are operating normally. We apologize for any inconvenience this may have caused."
+    },
+    {
+     "at": "2026-12-21T13:07:24Z",
+     "status": "monitoring",
+     "body": "A fix has been applied for the issue affecting the Plugins tab under Flex Contact Center settings in the New Console, and access is being restored. We are actively monitoring the service to ensure full stability. We will provide our next update in 30 minutes or as soon as the issue is fully resolved."
+    },
+    {
+     "at": "2026-12-21T12:45:20Z",
+     "status": "investigating",
+     "body": "We are investigating an issue where the Plugins tab under Flex Contact Center settings in the New Console returns a \u201cpage not found\u201d error. Flex admins cannot view or manage plugins from this page, though live agent traffic, calls, and tasks are not affected.\nOur engineers are actively working to identify the cause. We will provide our next update in 60 minutes or as soon as more information is available."
+    },
+    {
+     "at": "2026-12-21T12:27:19Z",
+     "status": "investigating",
+     "body": "Our monitoring systems have detected a potential issue with Plugins. Our engineers have been alerted and are investigating. We will provide an update when we have more details."
+    }
+   ],
+   "url": "https://stspg.io/nly4c3cv5drk",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:0y1x3804xzk4",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Multiple Networks in Brunei Darussalam",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-21T11:52:29Z",
+   "resolved_at": "2026-12-21T15:22:55Z",
+   "duration_min": 210,
+   "components": [
+    "SMS, APAC"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-21T15:22:55Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to network subscribers on affected networks in Brunei Darussalam is operating normally."
+    },
+    {
+     "at": "2026-12-21T13:41:33Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to network subscribers on multiple networks in Brunei Darussalam and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-21T12:56:10Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to network subscribers on multiple networks in Brunei Darussalam. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-21T11:55:47Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to network subscribers on multiple networks in Brunei Darussalam. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-21T11:52:29Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to network subscribers on multiple networks in Brunei Darussalam. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/d35vcrpqdpgf",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "hubspot:whdrz1583q6d",
+   "source": "hubspot",
+   "service": "HubSpot",
+   "category": "saas",
+   "kind": "feed",
+   "title": "HubSpot is experiencing issues",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-21T11:51:19Z",
+   "resolved_at": "2026-12-21T14:12:47Z",
+   "duration_min": 141,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-21T14:12:47Z",
+     "status": "resolved",
+     "body": "Between 11:11 AM GMT+0 (UTC +00:00) and 02:00 PM  GMT+0 (UTC +00:00), customers experienced issues in signing up and redeeming our ChatGPT Business offer. We have identified the cause of this incident and resolved the underlying causes."
+    },
+    {
+     "at": "2026-12-21T11:51:19Z",
+     "status": "investigating",
+     "body": "Investigating: We are seeing reports of customers who bought HubSpot Starter through the AI Growth Bundle offer have not received their ChatGPT Business code by email. Their payment went through, but the redemption code was not provided. This started around 06:00 ET on 21 Dec. HubSpot access and billing are not affected; only the code email for this offer is affected."
+    }
+   ],
+   "url": "https://stspg.io/cqnxv9qfgdbd",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:jcy8q2yk8vlm",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Multiple Countries",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-21T11:18:51Z",
+   "resolved_at": "2026-12-21T15:17:18Z",
+   "duration_min": 238,
+   "components": [
+    "Voice, APAC",
+    "Voice, Middle East & Africa",
+    "Voice, Europe",
+    "Voice, North America",
+    "Voice, Latin America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-21T15:17:18Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in multiple countries are operating normally."
+    },
+    {
+     "at": "2026-12-21T13:28:55Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in multiple countries and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-21T11:20:57Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls between a subset of Twilio Phone Numbers and network subscribers on multiple networks in multiple countries and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-21T11:20:26Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation between a subset of Twilio Phone Numbers and network subscribers on multiple networks in multiple countries. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-21T11:18:52Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation between a subset of Twilio Phone Numbers and network subscribers on multiple networks in multiple countries. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/d0yqhhtl965q",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "zoom:2tv1xzmbqn1k",
    "source": "zoom",
@@ -42,14 +356,19 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender Type to Ooredoo Kuwait",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-21T02:09:38Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-21T12:03:26Z",
+   "duration_min": 593,
    "components": [
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-21T12:03:26Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from a subset of Twilio Alphanumeric Sender Type to Ooredoo network subscribers in Kuwait is operating normally."
+    },
     {
      "at": "2026-12-21T08:15:51Z",
      "status": "monitoring",
@@ -123,7 +442,7 @@
     {
      "at": "2026-12-20T20:19:12Z",
      "status": "monitoring",
-     "body": "CDN and function requests were experiencing elevated error rates from 19:40 to 20:01 UTC. Some users may have seen intermittent errors during this period. The error rates have recovered now, and we are monitoring the situation. We will share more updates as they become available."
+     "body": "CDN and function requests were experiencing elevated error rates on Dec 19 and Dec 20 for multiple windows throughout the day.. Some users may have seen intermittent errors during this period including Vercel security challenge responses. The error rates have recovered now, and we are monitoring the situation. We will share more updates as they become available."
     }
    ],
    "url": "https://stspg.io/hpyv3rdptmv5",
@@ -268,14 +587,24 @@
    "kind": "feed",
    "title": "Some users unable to sign in with Apple on the Claude iOS app",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-19T17:55:43Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-21T16:37:47Z",
+   "duration_min": 2802,
    "components": [
     "claude.ai"
    ],
    "updates": [
+    {
+     "at": "2026-12-21T16:37:47Z",
+     "status": "resolved",
+     "body": "The issue affecting Sign in with Apple on the Claude iOS app has been resolved. Impact occurred from 07:17 PT / 15:17 UTC on December 18 to 07:50 PT / 15:50 UTC on December 21."
+    },
+    {
+     "at": "2026-12-21T16:26:18Z",
+     "status": "monitoring",
+     "body": "Sign in with Apple on the Claude iOS app has returned to normal. We are continuing to monitor."
+    },
     {
      "at": "2026-12-20T04:11:30Z",
      "status": "investigating",
@@ -570,6 +899,31 @@
     }
    ],
    "url": "https://stspg.io/q1tnngyfdf50",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:l5wiasj8yc5m",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Elevated R2 error rates in Europe",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-19T00:34:00Z",
+   "resolved_at": "2026-12-19T19:01:00Z",
+   "duration_min": 1107,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-19T19:01:00Z",
+     "status": "resolved",
+     "body": "Cloudflare has resolved an issue that caused elevated rates of 503 errors for R2 read requests in Western Europe (WEUR) and Eastern Europe (EEUR) on 19 December from 12:34 to 19:01 UTC. Services have returned to normal operation."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/l5wiasj8yc5m",
    "cause": "unknown",
    "cause_basis": null,
    "cause_evidence": null
@@ -1000,6 +1354,11 @@
    ],
    "updates": [
     {
+     "at": "2026-12-21T15:35:44Z",
+     "status": "investigating",
+     "body": "We\u2019re continuing to investigate an issue that prevents some Cloudflare One users from signing in to Microsoft 365. Some connections are being reported as coming from the wrong country, which can block sign-ins for organizations that restrict access by location. We\u2019re working with a third party to confirm which connections are affected. We don\u2019t yet have an estimated time for resolution."
+    },
+    {
      "at": "2026-12-18T07:25:49Z",
      "status": "investigating",
      "body": "Cloudflare is investigating issues with customers using Cloudflare WARP dedicated egress IPs being incorrectly geolocated by some third party services."
@@ -1008,7 +1367,7 @@
    "url": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
    "cause": "third-party",
    "cause_basis": "provider",
-   "cause_evidence": "...d egress IPs being incorrectly geolocated by some third party services...."
+   "cause_evidence": "...restrict access by location. We\u2019re working with a third party to confirm which connections are affected. We don..."
   },
   {
    "key": "cloudflare:2m7q8p369qhi",
