@@ -1,7 +1,34 @@
 {
- "generated_at": "2026-12-22T18:17:43Z",
- "count": 1385,
+ "generated_at": "2026-12-22T22:06:11Z",
+ "count": 1386,
  "incidents": [
+  {
+   "key": "cloudflare:ajr2y78eq34b",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Cloudflare Email Sending Setup Issues",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-22T21:01:56Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Email Sending"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-22T21:01:56Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating issues with Email Sending setup. Customers newly onboarding to Email Sending may be unable to complete setup, and attempts to send email from affected accounts will fail. Accounts that have already completed setup are not affected by this issue. We are working to mitigate this problem. More updates to follow shortly."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/ajr2y78eq34b",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "zoom:l8lk2p2v9sgr",
    "source": "zoom",
@@ -741,16 +768,24 @@
    "kind": "feed",
    "title": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-19T15:39:06Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-22T20:34:47Z",
+   "duration_min": 4615,
    "components": [
-    "SMS Long Code, North America",
-    "SMS Short Code, North America",
-    "SMS Toll-Free, North America"
+    "Other"
    ],
    "updates": [
+    {
+     "at": "2026-12-22T20:34:47Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery receipts from Twilio to Cogeno network subscribers in Canada are operating normally."
+    },
+    {
+     "at": "2026-12-22T18:52:07Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery receipts from Twilio to Cogeno network subscribers in Canada and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-22T16:45:51Z",
      "status": "monitoring",
@@ -6803,8 +6838,8 @@
    "duration_min": 21,
    "components": [
     "Durable Objects",
-    "AI Search",
     "Artifacts",
+    "AI Search",
     "Containers",
     "D1",
     "Workers Assets",
