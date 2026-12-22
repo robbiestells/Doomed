@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T16:54:28Z",
+ "generated_at": "2026-12-22T18:17:43Z",
  "count": 1385,
  "incidents": [
   {
@@ -10,14 +10,19 @@
    "kind": "feed",
    "title": "Service Degradation Affecting ZoomMate in US Region",
    "severity": "none",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-22T16:47:44Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-22T16:56:11Z",
+   "duration_min": 8,
    "components": [
     "ZoomMate"
    ],
    "updates": [
+    {
+     "at": "2026-12-22T16:56:11Z",
+     "status": "resolved",
+     "body": "This incident has been resolved and the affected services have been restored."
+    },
     {
      "at": "2026-12-22T16:47:44Z",
      "status": "monitoring",

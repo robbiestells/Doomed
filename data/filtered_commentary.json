@@ -1,6 +1,13 @@
 {
- "dropped_count": 63,
+ "dropped_count": 64,
  "dropped": [
+  {
+   "published": "2026-12-22",
+   "title": "Why does Microsoft keep having outages? What broke Xbox, Outlook and Azure before today",
+   "outlet": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZks3U1lVb1lCcWNRQjBsdHQxbEZ5SXFTa1htRUNNYTJmWEotQ1kzdG1wQ0ktUTliWGhSUUZSN1FzaXFEOXNwOC1uMVNVRjc4aE5TLW5EVFdCdnpxZnJyRGltUzYtMUdGd1oyS2ljcjRtbWx1X1NvcnBnb2ZiMWQzMmRXVDd2UFgwQUMwdUNBcVZWajI4d2t3U0VCbUdsNnRqN0NGQjZCbw?oc=5",
+   "matched": "Why do"
+  },
   {
    "published": "2026-12-14",
    "title": "Fresh wave of Microsoft and Meta outages renew pressure to plan for supplier downtime",
@@ -443,8 +450,32 @@
    "matched": "How to "
   }
  ],
- "evidence_only_count": 132,
+ "evidence_only_count": 135,
  "evidence_only": [
+  {
+   "published": "2026-12-22",
+   "title": "Is Xbox Live down? Microsoft confirms \u2018major outage\u2019 with service",
+   "outlet": "FOX40",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLXBHaDJPcmFiRk1xenJsRGFPRHZ0YlpBRHFBSWNqVlJHRlh0NHJzeEs5U1d5MF9FaGFST21fZ1Nsby1yWFFXUlF4aFZKVEtwcnpVRlhETURJeHljMEtUQnhGTXhzRVdadmI5dS1hM29hM1lKemZqTm1helMtTFBQUjU1TmhGYkMwbml0TjlubkZpX1NIdGxYZzVETDlOTHdmZHV1VXpmNkkwT1BvT0pr0gG0AUFVX3lxTE9xcko1YlEyYXVmcHpRTi0xdGh5SGsya0ZaYmNJSG9MLUdFUzVYdXVheEo2aENBMjM3LXFmSlA1R3IwOGE4d2FHNVJnZ2N4Z1dYbXA4MllwQk82SUR1cmQ2SkZXYXhkSXNFLW1YN2NSNmdzbk5qVDlTNm5EYVctUktZd0t6VC1DN1ZoWWhqLVdac2ZtRVN6UWRjT0czQkItZTVFTVNZeDJxS1JBNXdwTWgybUVrXw?oc=5",
+   "matched": "Is Xbox Live down?",
+   "brand": "Microsoft"
+  },
+  {
+   "published": "2026-12-22",
+   "title": "Is Xbox Live Down? Microsoft Confirms Major Sign-In Outage Days Before Christmas",
+   "outlet": "Men's Journal",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnYTRZeFpVQmNPaG5LN2N3V0huN2ExeW1HUXpuQWQ1RkVuWjRDMlJXSF9HTDBpLWx6VXZtOTJtbF9WZUJqZHVtYXIyc0VDR0RCc192QWM0UFc0aEVzV0otMDhRdFRyY21zb0R3MkU5aS1BZXRoV3JOOA?oc=5",
+   "matched": "Is Xbox Live Down?",
+   "brand": "Microsoft"
+  },
+  {
+   "published": "2026-12-22",
+   "title": "Is Xbox down? Yes: Microsoft confirms a sign-in outage hitting consoles, PC and cloud gaming",
+   "outlet": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQXpOV3hZb2ZMUWp3U2hoMGZYVkdmdVU0a2w2QXpaa1ExS2NfTmZvRlpJVzhtb3Z1U2ZHSGRXel9CZ2VCNDdTOUZPSVlrR0Z4SlFjSHJIVU1NQ3FyM1oyRVlRNDlnUDRoT0lvdU9oYnIwWVh2VHdwS25HMmpRUUVPRUFhQUsta25nV3NSd1hIUTNPUV8zclhWWHFuLUk?oc=5",
+   "matched": "Is Xbox down?",
+   "brand": "Microsoft"
+  },
   {
    "published": "2026-12-21",
    "title": "Is Google Down? Indonesian Users Report Access Disruptions to Gmail, Gemini",
