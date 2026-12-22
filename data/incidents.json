@@ -1,7 +1,99 @@
 {
- "generated_at": "2026-12-22T09:03:31Z",
- "count": 1382,
+ "generated_at": "2026-12-22T16:54:28Z",
+ "count": 1385,
  "incidents": [
+  {
+   "key": "zoom:l8lk2p2v9sgr",
+   "source": "zoom",
+   "service": "Zoom",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Service Degradation Affecting ZoomMate in US Region",
+   "severity": "none",
+   "status": "monitoring",
+   "started_at": "2026-12-22T16:47:44Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "ZoomMate"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-22T16:47:44Z",
+     "status": "monitoring",
+     "body": "On 12/22/2026, Between 15:31 and 15:35 UTC,  users may have experienced issues with ZoomMate in US Region. We have mitigated the issue and we will continue to monitor and provide updates as soon as there is more information to share.\n\nThank you for your patience."
+    }
+   ],
+   "url": "https://stspg.io/5fdgnnd51g0l",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "github:m2td10j57zfm",
+   "source": "github",
+   "service": "GitHub",
+   "category": "developer",
+   "kind": "feed",
+   "title": "Missing Code Scanning/Quality runs on some PRs",
+   "severity": "critical",
+   "status": "resolved",
+   "started_at": "2026-12-22T16:30:56Z",
+   "resolved_at": "2026-12-22T16:43:37Z",
+   "duration_min": 12,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-22T16:43:37Z",
+     "status": "resolved",
+     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+    },
+    {
+     "at": "2026-12-22T16:43:28Z",
+     "status": "monitoring",
+     "body": "Some PRs were seeing Code Scanning/Quality runs missing due to internal errors. We\u2019ve rolled back the change contributing to elevated error rates and have observed full recovery of runs."
+    },
+    {
+     "at": "2026-12-22T16:31:09Z",
+     "status": "monitoring",
+     "body": "The degradation has been mitigated. We are monitoring to ensure stability."
+    },
+    {
+     "at": "2026-12-22T16:30:56Z",
+     "status": "investigating",
+     "body": "We are investigating reports of impacted performance for some GitHub services."
+    }
+   ],
+   "url": "https://stspg.io/zcn5640kpqlf",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "notion:01MAF3DTC174BTC2E61VH781YN",
+   "source": "notion",
+   "service": "Notion",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Confluence imports into Notion not working",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-22T14:45:28Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-22T14:45:28Z",
+     "status": "investigating",
+     "body": "We\u2019re investigating an issue where Confluence imports into Notion may fail or not complete. Our team is working to identify the cause and restore imports as soon as possible."
+    }
+   ],
+   "url": "https://www.notion-status.com/incidents/01MAF3DTC174BTC2E61VH781YN",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "zoom:ynlgp6grmqp1",
    "source": "zoom",
@@ -644,7 +736,7 @@
    "kind": "feed",
    "title": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
    "severity": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started_at": "2026-12-19T15:39:06Z",
    "resolved_at": null,
    "duration_min": null,
@@ -654,6 +746,11 @@
     "SMS Toll-Free, North America"
    ],
    "updates": [
+    {
+     "at": "2026-12-22T16:45:51Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery receipts from Twilio to Cogeno network subscribers in Canada and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-21T23:37:13Z",
      "status": "identified",

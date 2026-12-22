@@ -1,7 +1,58 @@
 {
- "generated_at": "2026-12-22T09:03:32Z",
- "count": 314,
+ "generated_at": "2026-12-22T16:54:28Z",
+ "count": 315,
  "events": [
+  {
+   "key": "github:m2td10j57zfm",
+   "source": "github",
+   "service": "GitHub",
+   "category": "developer",
+   "kind": "feed",
+   "title": "Missing Code Scanning/Quality runs on some PRs",
+   "severity": "critical",
+   "status": "resolved",
+   "started_at": "2026-12-22T16:30:56Z",
+   "resolved_at": "2026-12-22T16:43:37Z",
+   "duration_min": 12,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-22T16:43:37Z",
+     "status": "resolved",
+     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+    },
+    {
+     "at": "2026-12-22T16:43:28Z",
+     "status": "monitoring",
+     "body": "Some PRs were seeing Code Scanning/Quality runs missing due to internal errors. We\u2019ve rolled back the change contributing to elevated error rates and have observed full recovery of runs."
+    },
+    {
+     "at": "2026-12-22T16:31:09Z",
+     "status": "monitoring",
+     "body": "The degradation has been mitigated. We are monitoring to ensure stability."
+    },
+    {
+     "at": "2026-12-22T16:30:56Z",
+     "status": "investigating",
+     "body": "We are investigating reports of impacted performance for some GitHub services."
+    }
+   ],
+   "url": "https://stspg.io/zcn5640kpqlf",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "brand": "GitHub",
+   "sources": [
+    "status-page"
+   ],
+   "articles": 0,
+   "first_reported": "2026-12-22",
+   "last_reported": "2026-12-22",
+   "ai_link": "none",
+   "ai_evidence": null,
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
   {
    "key": "news:FAA:2026-12-18",
    "brand": "FAA",
