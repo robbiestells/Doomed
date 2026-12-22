@@ -164,11 +164,15 @@
  "by_cause": [
   [
    "unknown",
-   39
+   38
   ],
   [
    "software-change",
    29
+  ],
+  [
+   "config-change",
+   5
   ],
   [
    "capacity-overload",
@@ -179,15 +183,11 @@
    4
   ],
   [
-   "config-change",
-   4
-  ],
-  [
    "third-party",
    2
   ]
  ],
- "cause_known_pct": 53.0,
+ "cause_known_pct": 54.2,
  "by_weekday": [
   [
    "Wed",

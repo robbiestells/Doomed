@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:27:46Z",
+ "generated_at": "2026-12-22T01:33:00Z",
  "count": 1382,
  "incidents": [
   {
@@ -43,14 +43,24 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to Lifecell Ukraine",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-21T14:46:58Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-21T23:06:39Z",
+   "duration_min": 499,
    "components": [
     "SMS, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-21T23:06:39Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Lifecell network subscribers in Ukraine is operating normally."
+    },
+    {
+     "at": "2026-12-21T21:05:43Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Lifecell network subscribers in Ukraine and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-21T17:54:52Z",
      "status": "identified",
@@ -639,9 +649,16 @@
    "resolved_at": null,
    "duration_min": null,
    "components": [
-    "Other"
+    "SMS Long Code, North America",
+    "SMS Short Code, North America",
+    "SMS Toll-Free, North America"
    ],
    "updates": [
+    {
+     "at": "2026-12-21T23:37:13Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Cogeno network subscribers in Canada. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-20T23:36:47Z",
      "status": "identified",
@@ -2862,7 +2879,7 @@
    "kind": "feed",
    "title": "[Critical] Issue with Zip Downloads",
    "severity": "critical",
-   "status": "resolved",
+   "status": "postmortem",
    "started_at": "2026-12-15T07:15:11Z",
    "resolved_at": "2026-12-15T07:46:20Z",
    "duration_min": 31,
@@ -2871,6 +2888,11 @@
     "Uploads/Downloads"
    ],
    "updates": [
+    {
+     "at": "2026-12-21T20:59:25Z",
+     "status": "postmortem",
+     "body": "_Notice and disclaimer: Box is providing this preliminary information subject to further review and analysis. To the best of our knowledge, this is the current state and we may update as more information is confirmed._\n\nOn December 14, 2026, between 7:21 PM and 11:27 PM PST, some customers may have experienced issues with Downloads, including incomplete ZIP files or files that could not be opened.\n\nAn inadvertent change to a service configuration impacted ZIP file creation. The configuration was restored, and ZIP downloads were fully recovered by 11:27 p.m. PT.\n\nWe are conducting a full engineering postmortem and our overview is subject to change with further analysis and findings. In the event our continuing investigation yields further substantive findings, we may publish additional analysis after the conclusion of the full engineering postmortem.\n\nWe are continuously working to improve Box and want to make sure we are delivering the best product and user experience we can. We hope we have provided some clarity here and we would be happy to answer any questions you may still have regarding this matter.\n\nSincerely,  \nThe Box Team"
+    },
     {
      "at": "2026-12-15T07:46:20Z",
      "status": "resolved",
@@ -2888,9 +2910,9 @@
     }
    ],
    "url": "https://stspg.io/ry7gwkjhgj47",
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null
+   "cause": "config-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...ot be opened.  An inadvertent change to a service configuration impacted ZIP file creation. The configuration was..."
   },
   {
    "key": "twilio:xv9xtnrgk5qv",
@@ -3482,7 +3504,7 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Audio Quality Degradation Between Twilio and Multiple Networks in Colombia",
+   "title": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
    "severity": "minor",
    "status": "identified",
    "started_at": "2026-12-14T15:34:11Z",
@@ -3492,6 +3514,11 @@
     "Voice, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-22T00:31:42Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation between a subset of Twilio Phone Numbers and network subscribers on multiple networks in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-21T00:31:12Z",
      "status": "identified",

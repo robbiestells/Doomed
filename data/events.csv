@@ -4,7 +4,7 @@ first_reported,last_reported,service,category,title,severity,cause,cause_basis,a
 2026-12-16,2026-12-17,Box,saas,[Critical] Issue with Microsoft Online Powerpoint,critical,unknown,,none,False,,0,status-page,box:lj0jgbgc18tp
 2026-12-16,2026-12-16,Asana,saas,Partial APP and API outage,major,unknown,,none,False,,0,status-page,asana:zj6gycl1rsfz
 2026-12-15,2026-11-25,Box,saas,[Medium] Issue with Events API,major,software-change,provider,none,False,,0,status-page,box:39p89slnlhcz
-2026-12-15,2026-12-15,Box,saas,[Critical] Issue with Zip Downloads,critical,unknown,,none,False,,0,status-page,box:cj5qqnq1r88w
+2026-12-15,2026-12-15,Box,saas,[Critical] Issue with Zip Downloads,critical,config-change,provider,none,False,,0,status-page,box:cj5qqnq1r88w
 2026-12-15,2026-12-15,Box,saas,"[Medium] Issue with Uploads, Downloads, and Box API",major,unknown,,none,False,,0,status-page,box:0rhdk4zp4x9v
 2026-12-13,2026-12-14,Box,saas,"[Medium] Issues with Microsoft Office integrations, Notes and JWT logins",major,unknown,,none,False,,0,status-page,box:z4z29n5t7wkr
 2026-12-10,2026-12-11,Notion,saas,File downloads unavailable in Notion MCP,major,unknown,,none,False,,0,status-page,notion:01M9GHYBXV9KXXNGWGZBZN0YVA
