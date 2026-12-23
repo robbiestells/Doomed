@@ -1,8 +1,8 @@
 {
  "window_days": 90,
  "min_severity": "major",
- "total": 84,
- "per_week_avg": 6.53,
+ "total": 83,
+ "per_week_avg": 6.46,
  "by_service": [
   [
    "GitHub",
@@ -29,15 +29,15 @@
    4
   ],
   [
-   "Discord",
-   4
-  ],
-  [
    "Dropbox",
    3
   ],
   [
    "1Password",
+   3
+  ],
+  [
+   "Discord",
    3
   ],
   [
@@ -91,11 +91,11 @@
    5
   ],
   [
-   "consumer-app",
-   4
+   "bank",
+   3
   ],
   [
-   "bank",
+   "consumer-app",
    3
   ],
   [
@@ -110,7 +110,7 @@
  "by_week": [
   [
    "2026-W39",
-   2
+   1
   ],
   [
    "2026-W40",
@@ -168,7 +168,7 @@
  "by_cause": [
   [
    "unknown",
-   39
+   38
   ],
   [
    "software-change",
@@ -191,7 +191,7 @@
    2
   ]
  ],
- "cause_known_pct": 53.6,
+ "cause_known_pct": 54.2,
  "by_weekday": [
   [
    "Tue",
@@ -207,7 +207,7 @@
   ],
   [
    "Thu",
-   12
+   11
   ],
   [
    "Fri",
@@ -234,7 +234,7 @@
   "Cloudflare": 133,
   "Coinbase": 1152,
   "Shopify": 53,
-  "Discord": 83,
+  "Discord": 55,
   "npm": 110,
   "Figma": 88,
   "Microsoft 365 / Outlook": 2177

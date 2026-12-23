@@ -1,7 +1,92 @@
 {
- "generated_at": "2026-12-22T22:06:11Z",
- "count": 1386,
+ "generated_at": "2026-12-23T02:30:48Z",
+ "count": 1388,
  "incidents": [
+  {
+   "key": "cloudflare:h3h17rt2ph5g",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Durable Objects and Downstream Service Errors in Western North America",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-23T02:02:42Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Durable Objects",
+    "AI Search",
+    "Artifacts",
+    "Containers",
+    "D1",
+    "Workers Assets",
+    "Workflows"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-23T02:30:19Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-23T02:30:13Z",
+     "status": "identified",
+     "body": "The issue has been identified and a fix is being implemented."
+    },
+    {
+     "at": "2026-12-23T02:02:42Z",
+     "status": "investigating",
+     "body": "Cloudflare is investigating issues causing an increase of errors for Durable Objects and downstream services in Western North America. We are working to analyse and mitigate this problem. More updates to follow shortly."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "dropbox:vrz38cvccyw2",
+   "source": "dropbox",
+   "service": "Dropbox",
+   "category": "saas",
+   "kind": "feed",
+   "title": "We are currently experiencing issues with OneDrive connections",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-22T22:25:47Z",
+   "resolved_at": "2026-12-22T23:11:27Z",
+   "duration_min": 45,
+   "components": [
+    "Website"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-22T23:11:27Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-22T23:08:48Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-22T22:43:50Z",
+     "status": "investigating",
+     "body": "We are continuing to investigate this issue."
+    },
+    {
+     "at": "2026-12-22T22:25:47Z",
+     "status": "investigating",
+     "body": "We are currently experiencing issues with OneDrive connections. We are working to resolve the issue. Thank you for your patience."
+    }
+   ],
+   "url": "https://stspg.io/dvpc61stlzpd",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "cloudflare:ajr2y78eq34b",
    "source": "cloudflare",
@@ -10,14 +95,19 @@
    "kind": "feed",
    "title": "Cloudflare Email Sending Setup Issues",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-22T21:01:56Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-22T22:06:56Z",
+   "duration_min": 65,
    "components": [
     "Email Sending"
    ],
    "updates": [
+    {
+     "at": "2026-12-22T22:06:56Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
     {
      "at": "2026-12-22T21:01:56Z",
      "status": "investigating",
@@ -3641,7 +3731,7 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+   "title": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Colombia",
    "severity": "minor",
    "status": "identified",
    "started_at": "2026-12-14T15:34:11Z",
@@ -3651,6 +3741,11 @@
     "Voice, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-23T00:32:06Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation between Twilio Phone Numbers and network subscribers in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-22T00:31:42Z",
      "status": "identified",
@@ -6838,8 +6933,8 @@
    "duration_min": 21,
    "components": [
     "Durable Objects",
-    "Artifacts",
     "AI Search",
+    "Artifacts",
     "Containers",
     "D1",
     "Workers Assets",
