@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T02:30:48Z",
+ "generated_at": "2026-12-23T10:18:43Z",
  "count": 315,
  "events": [
   {
@@ -379,7 +379,7 @@
    "kind": "feed",
    "title": "[Medium] Issues with Microsoft Office integrations, Notes and JWT logins",
    "severity": "major",
-   "status": "resolved",
+   "status": "postmortem",
    "started_at": "2026-12-13T17:49:29Z",
    "resolved_at": "2026-12-14T04:50:45Z",
    "duration_min": 661,
@@ -387,6 +387,11 @@
     "Microsoft Office Integration"
    ],
    "updates": [
+    {
+     "at": "2026-12-23T02:28:16Z",
+     "status": "postmortem",
+     "body": "_Notice and disclaimer: Box is providing this preliminary information subject to further review and analysis. To the best of our knowledge, this is the current state and we may update as more information is confirmed._\n\n\u200c\n\nBetween December 12, 2026 at 11:38 PM PST and December 13, 2026 at 8:15 PM PST, some customers may have experienced issues when trying to use the Microsoft Office integrations with our desktop, iOS, and Android clients. Office for the Web was unaffected. The issues were caused by the need to deploy an urgent configuration change at the request of our partner. Service recovered once the configuration became fully synchronized.\n\nBetween December 12, 2026 at 11:55 PM PST and December 13, 2026 at 3:00 AM PST, some customers may have experienced delays and disconnects in Box Notes and issues with API logins and token refreshes, including via Box SDKs. Some customers may also have seen delays when opening Notes and reduced login throughput. A surge in authentication retries from an external service affected shared authentication capacity. We applied temporary traffic controls, and by 3:00 AM PST, Notes and logins were recovering.\n\n\u200c\n\nWe are conducting a full engineering postmortem and our overview is subject to change with further analysis and findings. In the event our continuing investigation yields further substantive findings, we may publish additional analysis after the conclusion of the full engineering postmortem.\n\n\u200c\n\nWe are continuously working to improve Box and want to make sure we are delivering the best product and user experience we can. We hope we have provided some clarity here and we would be happy to answer any questions you may still have regarding this matter.\n\n\u200c\n\nSincerely,\n\n\u200c\n\nThe Box Team"
+    },
     {
      "at": "2026-12-14T04:50:45Z",
      "status": "resolved",
@@ -424,9 +429,9 @@
     }
    ],
    "url": "https://stspg.io/g5bs1jm2bwls",
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null,
+   "cause": "software-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...unaffected. The issues were caused by the need to deploy an urgent configuration change at the request of...",
    "brand": null,
    "sources": [
     "status-page"

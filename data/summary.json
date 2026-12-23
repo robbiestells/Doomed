@@ -168,11 +168,11 @@
  "by_cause": [
   [
    "unknown",
-   38
+   37
   ],
   [
    "software-change",
-   29
+   30
   ],
   [
    "config-change",
@@ -191,7 +191,7 @@
    2
   ]
  ],
- "cause_known_pct": 54.2,
+ "cause_known_pct": 55.4,
  "by_weekday": [
   [
    "Tue",
