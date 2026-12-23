@@ -1,7 +1,34 @@
 {
- "generated_at": "2026-12-23T17:55:49Z",
- "count": 1391,
+ "generated_at": "2026-12-23T18:13:46Z",
+ "count": 1392,
  "incidents": [
+  {
+   "key": "twilio:8mywmn52ky4n",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-23T17:57:48Z",
+   "resolved_at": "2026-12-23T17:57:48Z",
+   "duration_min": 0,
+   "components": [
+    "Voice, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-23T17:57:48Z",
+     "status": "resolved",
+     "body": "We are posting a retrospective update for an incident that occurred on 14:30 UTC. Customers may have experienced voice call failures to Bulgaria. This incident has been resolved as of 17:00 UTC. We apologize for the delay in this communication."
+    }
+   ],
+   "url": "https://stspg.io/t4pct2h324v7",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:v6q6kqhvm6rx",
    "source": "twilio",

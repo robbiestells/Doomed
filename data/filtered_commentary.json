@@ -1,6 +1,13 @@
 {
- "dropped_count": 64,
+ "dropped_count": 65,
  "dropped": [
+  {
+   "published": "2026-12-23",
+   "title": "Microsoft 365 Outage Planning: How to Test Business Continuity",
+   "outlet": "Windows Forum",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMms1emE2eFFrLUNBaVZXN3FpSlNTUHdZa09JbFJaSXFiU2RHbnItN283X0pQYzJnM1dHVFIySEdRLXNpckY5U3JjNkJwMDRpSmNFNF9TN0ZoYXZEVmpERUo5M2NYT3U3N2w2cU9IMEZxTldIMVZwVEtmaWprSzZEOXlRS1JLVVFnT2pCUnBjaG1JeXlESERQTHlOZ2xXR1pJbEVERXZnTFE?oc=5",
+   "matched": "How to "
+  },
   {
    "published": "2026-12-22",
    "title": "Why does Microsoft keep having outages? What broke Xbox, Outlook and Azure before today",
@@ -450,8 +457,24 @@
    "matched": "How to "
   }
  ],
- "evidence_only_count": 135,
+ "evidence_only_count": 138,
  "evidence_only": [
+  {
+   "published": "2026-12-22",
+   "title": "Is Xbox Live down? Microsoft confirms \u2018major outage\u2019 with service",
+   "outlet": "WANE 15",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcEFZazk3LVpCcExtTnVDTGZrLXNuMVlIYmtPaW9FZmtsemtXelNhd2dGM3gwdDhyaHFMM2o0bXNEOHdBa3dnSXQ4cjBmOWVITU9ReWRrM0ZRalhZM3BUdkpYZlp0R1ZmcUhZNjNoQ2M5RkpheFBSNXhDNXZvYkpFMm85OTZyWjZfSmhVMXRiU3NFbkHSAaIBQVVfeXFMT0MtODVIeElJcXZnSkxtNHVLYV9xWFBFZF9VOWp4aVpkWEh2X081RXJOZ2ZhNjdmZTJ3SFVEcEhDc3pCRVJXMkRSSEI2NV90S0NsUWx2SjhIR1pjN0RjZy1HOTFqcTNHWTF1SDBDb0E4clc5UGxvMWtGdzUwM1owZjFWYmxMc0lyaERoc0o1ZEFMc0JGZEZmQUFLM1ozX1lEUGRn?oc=5",
+   "matched": "Is Xbox Live down?",
+   "brand": "Microsoft"
+  },
+  {
+   "published": "2026-12-22",
+   "title": "Is Xbox Live down? Microsoft confirms \u2018major outage\u2019 with service",
+   "outlet": "WDHN",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNk5udXlBT2prUThoTHFDSXltbE1kSEtnZC1zN2gtS0tUdVJJdEZYZDd5WlIyd2pUc2g0S0llQlVxUnRBUG1yUTVlcUhXajYyekVrSWoxNjZrRnUxM3ZNUTZoRE1RYnFRSEZLQlN5cUVWenFZUXVpaGFMczN4NjRaVFF1eWJKazFqYjN3WDd5OGJfdW1xbm9NbXlsdVFDNC1ZaXc?oc=5",
+   "matched": "Is Xbox Live down?",
+   "brand": "Microsoft"
+  },
   {
    "published": "2026-12-22",
    "title": "Is Xbox Live down? Microsoft confirms \u2018major outage\u2019 with service",
@@ -474,6 +497,14 @@
    "outlet": "Nacionale",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQXpOV3hZb2ZMUWp3U2hoMGZYVkdmdVU0a2w2QXpaa1ExS2NfTmZvRlpJVzhtb3Z1U2ZHSGRXel9CZ2VCNDdTOUZPSVlrR0Z4SlFjSHJIVU1NQ3FyM1oyRVlRNDlnUDRoT0lvdU9oYnIwWVh2VHdwS25HMmpRUUVPRUFhQUsta25nV3NSd1hIUTNPUV8zclhWWHFuLUk?oc=5",
    "matched": "Is Xbox down?",
+   "brand": "Microsoft"
+  },
+  {
+   "published": "2026-12-22",
+   "title": "Is Xbox Live down? Microsoft confirms \u2018major outage\u2019 with service",
+   "outlet": "ABC27",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWU1Uc3ZmVV8wOW9qOEtGUU5od3dHTGx1N3gyUkN3Q1Q2Y2pYdmxyRjRtNnpBY3VZdnJfRmNIRVhpbS14QjFzaVloYzcwN1plenc4Ynh6TE9HdmM4N1JZYnJvSEhiU2FVRV9RY1RFMU10eVBfM0ppTjRHY2xrdTN3VTJvSkI0T0FMendJU0RKZnlvQnpkSGVhaTRB0gGaAUFVX3lxTE9ZTVRzdmZVXzA5b2o4S0ZRTmh3d0dMbHU3eDJSQ3dDVDZjalh2bHJGNG02ekFjdVl2cl9GY0hFWGltLXhCMXNpWWhjNzA3WmV6dzhieHpMT0d2Yzg3Ullicm9ISGJTYVVFX1FjVEUxTXR5UF8zSmlONEdjbGt1M3dVMm9KQjRPQUx6d0lTREpmeW9CemRIZWFpNEE?oc=5",
+   "matched": "Is Xbox Live down?",
    "brand": "Microsoft"
   },
   {
