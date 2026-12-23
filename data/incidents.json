@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23T18:13:46Z",
- "count": 1392,
+ "generated_at": "2026-12-23T23:08:48Z",
+ "count": 1393,
  "incidents": [
   {
    "key": "twilio:8mywmn52ky4n",
@@ -25,6 +25,31 @@
     }
    ],
    "url": "https://stspg.io/t4pct2h324v7",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:k05f87xs977v",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "AI Gateway TypeSafe Jev models returning 503 errors",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-23T17:38:00Z",
+   "resolved_at": "2026-12-23T18:08:00Z",
+   "duration_min": 30,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-23T18:08:00Z",
+     "status": "resolved",
+     "body": "Between 17:38 and 18:08 UTC on December 23, 2026, requests to TypeSafe Jev models through AI Gateway unified billing returned 503 errors. Requests using a customer's own TypeSafe API key (BYOK) and requests to other providers were not affected by this issue. The issue was on Cloudflare's side and has been resolved.\nImpacted services: AI Gateway\nImpacted regions: Global"
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/k05f87xs977v",
    "cause": "unknown",
    "cause_basis": null,
    "cause_evidence": null
@@ -79,14 +104,19 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to CTBC Brazil",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-23T14:01:44Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-23T18:33:22Z",
+   "duration_min": 271,
    "components": [
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-23T18:33:22Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to CTBC network subscribers in Brazil is operating normally."
+    },
     {
      "at": "2026-12-23T16:32:09Z",
      "status": "monitoring",
@@ -161,8 +191,8 @@
    "duration_min": 40,
    "components": [
     "Durable Objects",
-    "AI Search",
     "Artifacts",
+    "AI Search",
     "Containers",
     "D1",
     "Workers Assets",
