@@ -1,7 +1,71 @@
 {
- "generated_at": "2026-12-23T23:08:48Z",
- "count": 1393,
+ "generated_at": "2026-12-24T03:24:13Z",
+ "count": 1395,
  "incidents": [
+  {
+   "key": "twilio:xk8v737vqs6m",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Zain Saudi Arabia",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-24T03:11:23Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Middle East & Africa"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-24T03:11:23Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Zain network subscribers in Saudi Arabia. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/30sm831pykhf",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:hv3mif375if3",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Elevated errors when creating Workers with static assets",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-24T02:15:52Z",
+   "resolved_at": "2026-12-24T02:36:33Z",
+   "duration_min": 20,
+   "components": [
+    "Workers"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-24T02:36:33Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-24T02:19:41Z",
+     "status": "identified",
+     "body": "The issue has been identified and a fix is being implemented."
+    },
+    {
+     "at": "2026-12-24T02:15:52Z",
+     "status": "investigating",
+     "body": "Requests to create a Worker with static assets or requests to upload static assets may be experiencing elevated error rates."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/hv3mif375if3",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:8mywmn52ky4n",
    "source": "twilio",
@@ -191,8 +255,8 @@
    "duration_min": 40,
    "components": [
     "Durable Objects",
-    "Artifacts",
     "AI Search",
+    "Artifacts",
     "Containers",
     "D1",
     "Workers Assets",
@@ -3916,7 +3980,7 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Colombia",
+   "title": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
    "severity": "minor",
    "status": "identified",
    "started_at": "2026-12-14T15:34:11Z",
@@ -3926,6 +3990,11 @@
     "Voice, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-24T00:32:26Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation between a subset of Twilio Phone Numbers and network subscribers in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-23T00:32:06Z",
      "status": "identified",
