@@ -1,7 +1,81 @@
 {
- "generated_at": "2026-12-24T11:37:53Z",
- "count": 1397,
+ "generated_at": "2026-12-24T17:56:21Z",
+ "count": 1399,
  "incidents": [
+  {
+   "key": "twilio:9zt2bx1t3s43",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Failures from Multiple Networks in Sweden to Twilio Phone Numbers",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-24T15:03:43Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-24T16:25:22Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from network subscribers on multiple networks in Sweden to Twilio Phone Numbers. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-24T15:24:56Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from network subscribers on multiple networks in Sweden to Twilio Phone Numbers. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-24T15:03:43Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery failures from network subscribers to Twilio Sweden Phone Numbers. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/kqj5zqymg5q8",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:xdm09gdz2xhz",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-24T12:48:16Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Voice, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-24T15:51:45Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team is actively investigating this issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-24T13:48:40Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-24T12:48:16Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/qjfn95slsc02",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "cloudflare:dhbos9v47xo3",
    "source": "cloudflare",
