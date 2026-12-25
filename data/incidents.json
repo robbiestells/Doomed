@@ -1,7 +1,105 @@
 {
- "generated_at": "2026-12-25T06:18:23Z",
- "count": 1400,
+ "generated_at": "2026-12-25T14:51:15Z",
+ "count": 1403,
  "incidents": [
+  {
+   "key": "twilio:j3bvkkyg8h03",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Receipt Delays from Twilio to Orange Burkina Faso",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-25T14:39:26Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Middle East & Africa"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-25T14:39:26Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Orange network subscribers in Burkina Faso. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/7xnv8f2rkzw0",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "coinbase:tzf8cpj42534",
+   "source": "coinbase",
+   "service": "Coinbase",
+   "category": "bank",
+   "kind": "feed",
+   "title": "Delayed Sends and Receives - Solana",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-25T09:14:32Z",
+   "resolved_at": "2026-12-25T10:39:02Z",
+   "duration_min": 84,
+   "components": [
+    "Coinbase - Website",
+    "Coinbase - Mobile",
+    "Solana"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-25T10:39:02Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-25T09:14:33Z",
+     "status": "investigating",
+     "body": "Some users may be experiencing delayed sends and receives on the Solana network. Buys, Sells, and Fiat withdrawals/deposits remain unaffected. We\u2019re working on this issue and will provide updates as soon as possible."
+    }
+   ],
+   "url": "https://stspg.io/t8mhqtyvxf7w",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:57w2dmt590k9",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Mobile Oman",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-25T08:59:53Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Middle East & Africa"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-25T12:05:48Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Mobile network subscribers in Oman. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-25T10:05:27Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Mobile network subscribers in Oman. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-25T08:59:53Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Mobile network subscribers in Oman. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/6bmcrlq5kzbk",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "coinbase:nvdtd2pb84tw",
    "source": "coinbase",
@@ -35,14 +133,24 @@
    "kind": "feed",
    "title": "SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-24T15:03:43Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-25T12:00:15Z",
+   "duration_min": 1256,
    "components": [
     "SMS, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-25T12:00:15Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from network subscribers to Twilio Sweden Phone Numbers is operating normally."
+    },
+    {
+     "at": "2026-12-25T08:28:46Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from network subscribers to Twilio Sweden Phone Numbers and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-25T00:28:21Z",
      "status": "monitoring",
