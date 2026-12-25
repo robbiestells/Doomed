@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:56:32Z",
+ "generated_at": "2026-12-25T20:36:47Z",
  "count": 1404,
  "incidents": [
   {
@@ -15,9 +15,15 @@
    "resolved_at": null,
    "duration_min": null,
    "components": [
-    "SMS, Latin America"
+    "SMS Long Code, North America",
+    "SMS Long Code, North America"
    ],
    "updates": [
+    {
+     "at": "2026-12-25T18:46:11Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery receipts from a subset of Twilio Long Codes to Liberty Mobile network subscribers in Puerto Rico and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-25T16:40:48Z",
      "status": "monitoring",
@@ -47,14 +53,24 @@
    "kind": "feed",
    "title": "SMS Delivery Receipt Delays from Twilio to Orange Burkina Faso",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-25T14:39:26Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-25T19:09:13Z",
+   "duration_min": 269,
    "components": [
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-25T19:09:13Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery receipts from Twilio to Orange network subscribers in Burkina Faso are operating normally."
+    },
+    {
+     "at": "2026-12-25T18:46:58Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery receipts from Twilio to Orange network subscribers in Burkina Faso and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-25T16:41:44Z",
      "status": "monitoring",
@@ -116,7 +132,7 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "SMS Delivery Delays from Twilio to Mobile Oman",
+   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID to Mobile Oman",
    "severity": "minor",
    "status": "identified",
    "started_at": "2026-12-25T08:59:53Z",
@@ -126,6 +142,11 @@
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-25T20:33:08Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Alphanumeric Sender ID to Mobile network subscribers in Oman. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-25T16:07:39Z",
      "status": "identified",
@@ -255,6 +276,11 @@
     "Voice, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-25T18:47:03Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-25T17:41:04Z",
      "status": "identified",
