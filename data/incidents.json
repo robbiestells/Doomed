@@ -1,7 +1,66 @@
 {
- "generated_at": "2026-12-26T07:25:03Z",
- "count": 1405,
+ "generated_at": "2026-12-26T14:56:49Z",
+ "count": 1407,
  "incidents": [
+  {
+   "key": "twilio:2t9lbcs0s4mt",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-26T14:43:03Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Latin America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-26T14:43:04Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Long Codes to network subscribers on multiple networks in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/zzbcqqdrt4xz",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:r89cwwzz750z",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Failures from Twilio to Wind Tre Italy",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-26T13:25:20Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-26T14:31:26Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery failures from Twilio to Wind Tre network subscribers in Italy. Our team is actively investigating this issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-26T13:25:20Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery failures from Twilio to Wind Tre network subscribers in Italy. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/kl6yx17jc8v8",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:v7mcln2f8hzw",
    "source": "twilio",
@@ -10,7 +69,7 @@
    "kind": "feed",
    "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to Cellcom Israel",
    "severity": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started_at": "2026-12-25T21:33:18Z",
    "resolved_at": null,
    "duration_min": null,
@@ -18,6 +77,16 @@
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-26T13:57:12Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio Alphanumeric Sender Type to Cellcom network subscribers in Israel and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-26T12:48:18Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays and failures from Twilio Alphanumeric Sender Type to Cellcom network subscribers in Israel. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-26T04:41:52Z",
      "status": "identified",
@@ -188,7 +257,7 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID to Mobile Oman",
+   "title": "SMS Delivery Delays From a Subset of Twilio Alphanumeric Sender ID to Mobile Oman",
    "severity": "minor",
    "status": "identified",
    "started_at": "2026-12-25T08:59:53Z",
@@ -198,6 +267,11 @@
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-26T11:52:18Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Alphanumeric Sender ID to Mobile network subscribers in Oman. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-26T03:46:43Z",
      "status": "identified",
@@ -347,6 +421,11 @@
     "Voice, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-26T08:55:06Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-26T00:47:51Z",
      "status": "identified",
