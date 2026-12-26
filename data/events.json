@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T14:56:50Z",
+ "generated_at": "2026-12-26T16:58:49Z",
  "count": 315,
  "events": [
   {
@@ -2590,7 +2590,7 @@
     "manual",
     "news"
    ],
-   "articles": 1197,
+   "articles": 1201,
    "first_reported": "2026-11-12",
    "last_reported": "2026-11-14",
    "other_industry": true,

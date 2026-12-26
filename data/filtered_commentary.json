@@ -1,6 +1,13 @@
 {
- "dropped_count": 65,
+ "dropped_count": 66,
  "dropped": [
+  {
+   "published": "2026-12-25",
+   "title": "Opinion: Microsoft outage exposed vulnerability in NC government",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVHpCSkQxakZfd3o4ZS0ycGhBYU1sUmFYZFlrNXdxSEV2SVpRdkctVGVZN1pobjBuT3Axd1F2Xzl3QjNpMXV6Vi00eXM0S2plNkp1TVdhVHZ6YTgxcXJQdy1RWE5YeEJjWmFOS1ZJUU9YTVZTOHFFYUM1QVNoMGNzV25paG5sNDFPdDVBV0tVaWpKdGk4VlM2X1FvM2hnVkpqLU1yMUJGVlZ2VkNGWmx6T21mTmVUb2lmTEVHWGlHT3Aza3NVZC1Z?oc=5",
+   "matched": "Opinion"
+  },
   {
    "published": "2026-12-23",
    "title": "Microsoft 365 Outage Planning: How to Test Business Continuity",
