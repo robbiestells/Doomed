@@ -1,7 +1,109 @@
 {
- "generated_at": "2026-12-26T19:26:53Z",
- "count": 1408,
+ "generated_at": "2026-12-26T23:44:09Z",
+ "count": 1411,
  "incidents": [
+  {
+   "key": "coinbase:6yknf8kz188n",
+   "source": "coinbase",
+   "service": "Coinbase",
+   "category": "bank",
+   "kind": "feed",
+   "title": "Delayed Sends and Receives - Solana Network",
+   "severity": "none",
+   "status": "investigating",
+   "started_at": "2026-12-26T23:18:16Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-26T23:18:16Z",
+     "status": "investigating",
+     "body": "Some users may experience delayed sends and receives on the Solana network. Buys, Sells, and Fiat withdrawals/deposits remain unaffected. We\u2019re working on this issue and will provide updates as soon as possible. Your funds are safe."
+    }
+   ],
+   "url": "https://stspg.io/kp580nb3ky3w",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:51k7cxbjprwx",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Dashboard unavailable for some users",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-26T21:54:56Z",
+   "resolved_at": "2026-12-26T22:28:34Z",
+   "duration_min": 33,
+   "components": [
+    "Dashboard"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-26T22:28:34Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-26T22:18:18Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-26T21:54:56Z",
+     "status": "identified",
+     "body": "Some users are unable to load the Cloudflare Dashboard. The data plane traffic is not impacted."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/51k7cxbjprwx",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "coinbase:597rkt6rvlgd",
+   "source": "coinbase",
+   "service": "Coinbase",
+   "category": "bank",
+   "kind": "feed",
+   "title": "Delayed Sends and Receives - Solana Network",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-26T20:55:13Z",
+   "resolved_at": "2026-12-26T22:32:27Z",
+   "duration_min": 97,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-26T22:32:27Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-26T22:32:21Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-26T22:32:18Z",
+     "status": "identified",
+     "body": "The issue has been identified and a fix is being implemented."
+    },
+    {
+     "at": "2026-12-26T20:55:13Z",
+     "status": "investigating",
+     "body": "Some users may experience delayed sends and receives on the Solana network. Buys, Sells, and Fiat withdrawals/deposits remain unaffected. We\u2019re working on this issue and will provide updates as soon as possible. Your funds are safe."
+    }
+   ],
+   "url": "https://stspg.io/2w3s7jdrj852",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:zsn23gqw4f5n",
    "source": "twilio",
@@ -10,10 +112,10 @@
    "kind": "feed",
    "title": "SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-26T17:46:20Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-26T20:57:12Z",
+   "duration_min": 190,
    "components": [
     "SMS Long Code, North America",
     "MMS Long Code, North America",
@@ -23,6 +125,11 @@
     "MMS Toll-Free, North America"
    ],
    "updates": [
+    {
+     "at": "2026-12-26T20:57:12Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to T-Mobile network subscribers in the United States and MMS delivery from Twilio to T-Mobile network subscribers in the United States are operating normally."
+    },
     {
      "at": "2026-12-26T19:01:48Z",
      "status": "monitoring",
@@ -50,9 +157,9 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in Mexico",
+   "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
    "severity": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started_at": "2026-12-26T14:43:03Z",
    "resolved_at": null,
    "duration_min": null,
@@ -60,6 +167,16 @@
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-26T23:05:43Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to network subscribers in Mexico and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-26T21:51:42Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Long Codes to network subscribers in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-26T17:50:32Z",
      "status": "identified",
@@ -87,9 +204,9 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+   "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to Wind Tre Italy",
    "severity": "minor",
-   "status": "investigating",
+   "status": "identified",
    "started_at": "2026-12-26T13:25:20Z",
    "resolved_at": null,
    "duration_min": null,
@@ -97,6 +214,21 @@
     "SMS, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-26T22:08:04Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Wind Tre network subscribers in Italy. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-26T21:07:09Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Wind Tre network subscribers in Italy. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-26T20:51:34Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery failures from a Subset of Twilio Longcodes to Wind Tre network subscribers in Italy. Our team is actively investigating this issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-26T16:45:11Z",
      "status": "investigating",
