@@ -1,8 +1,8 @@
 {
  "window_days": 90,
  "min_severity": "major",
- "total": 83,
- "per_week_avg": 6.46,
+ "total": 82,
+ "per_week_avg": 6.38,
  "by_service": [
   [
    "GitHub",
@@ -57,10 +57,6 @@
    1
   ],
   [
-   "Figma",
-   1
-  ],
-  [
    "Microsoft 365 / Outlook",
    1
   ],
@@ -76,7 +72,7 @@
  "by_category": [
   [
    "saas",
-   33
+   32
   ],
   [
    "developer",
@@ -108,10 +104,6 @@
   ]
  ],
  "by_week": [
-  [
-   "2026-W39",
-   1
-  ],
   [
    "2026-W40",
    7
@@ -168,7 +160,7 @@
  "by_cause": [
   [
    "unknown",
-   37
+   36
   ],
   [
    "software-change",
@@ -191,7 +183,7 @@
    2
   ]
  ],
- "cause_known_pct": 55.4,
+ "cause_known_pct": 56.1,
  "by_weekday": [
   [
    "Tue",
@@ -214,12 +206,12 @@
    11
   ],
   [
-   "Sun",
+   "Sat",
    3
   ],
   [
-   "Sat",
-   3
+   "Sun",
+   2
   ]
  ],
  "median_duration_min": {
@@ -236,7 +228,6 @@
   "Shopify": 53,
   "Discord": 55,
   "npm": 110,
-  "Figma": 88,
   "Microsoft 365 / Outlook": 2177
  }
 }
