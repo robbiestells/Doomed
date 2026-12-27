@@ -1,7 +1,50 @@
 {
- "generated_at": "2026-12-27T05:55:46Z",
- "count": 1412,
+ "generated_at": "2026-12-27T13:30:03Z",
+ "count": 1413,
  "incidents": [
+  {
+   "key": "anthropic:vvbkfxvwkx5m",
+   "source": "anthropic",
+   "service": "Anthropic",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-27T11:21:30Z",
+   "resolved_at": "2026-12-27T13:14:16Z",
+   "duration_min": 112,
+   "components": [
+    "Claude Code",
+    "Claude Cowork"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-27T13:14:16Z",
+     "status": "resolved",
+     "body": "The issue affecting Claude Code on the web and Claude Cowork has been resolved. Some files in cloud sessions may be missing or damaged as a result. Check files from sessions, chats and project threads used between 02:40 PT / 10:40 UTC and 03:30 PT / 11:30 UTC on December 27, continue in a new session if files look missing or damaged, and don't delete or archive the old session."
+    },
+    {
+     "at": "2026-12-27T12:13:28Z",
+     "status": "monitoring",
+     "body": "Claude Code on the web and Claude Cowork sessions are working normally again, and we are continuing to monitor with our upstream cloud provider. A small share of sessions that were active between 10:54 and 11:30 UTC on December 27 may have missing or damaged files, including files written since. If you used a session then, we recommend checking your files and continuing in a new session. Please don't delete or archive the old one."
+    },
+    {
+     "at": "2026-12-27T11:37:41Z",
+     "status": "monitoring",
+     "body": "The upstream cloud provider issue affecting Claude Code and Claude Cowork is recovering, and most sessions are working normally again. Some people may find that recent files in their cloud sessions are missing or damaged. We're continuing to monitor."
+    },
+    {
+     "at": "2026-12-27T11:21:30Z",
+     "status": "investigating",
+     "body": "We are investigating an issue causing some existing Claude Code on the web and Claude Cowork sessions to become unresponsive. We will provide an update as soon as possible."
+    }
+   ],
+   "url": "https://stspg.io/228ghwd6fym2",
+   "cause": "third-party",
+   "cause_basis": "provider",
+   "cause_evidence": "...again, and we are continuing to monitor with our upstream cloud provider. A small share of sessions that we..."
+  },
   {
    "key": "coinbase:bk5f2jylk4ww",
    "source": "coinbase",
@@ -196,14 +239,19 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-26T14:43:03Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-27T09:50:44Z",
+   "duration_min": 1147,
    "components": [
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-27T09:50:44Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from a subset of Twilio Long Codes to Mexico is operating normally."
+    },
     {
      "at": "2026-12-27T05:16:54Z",
      "status": "monitoring",
@@ -261,6 +309,11 @@
     "SMS, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-27T12:21:40Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery failures from a subset of Twilio Long Codes to Wind Tre network subscribers in Italy. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-27T04:14:57Z",
      "status": "identified",

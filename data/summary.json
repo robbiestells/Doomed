@@ -1,8 +1,8 @@
 {
  "window_days": 90,
  "min_severity": "major",
- "total": 82,
- "per_week_avg": 6.38,
+ "total": 80,
+ "per_week_avg": 6.22,
  "by_service": [
   [
    "GitHub",
@@ -10,7 +10,7 @@
   ],
   [
    "Box",
-   14
+   13
   ],
   [
    "Vercel",
@@ -41,16 +41,16 @@
    3
   ],
   [
-   "Squarespace",
-   2
-  ],
-  [
    "Coinbase",
    2
   ],
   [
    "npm",
    2
+  ],
+  [
+   "Squarespace",
+   1
   ],
   [
    "Shopify",
@@ -71,11 +71,11 @@
  ],
  "by_category": [
   [
-   "saas",
-   32
+   "developer",
+   30
   ],
   [
-   "developer",
+   "saas",
    30
   ],
   [
@@ -106,7 +106,7 @@
  "by_week": [
   [
    "2026-W40",
-   7
+   5
   ],
   [
    "2026-W41",
@@ -160,11 +160,11 @@
  "by_cause": [
   [
    "unknown",
-   36
+   35
   ],
   [
    "software-change",
-   30
+   29
   ],
   [
    "config-change",
@@ -183,7 +183,7 @@
    2
   ]
  ],
- "cause_known_pct": 56.1,
+ "cause_known_pct": 56.2,
  "by_weekday": [
   [
    "Tue",
@@ -195,7 +195,7 @@
   ],
   [
    "Mon",
-   16
+   14
   ],
   [
    "Thu",
