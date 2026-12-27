@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T13:30:03Z",
+ "generated_at": "2026-12-27T17:30:19Z",
  "count": 1413,
  "incidents": [
   {
@@ -90,12 +90,17 @@
    "kind": "feed",
    "title": "Delayed Sends and Receives - Solana Network",
    "severity": "none",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-26T23:18:16Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-27T14:22:01Z",
+   "duration_min": 903,
    "components": [],
    "updates": [
+    {
+     "at": "2026-12-27T14:22:01Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
     {
      "at": "2026-12-26T23:18:16Z",
      "status": "investigating",
