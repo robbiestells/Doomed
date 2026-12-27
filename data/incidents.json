@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-27T18:55:03Z",
- "count": 1413,
+ "generated_at": "2026-12-27T22:55:51Z",
+ "count": 1414,
  "incidents": [
+  {
+   "key": "cloudflare:v17wnpxzsg3p",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Dashboard unavailable for some users",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-27T21:22:27Z",
+   "resolved_at": "2026-12-27T22:35:28Z",
+   "duration_min": 73,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-27T22:35:28Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-27T21:22:27Z",
+     "status": "monitoring",
+     "body": "Some users are unable to load the Cloudflare Dashboard. The data plane traffic is not impacted."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/v17wnpxzsg3p",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "anthropic:vvbkfxvwkx5m",
    "source": "anthropic",
@@ -1128,8 +1158,8 @@
    "duration_min": 40,
    "components": [
     "Durable Objects",
-    "AI Search",
     "Artifacts",
+    "AI Search",
     "Containers",
     "D1",
     "Workers Assets",

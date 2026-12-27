@@ -1,12 +1,12 @@
 {
  "window_days": 90,
  "min_severity": "major",
- "total": 80,
- "per_week_avg": 6.22,
+ "total": 79,
+ "per_week_avg": 6.14,
  "by_service": [
   [
    "GitHub",
-   28
+   27
   ],
   [
    "Box",
@@ -71,12 +71,12 @@
  ],
  "by_category": [
   [
-   "developer",
+   "saas",
    30
   ],
   [
-   "saas",
-   30
+   "developer",
+   29
   ],
   [
    "cloud",
@@ -106,7 +106,7 @@
  "by_week": [
   [
    "2026-W40",
-   5
+   4
   ],
   [
    "2026-W41",
@@ -164,7 +164,7 @@
   ],
   [
    "software-change",
-   29
+   28
   ],
   [
    "config-change",
@@ -183,7 +183,7 @@
    2
   ]
  ],
- "cause_known_pct": 56.2,
+ "cause_known_pct": 55.7,
  "by_weekday": [
   [
    "Tue",
@@ -195,7 +195,7 @@
   ],
   [
    "Mon",
-   14
+   13
   ],
   [
    "Thu",
