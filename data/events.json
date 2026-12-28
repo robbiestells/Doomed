@@ -1,7 +1,40 @@
 {
- "generated_at": "2026-12-28T11:44:38Z",
- "count": 315,
+ "generated_at": "2026-12-28T21:42:29Z",
+ "count": 316,
  "events": [
+  {
+   "key": "news:Microsoft:2026-12-28",
+   "brand": "Microsoft",
+   "category": "saas",
+   "title": "Microsoft 365 Outage Phishing: Fake Recovery Notices and Device-Code Sign-In Risks",
+   "first_reported": "2026-12-28",
+   "last_reported": "2026-12-28",
+   "articles": 3,
+   "evidence_pages": 0,
+   "outlets": 2,
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "other_industry": false,
+   "ai_link": "none",
+   "ai_evidence": null,
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY1ZTNndOeVJvVmwzRmo3UldwSENYekFhNHEwMkViOWhMVDlYNDFQejNkNEVkZlFKLUFYcmdtclNpUVg3a3hoVHRPRTlrTS1wb1EtTVJnc09EYUtFdng5MU1FVjR4X0JmbE1YQWx3aE9GTnk0VFNGbFR1NC1CamkwYkxJNDVzT2Y1b29B?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVjcwNW1ISzAyWnA5VHQ3blhEQTZxWS03RFNKenMwVF82dW9jXzRjUkFFaFpjMXF1ZXVPM1JIZ212Yjd0U0ZNb1gxa0pLRW9ZY2l6MENXb1FiWnY2cGlBQlFzaUZXVzdnVVdHRnhHZ2VqeFAwU3dUQzhlSVdnTjNGcHREc3o2VTk0NmJxZW1DRHhSVV93dHZSSVVtUG02MDN2cHJfcl85WjlIOElwZjZPbTU0cXdvSER3QlFHZmUtdVVBc0U?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzdtUzNhYzhMSUpGSnJ3czN2bVpsb2daN21mNW1HTmhYbTByS1lzSi02M0NfY0Izc2MyMm1Lc00yX0lRa201cTFvSmE4NVBtRzRmSHVyLXp1V0QyMnE1ODBPWFU0bEFrenpFMm9nRVNVVk9aR3lkMTdSV3k2Y3ZCZ2VnTkpXblh5aV9NQi1nMjdaX0RhN3p1ZjdWUmxjQ3owVGpzTndZMGp1RHVVMzFRSm1DTnV6dEZOZkJkMlpYZ25pUQ?oc=5"
+   ],
+   "service": "Microsoft",
+   "kind": "news",
+   "severity": "reported",
+   "sources": [
+    "news"
+   ],
+   "started_at": "2026-12-28T00:00:00Z",
+   "resolved_at": null,
+   "time_precision": "day",
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
   {
    "key": "github:m2td10j57zfm",
    "source": "github",
@@ -2590,7 +2623,7 @@
     "manual",
     "news"
    ],
-   "articles": 1204,
+   "articles": 1209,
    "first_reported": "2026-11-12",
    "last_reported": "2026-11-14",
    "other_industry": true,

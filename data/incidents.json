@@ -1,7 +1,171 @@
 {
- "generated_at": "2026-12-28T11:44:38Z",
- "count": 1416,
+ "generated_at": "2026-12-28T21:42:23Z",
+ "count": 1421,
  "incidents": [
+  {
+   "key": "zoom:xz2dbg05ksc4",
+   "source": "zoom",
+   "service": "Zoom",
+   "category": "saas",
+   "kind": "feed",
+   "title": "Service Degradation Affecting Zoom Android clients downloaded through Intune.",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-28T20:15:38Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Download Center & Clients"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-28T20:15:39Z",
+     "status": "investigating",
+     "body": "We are currently investigating a service degradation affecting a subset of users with the Zoom Android client 7.2.5 downloaded through Intune.\n\nOur team is actively working to identify the impact and root cause. We will provide an update as soon as more information becomes available.\n\nWe appreciate your patience as we work to resolve this issue."
+    }
+   ],
+   "url": "https://stspg.io/b8fpb3z71xrv",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "coinbase:bpnc3712b2qf",
+   "source": "coinbase",
+   "service": "Coinbase",
+   "category": "bank",
+   "kind": "feed",
+   "title": "Delayed Deposits - USDC on Base",
+   "severity": "none",
+   "status": "investigating",
+   "started_at": "2026-12-28T18:00:11Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-28T18:00:11Z",
+     "status": "investigating",
+     "body": "Some users may experience delayed USDC deposits on the Base network. Buys, Sells, and Fiat withdrawals/deposits remain unaffected. We\u2019re working on this issue and will provide updates as soon as possible. Your funds are safe."
+    }
+   ],
+   "url": "https://stspg.io/l03khp0df9zg",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:kxgowb1vekx6",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Network Route Leak",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-28T17:35:00Z",
+   "resolved_at": "2026-12-28T18:10:00Z",
+   "duration_min": 35,
+   "components": [
+    "R2"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-28T18:10:00Z",
+     "status": "resolved",
+     "body": "One of Cloudflare's peers experienced a route leak, affecting network performance in South America. We have mitigated impact."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/kxgowb1vekx6",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:4m4ump8uy66q",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "AI Search Billing",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-28T15:27:09Z",
+   "resolved_at": "2026-12-28T15:35:37Z",
+   "duration_min": 8,
+   "components": [
+    "AI Search",
+    "Billing"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-28T15:35:37Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-28T15:27:09Z",
+     "status": "investigating",
+     "body": "We are investigating reports of AI Search customers reporting overcharging in their statements."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/4m4ump8uy66q",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:cj0gzcqn86qh",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Receipt Delays from Twilio to Claro Dominican Republic",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-28T12:55:32Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Latin America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-28T19:11:15Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery receipts from Twilio to Claro network subscribers in the Dominican Republic and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-28T17:05:24Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery receipts from Twilio to Claro network subscribers in the Dominican Republic and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-28T16:32:43Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Claro network subscribers in the Dominican Republic. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-28T15:32:18Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Claro network subscribers in the Dominican Republic. Our team has identified the cause, and is working to resolve the issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-28T14:07:23Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Claro network subscribers in the Dominican Republic. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-28T12:55:33Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery receipt delays from Twilio to Claro network subscribers in the Dominican Republic. Our team is actively investigating this issue. Message delivery may succeed, but delivery receipts may be delayed. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/w7z6qx0ms0zy",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:81zylvfzydb5",
    "source": "twilio",
@@ -57,14 +221,19 @@
    "kind": "feed",
    "title": "Voice Call Failures from Network Subscribers to a Subset of Twilio Spain Phone Numbers",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-27T23:43:36Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-28T12:37:39Z",
+   "duration_min": 774,
    "components": [
     "Voice, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-28T12:37:39Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and voice calls from network subscribers to a subset of Twilio Spain Phone Numbers are operating normally."
+    },
     {
      "at": "2026-12-28T09:08:11Z",
      "status": "monitoring",
@@ -440,14 +609,24 @@
    "kind": "feed",
    "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to Wind Tre Italy",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-26T13:25:20Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-28T18:50:35Z",
+   "duration_min": 3205,
    "components": [
     "SMS, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-28T18:50:35Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from a subset of Twilio Long Codes to Wind Tre network subscribers in Italy is operating normally."
+    },
+    {
+     "at": "2026-12-28T16:47:26Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from a subset of Twilio Long Codes to Wind Tre network subscribers in Italy and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-28T04:22:08Z",
      "status": "identified",
@@ -705,9 +884,9 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "SMS Delivery Delays From a Subset of Twilio Alphanumeric Sender ID to Mobile Oman",
+   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID to Mobile Oman",
    "severity": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started_at": "2026-12-25T08:59:53Z",
    "resolved_at": null,
    "duration_min": null,
@@ -715,6 +894,21 @@
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-28T18:53:34Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Sender ID to Mobile network subscribers in Oman and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-28T14:51:56Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Sender ID to Mobile network subscribers in Oman and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-28T12:49:44Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Sender ID to Mobile network subscribers in Oman and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-28T03:53:07Z",
      "status": "identified",
@@ -884,6 +1078,46 @@
     "Voice, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-28T21:37:38Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-28T19:36:58Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from Twilio Phone Numbers to VIVACOM network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-28T18:27:23Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to VIVACOM network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-28T16:26:20Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to VIVACOM network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-28T15:24:39Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to VIVACOM network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-28T14:27:46Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-28T13:16:14Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to VIVACOM network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-28T12:38:45Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-28T05:22:43Z",
      "status": "monitoring",
