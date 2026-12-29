@@ -1,5 +1,5 @@
 first_reported,last_reported,service,category,title,severity,cause,cause_basis,ai_link,ai_service_affected,ai_evidence,articles,sources,key
-2026-12-28,2026-12-28,Microsoft,saas,Microsoft 365 Outage Phishing: Fake Recovery Notices and Device-Code Sign-In Risks,reported,unknown,,none,False,,3,news,news:Microsoft:2026-12-28
+2026-12-28,2026-12-29,Microsoft,saas,"2026 Microsoft Outage Lessons: Offline Backups, Recovery Codes and Authenticator Changes",reported,unknown,,speculated,False,"2026 Enterprise Tech Lessons: AI Budget Risks, Exposed Systems and Microsoft Cloud Outages",5,news,news:Microsoft:2026-12-28
 2026-12-22,2026-12-22,GitHub,developer,Missing Code Scanning/Quality runs on some PRs,critical,unknown,,none,False,,0,status-page,github:m2td10j57zfm
 2026-12-18,2026-12-19,FAA,transport,FAA Imposes Ground Stop at Los Angeles Airport Over Radar Outage,reported,unknown,,none,False,,8,news,news:FAA:2026-12-18
 2026-12-17,2026-12-19,Cloudflare,cdn-network,DNS Belgium warns of disruptions following Cloudflare’s departure,reported,config-change,press,none,False,,5,news,news:Cloudflare:2026-12-17
@@ -50,7 +50,7 @@ first_reported,last_reported,service,category,title,severity,cause,cause_basis,a
 2026-11-13,2026-11-13,GitHub,developer,Incident with Pull Requests,major,config-change,provider,none,False,,0,status-page,github:1xzmt89vv61l
 2026-11-13,2026-11-15,Google Cloud,cloud,CNA938 Rewind - Google Cloud outage exposes risks: Are banks too dependent on Big Tech?,reported,unknown,,none,False,,4,news,news:Google Cloud:2026-11-13
 2026-11-13,2026-11-22,FAA,transport,FAA ground stop sparks cyberattack questions. Here’s what officials are saying,reported,network,press,none,False,,15,news,news:FAA:2026-11-13
-2026-11-12,2026-11-14,Microsoft 365 / Outlook,saas,"Outlook, Teams, Copilot outage; secure-connection process overwhelmed on servers",critical,software-change,override,cited-cause,True,Microsoft president warns of ongoing tech outages due to AI security threats,1209,manual|news,manual:2026-11-12-microsoft-365
+2026-11-12,2026-11-14,Microsoft 365 / Outlook,saas,"Outlook, Teams, Copilot outage; secure-connection process overwhelmed on servers",critical,software-change,override,cited-cause,True,Microsoft president warns of ongoing tech outages due to AI security threats,1216,manual|news,manual:2026-11-12-microsoft-365
 2026-11-11,2026-11-11,GitHub,developer,"Impact across multiple GitHub products including Actions, Pages, and Copilot products.",critical,software-change,provider,none,True,,0,status-page,github:dvy0t3mvh1lg
 2026-11-10,2026-11-10,Notion,saas,Some Notion Agent sessions may hang or stop updating,major,unknown,,none,False,,0,status-page,notion:01M73GD2431C577QYYH7W6TMNQ
 2026-11-10,2026-11-10,GitHub,developer,Incident with Git Operations and Pull Requests,critical,capacity-overload,provider,none,False,,0,status-page,github:hnf21m9jkl3c
@@ -136,9 +136,9 @@ first_reported,last_reported,service,category,title,severity,cause,cause_basis,a
 2026-07-27,2026-07-27,Discord,consumer-app,"session starts, DM message delivery down",major,unknown,,none,False,,0,status-page,discord:0gz6pdq1c141
 2026-07-27,2026-07-29,Microsoft,saas,"Xbox outage shouldn’t have affected games on disc, Microsoft confirms",reported,unknown,,none,False,,5,news,news:Microsoft:2026-07-27
 2026-07-25,2026-07-25,Reddit,consumer-app,Degraded performance across the site,major,unknown,,none,False,,0,status-page,reddit:3t7xtffbb544
+2026-07-24,2026-07-25,AWS,cloud,PlayStation Network Goes Down Worldwide as AWS Outage Cascades Across Gaming Services,reported,unknown,,none,False,,4,news,news:AWS:2026-07-24
 2026-07-24,2026-07-26,Apple,consumer-app,"AWS Outage Disrupts DoorDash, Reddit, Hulu and Apple Pay as Major Websites Go Down",reported,unknown,,none,False,,2,news,news:Apple:2026-07-24
 2026-07-24,2026-07-24,PlayStation,consumer-app,PlayStation’s Day-Long Outage Has Gamers Asking What’s So Wrong with Discs,reported,unknown,,none,False,,4,news,news:PlayStation:2026-07-24
-2026-07-24,2026-07-25,AWS,cloud,PlayStation Network Goes Down Worldwide as AWS Outage Cascades Across Gaming Services,reported,unknown,,none,False,,4,news,news:AWS:2026-07-24
 2026-07-23,2026-07-23,Box,saas,[Medium] Issues with Box Hubs,major,software-change,provider,none,False,,0,status-page,box:p8jg1sgbmk4n
 2026-07-23,2026-07-23,Box,saas,[Medium] Issues with File Requests,major,capacity-overload,provider,none,False,,0,status-page,box:73k8gbsk6nf0
 2026-07-23,2026-07-25,Microsoft,saas,"Microsoft 365 Services Outage Impacted Teams, Copilot, Purview and Other Services",reported,software-change,press,speculated,True,"Microsoft 365 Services Outage Impacted Teams, Copilot, Purview and Other Services",22,news,news:Microsoft:2026-07-23
@@ -213,8 +213,8 @@ first_reported,last_reported,service,category,title,severity,cause,cause_basis,a
 2026-02-25,2026-02-25,Box,saas,[Medium] Customers may experience issues with Uploads and Downloads for the UK zone,major,unknown,,none,False,,0,status-page,box:8fz6wqqt5csw
 2026-02-24,2026-02-25,Box,saas,[Critical] Issue with Box API,critical,capacity-overload,provider,none,False,,0,status-page,box:yb6gsksvbkzf
 2026-02-24,2026-02-24,Box,saas,[Critical] Issues with Multiple Box Services,critical,software-change,provider,none,False,,0,status-page,box:wf5c7yk7rnss
-2026-02-20,2026-02-21,Cloudflare,cdn-network,List of sites down after Cloudflare outage with Bet 365 among those affected,reported,unknown,,none,False,,7,news,news:Cloudflare:2026-02-20
 2026-02-20,2026-02-21,AWS,cloud,Amazon pushes back on Financial Times report blaming AI coding tools for AWS outages,reported,unknown,,cited-cause,False,13-hour AWS outage reportedly caused by Amazon's own AI tools,7,news,news:AWS:2026-02-20
+2026-02-20,2026-02-21,Cloudflare,cdn-network,List of sites down after Cloudflare outage with Bet 365 among those affected,reported,unknown,,none,False,,7,news,news:Cloudflare:2026-02-20
 2026-02-11,2026-02-11,Squarespace,saas,Customers unable to create new trial sites,major,unknown,,none,False,,0,status-page,squarespace:vzyr2v0f59w7
 2026-02-11,2026-02-11,Squarespace,saas,Acuity Scheduling / Webhook delivery delay,major,unknown,,none,False,,0,status-page,squarespace:pljhhyxcnt0z
 2026-02-10,2026-02-11,Apple,consumer-app,"iCloud is Down: Apple Services Outage Affects Photos, Find My and More",reported,unknown,,none,False,,3,news,news:Apple:2026-02-10

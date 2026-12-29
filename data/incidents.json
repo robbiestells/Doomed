@@ -1,7 +1,96 @@
 {
- "generated_at": "2026-12-29T13:38:19Z",
- "count": 1422,
+ "generated_at": "2026-12-29T19:10:01Z",
+ "count": 1425,
  "incidents": [
+  {
+   "key": "twilio:9mcs9dqmbbg4",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric and Long Codes to AT&T Mexico",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-29T19:08:19Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Latin America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-29T19:08:19Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Alphanumeric and Long Codes to AT&T network subscribers in Mexico. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/kb3w1nb7xqgs",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "vercel:h6hy3ccgzzr8",
+   "source": "vercel",
+   "service": "Vercel",
+   "category": "cloud",
+   "kind": "feed",
+   "title": "Partial delivery failures for external drains",
+   "severity": "none",
+   "status": "resolved",
+   "started_at": "2026-12-29T17:49:44Z",
+   "resolved_at": "2026-12-29T17:49:21Z",
+   "duration_min": 0,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-29T17:49:21Z",
+     "status": "resolved",
+     "body": "On December 29, 2026, some Vercel Functions runtime logs from Washington (iad1) did not reach external drains between 12:27 and 14:26 UTC. Some AI Gateway events also did not reach external drains between 12:35 and 14:22 UTC.\n\nLive drain delivery returned to normal at 14:26 UTC. No action is required to restore delivery, but missing events will not be sent automatically. Vercel retained the affected data. The runtime logs are available in Vercel Dashboard \u2192 Logs. If you need help retrieving data from the affected window, contact Vercel Support."
+    }
+   ],
+   "url": "https://stspg.io/9ks1lyfkjtk8",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:72sy69lvjx7y",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-29T14:52:30Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Voice, Latin America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-29T17:54:09Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Brazil. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-29T15:52:53Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Brazil. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-29T14:52:30Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Brazil. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/hx8191g0n2nd",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:8fw0l5x2x4lf",
    "source": "twilio",
@@ -10,14 +99,19 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to Avea Turkey",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-29T11:01:00Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-29T14:23:06Z",
+   "duration_min": 202,
    "components": [
     "SMS, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-29T14:23:06Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to Avea network subscribers in Turkey is operating normally."
+    },
     {
      "at": "2026-12-29T12:55:03Z",
      "status": "monitoring",
@@ -1152,7 +1246,7 @@
    "kind": "feed",
    "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
    "severity": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started_at": "2026-12-24T12:48:16Z",
    "resolved_at": null,
    "duration_min": null,
@@ -1160,6 +1254,16 @@
     "Voice, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-29T16:09:40Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-29T14:08:56Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-29T10:31:08Z",
      "status": "identified",

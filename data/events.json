@@ -1,27 +1,29 @@
 {
- "generated_at": "2026-12-29T13:38:20Z",
+ "generated_at": "2026-12-29T19:10:06Z",
  "count": 316,
  "events": [
   {
    "key": "news:Microsoft:2026-12-28",
    "brand": "Microsoft",
    "category": "saas",
-   "title": "Microsoft 365 Outage Phishing: Fake Recovery Notices and Device-Code Sign-In Risks",
+   "title": "2026 Microsoft Outage Lessons: Offline Backups, Recovery Codes and Authenticator Changes",
    "first_reported": "2026-12-28",
-   "last_reported": "2026-12-28",
-   "articles": 3,
+   "last_reported": "2026-12-29",
+   "articles": 5,
    "evidence_pages": 0,
-   "outlets": 2,
+   "outlets": 3,
    "cause": "unknown",
    "cause_basis": null,
    "cause_evidence": null,
    "other_industry": false,
-   "ai_link": "none",
-   "ai_evidence": null,
+   "ai_link": "speculated",
+   "ai_evidence": "2026 Enterprise Tech Lessons: AI Budget Risks, Exposed Systems and Microsoft Cloud Outages",
    "urls": [
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY1ZTNndOeVJvVmwzRmo3UldwSENYekFhNHEwMkViOWhMVDlYNDFQejNkNEVkZlFKLUFYcmdtclNpUVg3a3hoVHRPRTlrTS1wb1EtTVJnc09EYUtFdng5MU1FVjR4X0JmbE1YQWx3aE9GTnk0VFNGbFR1NC1CamkwYkxJNDVzT2Y1b29B?oc=5",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVjcwNW1ISzAyWnA5VHQ3blhEQTZxWS03RFNKenMwVF82dW9jXzRjUkFFaFpjMXF1ZXVPM1JIZ212Yjd0U0ZNb1gxa0pLRW9ZY2l6MENXb1FiWnY2cGlBQlFzaUZXVzdnVVdHRnhHZ2VqeFAwU3dUQzhlSVdnTjNGcHREc3o2VTk0NmJxZW1DRHhSVV93dHZSSVVtUG02MDN2cHJfcl85WjlIOElwZjZPbTU0cXdvSER3QlFHZmUtdVVBc0U?oc=5",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzdtUzNhYzhMSUpGSnJ3czN2bVpsb2daN21mNW1HTmhYbTByS1lzSi02M0NfY0Izc2MyMm1Lc00yX0lRa201cTFvSmE4NVBtRzRmSHVyLXp1V0QyMnE1ODBPWFU0bEFrenpFMm9nRVNVVk9aR3lkMTdSV3k2Y3ZCZ2VnTkpXblh5aV9NQi1nMjdaX0RhN3p1ZjdWUmxjQ3owVGpzTndZMGp1RHVVMzFRSm1DTnV6dEZOZkJkMlpYZ25pUQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzdtUzNhYzhMSUpGSnJ3czN2bVpsb2daN21mNW1HTmhYbTByS1lzSi02M0NfY0Izc2MyMm1Lc00yX0lRa201cTFvSmE4NVBtRzRmSHVyLXp1V0QyMnE1ODBPWFU0bEFrenpFMm9nRVNVVk9aR3lkMTdSV3k2Y3ZCZ2VnTkpXblh5aV9NQi1nMjdaX0RhN3p1ZjdWUmxjQ3owVGpzTndZMGp1RHVVMzFRSm1DTnV6dEZOZkJkMlpYZ25pUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ONWdLQmRzRkl5dGRwSThYemR0dTZJc1dkSkZNQ0VkbWxiSGpyeDN4TDNPZlkxanBnSURjYmZpcnpCV0Z5TmhMdXpLcW1LVE9wY1dPUkNtZklMUVhVSHA1TU5FVU5Od1U2VTh5ag?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaWE5Nm1Tb2ZQWGlIWDBvNU5oMkczR0xvUFUyUFpqa2JWeHhWdll5NERkaDZVQzZjdFh3YWx5a1BTdnl2VS1oUHg2R2F5RVA0MHk0QmlXWnVJdVBfb3c3cU8zZG53TkZUTlFhMF9fVkJLUG5oQmhYWThIbGdMeklVN29Nc0dxLTN4aHc0NWFZaFc2X1Q1ZjdKbm8yMXhFV1kxdFJteWhORkFfTGw4M2F4ZFViTEJ4VzJORklPSFVteU9VdXZB?oc=5"
    ],
    "service": "Microsoft",
    "kind": "news",
@@ -2623,7 +2625,7 @@
     "manual",
     "news"
    ],
-   "articles": 1209,
+   "articles": 1216,
    "first_reported": "2026-11-12",
    "last_reported": "2026-11-14",
    "other_industry": true,
@@ -7436,6 +7438,40 @@
    "life_impact": "daily"
   },
   {
+   "key": "news:AWS:2026-07-24",
+   "brand": "AWS",
+   "category": "cloud",
+   "title": "PlayStation Network Goes Down Worldwide as AWS Outage Cascades Across Gaming Services",
+   "first_reported": "2026-07-24",
+   "last_reported": "2026-07-25",
+   "articles": 4,
+   "evidence_pages": 0,
+   "outlets": 4,
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "other_industry": false,
+   "ai_link": "none",
+   "ai_evidence": null,
+   "urls": [
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVF93UXBxU0M2dm1DU2R1SWR3MHplZGVNR1IzRGw1U2NlaTJUeVV4YzNnS0xmeDRFSUdXME5ORFRpNW52ZmZEa3VkY1Yxc2NGYWo0RUFfeXpRMHBxTDNjUFZnN29OUnpuMkR2S19yb1c2WkltMTl6ZW02NGxVTGktTWktREN2cGtiZ25EVVREVkdhQXJSLV9EczJPemlPdTlxMDM5WUhZSWVNRE12T01SbWc3STMydEUzU2Z0WDA2SjByVlg3cW9RQkpUUDhKYVVjbDgw?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdmlGUGw4bk9TZ3R0T1VTWmZtNGMyU1dvSXJyLXd0dGh0NUUxTE9TdFNuU3NLSDhscndQRkFiUDBjcFZsS2dHTUI5S2J3TDczdTB1NUJKWU8tXzF5czh6dl9PYjByXzhqc082MHU3dWN3WUQ5UGFnM2RQdHNEMWt6SzAwWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMDNGWnJxN3VrTDFNUE9oZkF6LTZ5NE9GLVZYaTd0ajNJMjlOSmJfbG5pYzlseWRlaGdPTC1veWlGZWI0d25kMkEzalVPLS12RGRSR2ZTTnVJNVM4NU1nQnBMb0IwNmg0WkR3UDlnSUJ0SWdDZTJwUl9BcVJyMUhKTmtZT3NSWmZQZG9LV21abzU5SG5XdmtpeVRBV0RVY0pmMFdIblRjYzc4MXp2aFE?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUNmtkd3Jia3hob2pPY0RXeFFhQ3YxNWhmamFOSzdCU0c0R2tDR3cyZEFNMC01UXZOem5NR0YwdEJhRkNscEZJTXFVUW9RZWgxV195azlHQlZZYlVNRjRFbHpvZ011dEE?oc=5"
+   ],
+   "service": "AWS",
+   "kind": "news",
+   "severity": "reported",
+   "sources": [
+    "news"
+   ],
+   "started_at": "2026-07-24T00:00:00Z",
+   "resolved_at": null,
+   "time_precision": "day",
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
+  {
    "key": "news:Apple:2026-07-24",
    "brand": "Apple",
    "category": "consumer-app",
@@ -7500,40 +7536,6 @@
    "time_precision": "day",
    "ai_service_affected": false,
    "life_impact": "daily"
-  },
-  {
-   "key": "news:AWS:2026-07-24",
-   "brand": "AWS",
-   "category": "cloud",
-   "title": "PlayStation Network Goes Down Worldwide as AWS Outage Cascades Across Gaming Services",
-   "first_reported": "2026-07-24",
-   "last_reported": "2026-07-25",
-   "articles": 4,
-   "evidence_pages": 0,
-   "outlets": 4,
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null,
-   "other_industry": false,
-   "ai_link": "none",
-   "ai_evidence": null,
-   "urls": [
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVF93UXBxU0M2dm1DU2R1SWR3MHplZGVNR1IzRGw1U2NlaTJUeVV4YzNnS0xmeDRFSUdXME5ORFRpNW52ZmZEa3VkY1Yxc2NGYWo0RUFfeXpRMHBxTDNjUFZnN29OUnpuMkR2S19yb1c2WkltMTl6ZW02NGxVTGktTWktREN2cGtiZ25EVVREVkdhQXJSLV9EczJPemlPdTlxMDM5WUhZSWVNRE12T01SbWc3STMydEUzU2Z0WDA2SjByVlg3cW9RQkpUUDhKYVVjbDgw?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdmlGUGw4bk9TZ3R0T1VTWmZtNGMyU1dvSXJyLXd0dGh0NUUxTE9TdFNuU3NLSDhscndQRkFiUDBjcFZsS2dHTUI5S2J3TDczdTB1NUJKWU8tXzF5czh6dl9PYjByXzhqc082MHU3dWN3WUQ5UGFnM2RQdHNEMWt6SzAwWQ?oc=5",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMDNGWnJxN3VrTDFNUE9oZkF6LTZ5NE9GLVZYaTd0ajNJMjlOSmJfbG5pYzlseWRlaGdPTC1veWlGZWI0d25kMkEzalVPLS12RGRSR2ZTTnVJNVM4NU1nQnBMb0IwNmg0WkR3UDlnSUJ0SWdDZTJwUl9BcVJyMUhKTmtZT3NSWmZQZG9LV21abzU5SG5XdmtpeVRBV0RVY0pmMFdIblRjYzc4MXp2aFE?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUNmtkd3Jia3hob2pPY0RXeFFhQ3YxNWhmamFOSzdCU0c0R2tDR3cyZEFNMC01UXZOem5NR0YwdEJhRkNscEZJTXFVUW9RZWgxV195azlHQlZZYlVNRjRFbHpvZ011dEE?oc=5"
-   ],
-   "service": "AWS",
-   "kind": "news",
-   "severity": "reported",
-   "sources": [
-    "news"
-   ],
-   "started_at": "2026-07-24T00:00:00Z",
-   "resolved_at": null,
-   "time_precision": "day",
-   "ai_service_affected": false,
-   "life_impact": "work"
   },
   {
    "key": "box:p8jg1sgbmk4n",
@@ -11419,41 +11421,6 @@
    "life_impact": "work"
   },
   {
-   "key": "news:Cloudflare:2026-02-20",
-   "brand": "Cloudflare",
-   "category": "cdn-network",
-   "title": "List of sites down after Cloudflare outage with Bet 365 among those affected",
-   "first_reported": "2026-02-20",
-   "last_reported": "2026-02-21",
-   "articles": 7,
-   "evidence_pages": 0,
-   "outlets": 6,
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null,
-   "other_industry": false,
-   "ai_link": "none",
-   "ai_evidence": null,
-   "urls": [
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UeE1MNldSZ2s1cUZ5REJ1RUNzVkduRFZRN090V24yVjFscjY1WXF5Ti05R0VoOHRGd09LcnZZMnBvSG1FdldkeW8xbHBWdW51d3VnNnNEMjRnUkNjOFdSb0gzdHJJNnZXd2Y1ZndoT0s?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNlZ1U1Rhc0l6d25fcVprQ3Bib1RDUGtmc254VHI3eUUyeVJrTU1ISEdPZXBibXoxSnc0UmpYYmJBOFhGNEQ0R3JNT0xITXRYazk4QnFBZklpRTczMVNscmZHeXozbE0waGhJcVpLZ0ZCeFlEVGlabEZUQmZyQlBOTkRvWVRCc05BQUE?oc=5",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWEJKOHdmUEl1Z2ZmOGNXMWtwYVRjcm9TZURzRk5OSlhUTVRUMkpDa00yaFc2MXUtTXZMNVFkUXlDdmF5SEprbU8zQ0JncjUzd1NzMERySGxsMkxOVFRXVGN0Q0tMbTlRTXV6UjhuUm54V0tvNHNJXzBoSDFadjZSTEtUcVA0QmpqeVBkc0t4U2JJd1pCTldoV0MzY1hnM2c?oc=5",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS1V5MnY3RGpFcTZRTk5QLVItTlFjUlRwRktseXFZdFZJVzdKd3c4VzlpaUlxcnhhWG1LdWI0Vjh2Y3QzSU9pSE9CSWVUQkJLc1JBUk1NZkZBS2tUYkdqWkZoQXR2cmNxV3IzMVN5bDF5RGNiMG1vWHRkR1Q2RGxvVzRlVTgxQWZIQnZUc21MdWM4Y0lDMU9RSg?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc0w4MTNnaXZ1WjZ1bGVJZjFnQzI2TV9hVEdGb3o3V3VJUnMtdTY4WUxRMHFwYUkyWUFuM29WUmh1OWYwTjJGSWlxWnZlQUpmbDNQTHJwbU1IMUVjVHpWSWJrckJRNy13bFJDVC0xeDdZZ1FPOFl1cmt3T0NOT0p6RWJGQVQxYTNHcGJIdm4tRW54aWZwRjFXNWk4YVdxN2w4ZlJvLURvQzlORVNvMVhWeNIBtgFBVV95cUxPckR1Z2w1SG9ySHJ2OC1WX1o1YzhEb29sRUVQa1JCVk04OXE0MkduaFRzcXhfdUMyQnJaWkY3WXFQaTB1Y2hiMlhiVlladG9SMEgxRnlqeU9jZlRiS3BzN0NjekFuUldrQkdyNjZjcUJ0d2ljWDNkdDZ5ZHUzRFpGNVlVdmVRWGJVamstUEJlWnRPaXRIYTJEcDZVWmx5ZGxyLXNWWGRvWWtFZEZhRmlVbG8wcHRuUQ?oc=5"
-   ],
-   "service": "Cloudflare",
-   "kind": "news",
-   "severity": "reported",
-   "sources": [
-    "news"
-   ],
-   "started_at": "2026-02-20T00:00:00Z",
-   "resolved_at": null,
-   "time_precision": "day",
-   "ai_service_affected": false,
-   "life_impact": "work"
-  },
-  {
    "key": "news:AWS:2026-02-20",
    "brand": "AWS",
    "category": "cloud",
@@ -11477,6 +11444,41 @@
     "https://news.google.com/rss/articles/CBMingFBVV95cUxQNjJpc3N5VEZMVndHMmhwbktOWW40ZWtpV056T0pBdDJUSHFUZmM5UWFmYndRWGVEY196R2tBSGVSRE5mZ3hkMDRGUEV2R2xPdDNuV0tPMkRNeWU5WlV2VWlERFR6MDJjUUoyVlVUQkdRaHNkbVVGelFOdVlxXzRVWGdTNnU3WlpMcmRYdW9wU1dwa1dFMjNTb3Y4b3lWQQ?oc=5"
    ],
    "service": "AWS",
+   "kind": "news",
+   "severity": "reported",
+   "sources": [
+    "news"
+   ],
+   "started_at": "2026-02-20T00:00:00Z",
+   "resolved_at": null,
+   "time_precision": "day",
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
+  {
+   "key": "news:Cloudflare:2026-02-20",
+   "brand": "Cloudflare",
+   "category": "cdn-network",
+   "title": "List of sites down after Cloudflare outage with Bet 365 among those affected",
+   "first_reported": "2026-02-20",
+   "last_reported": "2026-02-21",
+   "articles": 7,
+   "evidence_pages": 0,
+   "outlets": 6,
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "other_industry": false,
+   "ai_link": "none",
+   "ai_evidence": null,
+   "urls": [
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UeE1MNldSZ2s1cUZ5REJ1RUNzVkduRFZRN090V24yVjFscjY1WXF5Ti05R0VoOHRGd09LcnZZMnBvSG1FdldkeW8xbHBWdW51d3VnNnNEMjRnUkNjOFdSb0gzdHJJNnZXd2Y1ZndoT0s?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNlZ1U1Rhc0l6d25fcVprQ3Bib1RDUGtmc254VHI3eUUyeVJrTU1ISEdPZXBibXoxSnc0UmpYYmJBOFhGNEQ0R3JNT0xITXRYazk4QnFBZklpRTczMVNscmZHeXozbE0waGhJcVpLZ0ZCeFlEVGlabEZUQmZyQlBOTkRvWVRCc05BQUE?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWEJKOHdmUEl1Z2ZmOGNXMWtwYVRjcm9TZURzRk5OSlhUTVRUMkpDa00yaFc2MXUtTXZMNVFkUXlDdmF5SEprbU8zQ0JncjUzd1NzMERySGxsMkxOVFRXVGN0Q0tMbTlRTXV6UjhuUm54V0tvNHNJXzBoSDFadjZSTEtUcVA0QmpqeVBkc0t4U2JJd1pCTldoV0MzY1hnM2c?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS1V5MnY3RGpFcTZRTk5QLVItTlFjUlRwRktseXFZdFZJVzdKd3c4VzlpaUlxcnhhWG1LdWI0Vjh2Y3QzSU9pSE9CSWVUQkJLc1JBUk1NZkZBS2tUYkdqWkZoQXR2cmNxV3IzMVN5bDF5RGNiMG1vWHRkR1Q2RGxvVzRlVTgxQWZIQnZUc21MdWM4Y0lDMU9RSg?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc0w4MTNnaXZ1WjZ1bGVJZjFnQzI2TV9hVEdGb3o3V3VJUnMtdTY4WUxRMHFwYUkyWUFuM29WUmh1OWYwTjJGSWlxWnZlQUpmbDNQTHJwbU1IMUVjVHpWSWJrckJRNy13bFJDVC0xeDdZZ1FPOFl1cmt3T0NOT0p6RWJGQVQxYTNHcGJIdm4tRW54aWZwRjFXNWk4YVdxN2w4ZlJvLURvQzlORVNvMVhWeNIBtgFBVV95cUxPckR1Z2w1SG9ySHJ2OC1WX1o1YzhEb29sRUVQa1JCVk04OXE0MkduaFRzcXhfdUMyQnJaWkY3WXFQaTB1Y2hiMlhiVlladG9SMEgxRnlqeU9jZlRiS3BzN0NjekFuUldrQkdyNjZjcUJ0d2ljWDNkdDZ5ZHUzRFpGNVlVdmVRWGJVamstUEJlWnRPaXRIYTJEcDZVWmx5ZGxyLXNWWGRvWWtFZEZhRmlVbG8wcHRuUQ?oc=5"
+   ],
+   "service": "Cloudflare",
    "kind": "news",
    "severity": "reported",
    "sources": [
