@@ -1,7 +1,49 @@
 {
- "generated_at": "2026-12-29T04:41:02Z",
- "count": 1421,
+ "generated_at": "2026-12-29T13:38:19Z",
+ "count": 1422,
  "incidents": [
+  {
+   "key": "twilio:8fw0l5x2x4lf",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Avea Turkey",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-29T11:01:00Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Europe"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-29T12:55:03Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Avea network subscribers in Turkey and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-29T12:16:53Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Avea network subscribers in Turkey. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-29T11:08:21Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Avea network subscribers in Turkey. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-29T11:01:00Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Avea network subscribers in Turkey. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/8bzrxrkbh5l1",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "zoom:xz2dbg05ksc4",
    "source": "zoom",
@@ -1110,7 +1152,7 @@
    "kind": "feed",
    "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "identified",
    "started_at": "2026-12-24T12:48:16Z",
    "resolved_at": null,
    "duration_min": null,
@@ -1118,6 +1160,21 @@
     "Voice, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-29T10:31:08Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-29T08:27:03Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-29T07:26:29Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call failures from Twilio Phone Numbers to network subscribers in Bulgaria. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-29T01:38:21Z",
      "status": "monitoring",
