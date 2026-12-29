@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:36:39Z",
+ "generated_at": "2026-12-29T04:41:02Z",
  "count": 1421,
  "incidents": [
   {
@@ -10,14 +10,24 @@
    "kind": "feed",
    "title": "Service Degradation Affecting Zoom Android clients downloaded through Intune.",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-28T20:15:38Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-28T23:42:52Z",
+   "duration_min": 207,
    "components": [
     "Download Center & Clients"
    ],
    "updates": [
+    {
+     "at": "2026-12-28T23:42:52Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-28T23:03:21Z",
+     "status": "monitoring",
+     "body": "The service degradation with Zoom Android client 7.2.5 downloaded through Intune has been successfully resolved. \n\nOur team will continue to monitor the situation closely and keep you informed of any further developments."
+    },
     {
      "at": "2026-12-28T21:50:22Z",
      "status": "identified",
@@ -142,14 +152,19 @@
    "kind": "feed",
    "title": "SMS Delivery Receipt Delays from Twilio to Claro Dominican Republic",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-28T12:55:32Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-28T22:42:22Z",
+   "duration_min": 586,
    "components": [
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-28T22:42:22Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery receipts from Twilio to Claro network subscribers in the Dominican Republic are operating normally."
+    },
     {
      "at": "2026-12-28T19:11:15Z",
      "status": "monitoring",
@@ -906,14 +921,19 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID to Mobile Oman",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-25T08:59:53Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-28T22:38:25Z",
+   "duration_min": 5138,
    "components": [
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-28T22:38:25Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from a subset of Twilio Alphanumeric Sender ID to Mobile network subscribers in Oman is operating normally."
+    },
     {
      "at": "2026-12-28T18:53:34Z",
      "status": "monitoring",
@@ -1098,6 +1118,11 @@
     "Voice, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-29T01:38:21Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-28T21:37:38Z",
      "status": "monitoring",
