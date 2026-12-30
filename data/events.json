@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-30T17:43:46Z",
+ "generated_at": "2026-12-30T18:43:19Z",
  "count": 316,
  "events": [
   {
    "key": "news:Microsoft:2026-12-28",
    "brand": "Microsoft",
    "category": "saas",
-   "title": "2026 Microsoft Outage Lessons: Offline Backups, Recovery Codes and Authenticator Changes",
+   "title": "Azure DNS Resolver Bug Caused December 14 Microsoft 365 Disruption, Microsoft Says",
    "first_reported": "2026-12-28",
-   "last_reported": "2026-12-29",
-   "articles": 5,
+   "last_reported": "2026-12-30",
+   "articles": 18,
    "evidence_pages": 0,
-   "outlets": 3,
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null,
+   "outlets": 11,
+   "cause": "software-change",
+   "cause_basis": "press",
+   "cause_evidence": "...Azure DNS Resolver Bug Caused December 14 Microsoft 365 Disruption, Micr...",
    "other_industry": false,
    "ai_link": "speculated",
    "ai_evidence": "2026 Enterprise Tech Lessons: AI Budget Risks, Exposed Systems and Microsoft Cloud Outages",
    "urls": [
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Ma2VZZE9XX19ycjBXQmJnUUdCRXQ2ZzRMWUpHRmVDRmpwYzQ0cVBzV1JrLU11VS00N2tjUzllcW8tazFXMmVPM2xMSTRaWlZHUmxNMldaMHE3dE8yeFFWbUR3?oc=5",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdXpZel9OOUhNUktEMjVWbUNEcVNQV3dUWTVXTXlhQ0JTRVVmU19qZlNxdzF6eEFvV3AydUZIU3U0b3NCbWluY0R6cVFRZXkxY3YtSGdyenY3R25LbGVtVnZnMXVsMzJRa25FaXN2amFRRElEc2JleGEtT2hPVVV0SGw5d2s0OG92Qi1xYmVOazROckRiN295ZlRCS0hkMloyaXBYS1VodHA3N2ZKWlFaLVVHVVpmbVJCTkl1c3U2ZnJXZkJ5LXJB0gHMAUFVX3lxTFBQQ2JqM0d1VVkyd0NnSDhkdWkxTVRYSFlBRy1xd1l5MkJBVEU3bExOVU92OFM3emlvZUVHVEtRVV9PLV9QaEJKcTBKdnVhb0huNDdhQjZUWVZEMzRROW84VzAyV1l4dGZNakp3bEJEZ2x6Xzk5c2VZc1hDcEhabUNWZjBDLURSUmpXNTNyS01Uckk4MnRzMGNTTjR5T0lKUzlmUmMtRUE2blZjVVEyWWNWYVlrQ2h5WDM5UXNLRkt3U1pwV0Z4NC1KbkxQYg?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY1ZTNndOeVJvVmwzRmo3UldwSENYekFhNHEwMkViOWhMVDlYNDFQejNkNEVkZlFKLUFYcmdtclNpUVg3a3hoVHRPRTlrTS1wb1EtTVJnc09EYUtFdng5MU1FVjR4X0JmbE1YQWx3aE9GTnk0VFNGbFR1NC1CamkwYkxJNDVzT2Y1b29B?oc=5",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVjcwNW1ISzAyWnA5VHQ3blhEQTZxWS03RFNKenMwVF82dW9jXzRjUkFFaFpjMXF1ZXVPM1JIZ212Yjd0U0ZNb1gxa0pLRW9ZY2l6MENXb1FiWnY2cGlBQlFzaUZXVzdnVVdHRnhHZ2VqeFAwU3dUQzhlSVdnTjNGcHREc3o2VTk0NmJxZW1DRHhSVV93dHZSSVVtUG02MDN2cHJfcl85WjlIOElwZjZPbTU0cXdvSER3QlFHZmUtdVVBc0U?oc=5",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzdtUzNhYzhMSUpGSnJ3czN2bVpsb2daN21mNW1HTmhYbTByS1lzSi02M0NfY0Izc2MyMm1Lc00yX0lRa201cTFvSmE4NVBtRzRmSHVyLXp1V0QyMnE1ODBPWFU0bEFrenpFMm9nRVNVVk9aR3lkMTdSV3k2Y3ZCZ2VnTkpXblh5aV9NQi1nMjdaX0RhN3p1ZjdWUmxjQ3owVGpzTndZMGp1RHVVMzFRSm1DTnV6dEZOZkJkMlpYZ25pUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ONWdLQmRzRkl5dGRwSThYemR0dTZJc1dkSkZNQ0VkbWxiSGpyeDN4TDNPZlkxanBnSURjYmZpcnpCV0Z5TmhMdXpLcW1LVE9wY1dPUkNtZklMUVhVSHA1TU5FVU5Od1U2VTh5ag?oc=5",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaWE5Nm1Tb2ZQWGlIWDBvNU5oMkczR0xvUFUyUFpqa2JWeHhWdll5NERkaDZVQzZjdFh3YWx5a1BTdnl2VS1oUHg2R2F5RVA0MHk0QmlXWnVJdVBfb3c3cU8zZG53TkZUTlFhMF9fVkJLUG5oQmhYWThIbGdMeklVN29Nc0dxLTN4aHc0NWFZaFc2X1Q1ZjdKbm8yMXhFV1kxdFJteWhORkFfTGw4M2F4ZFViTEJ4VzJORklPSFVteU9VdXZB?oc=5"
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVFJBeXNxZm4yRFdkV2lKOTlFaHd4Mm1IakFWVFpaWDY0Ym1PTHBpUzVmcEF1Z0ZwVHlha3k4UFhXYmtLWDJkTks2UExMOU51RWNsU2QwRl9tN3NzRG45Ql9PX19ZOHFXQnowaDU3aXRhbWE4cEFzakF4WWc3NXNmT3Bnb1N3aHI0MWNJdUtwVnhEWUF2X3d4RF8xVGJENzZSWnAyTjVtalFub3hlX290cjVydzE1Z0RsWjRJ?oc=5"
    ],
    "service": "Microsoft",
    "kind": "news",
@@ -2532,40 +2532,6 @@
    "life_impact": "work"
   },
   {
-   "key": "news:Google Cloud:2026-11-13",
-   "brand": "Google Cloud",
-   "category": "cloud",
-   "title": "CNA938 Rewind - Google Cloud outage exposes risks: Are banks too dependent on Big Tech?",
-   "first_reported": "2026-11-13",
-   "last_reported": "2026-11-15",
-   "articles": 4,
-   "evidence_pages": 0,
-   "outlets": 4,
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null,
-   "other_industry": true,
-   "ai_link": "none",
-   "ai_evidence": null,
-   "urls": [
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWUhzY1FUQ29IUDVLZkpQdFlJcktHdnVjWm0yX2F3NFl5LVBvcGhxYm9NZUo2U3dWMEFfeWhrQ1JXZE53ZHlnSGZ6QlBuWnBRYkhMbW91cFdtUDBNWFkzN2djVUszdllFdHFieHNLZEJ0ZUJCOHJHZm9nN3dwcl9qYUxyenVuWUM2MUVCZEpvZTl3SUszUWU3ZmJvZVFzYTdMUDdpVEhlWFRpdHJfWFZMNGJnZDJPS0FHbno2MTJNUlUtY3hqSEE?oc=5",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRFAxeHZCMWVFMXZTbVVJUXJfeWVVQmtCT1ZRdkpoZHN1NmpzM1l1ZGlZOWM3V0ZmMm5XNmpFX0FIdXpJenR6QngyUGZWUWFjc3FDbjVsMWJTcy1OeHBVNS1zYUQwZTFsdWN6cXJ6N0tLRGUta1hDb0VmUExPNG1lczJ5V0FHRlBWenBnWDJRRFNrZFVQTUJFdklZSXRSbE1YSUFGTWZMemdtRnM2R3lLQUV2NlN2WGxXVU5jZXZVd0RTUUhjZ3c?oc=5",
-    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNXdsOE44SVo3SFRwOEJWSEdWS0wtUTd0VlZCS2w5X1p5UFN5eWU0b3NXSk9JLXJuaEJ5X0JrWE5XWUxWX0tKOWtWOWFGYVhwSzY2ZThfRGdWellpWjZlSDQ1RWh2eWhkV09MTy1XX2x3bnlQRUp0M2lLR1l6bG4xMktQU2dVT1gxOUtLcW9DLU9VNG1WSkdBU1VUU29zS2VTTjJ1Tl9lSnZFMDZ5d0Q0T1JqV1NYNlgzMjlPN0hoMk1ydG9QdlBSdFFXTEQ5WTFGdkVFd21wVG9QdFZNbFl2Ny1hTHfSAegBQVVfeXFMUGkxUXlrRUNMcFBrNGc4UnM2MlZEWDRtY2FBVTZJU3FaaG1PSXBqQ29wWkdBSmFHS0NVWmRONDViYjlfTzZFSXhHemY4WEhwRVBjcVRHMjNzSWxsTFZqemZrUEItc1F2ZzRtVEI0TnVmUDA3azZ3eDVqSWt1WS1DZktCdGZiTFMyckJ4THlwRGt6VEZvaTB5VFFOaGFqZm5KY2hDQXBDMnViV3FNNVlybHJiTk1ITEc1eEtJUnlMcUM5Z2s5akNfTUhNSENSVW5fRkVrTlBodVhDTDB3MXZkTGFSQjlyUjVsYg?oc=5",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE05Qk9QamNNejJiaDE1QVJCQlgzTzh2eE9mSm9Md2M3Z2EzUEFXRW1hUG5DcENPZS1LUkgwbG8xLWR5NEhDZnFESHF2QkJXMWVnLWlxOHFqRnhYOThETlptck04cWxha0ptLVQ4eFNnTF91WGhoeUI1X0dB?oc=5"
-   ],
-   "service": "Google Cloud",
-   "kind": "news",
-   "severity": "reported",
-   "sources": [
-    "news"
-   ],
-   "started_at": "2026-11-13T00:00:00Z",
-   "resolved_at": null,
-   "time_precision": "day",
-   "ai_service_affected": false,
-   "life_impact": "work"
-  },
-  {
    "key": "news:FAA:2026-11-13",
    "brand": "FAA",
    "category": "transport",
@@ -2601,6 +2567,40 @@
    "life_impact": "daily"
   },
   {
+   "key": "news:Google Cloud:2026-11-13",
+   "brand": "Google Cloud",
+   "category": "cloud",
+   "title": "CNA938 Rewind - Google Cloud outage exposes risks: Are banks too dependent on Big Tech?",
+   "first_reported": "2026-11-13",
+   "last_reported": "2026-11-15",
+   "articles": 4,
+   "evidence_pages": 0,
+   "outlets": 4,
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null,
+   "other_industry": true,
+   "ai_link": "none",
+   "ai_evidence": null,
+   "urls": [
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWUhzY1FUQ29IUDVLZkpQdFlJcktHdnVjWm0yX2F3NFl5LVBvcGhxYm9NZUo2U3dWMEFfeWhrQ1JXZE53ZHlnSGZ6QlBuWnBRYkhMbW91cFdtUDBNWFkzN2djVUszdllFdHFieHNLZEJ0ZUJCOHJHZm9nN3dwcl9qYUxyenVuWUM2MUVCZEpvZTl3SUszUWU3ZmJvZVFzYTdMUDdpVEhlWFRpdHJfWFZMNGJnZDJPS0FHbno2MTJNUlUtY3hqSEE?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRFAxeHZCMWVFMXZTbVVJUXJfeWVVQmtCT1ZRdkpoZHN1NmpzM1l1ZGlZOWM3V0ZmMm5XNmpFX0FIdXpJenR6QngyUGZWUWFjc3FDbjVsMWJTcy1OeHBVNS1zYUQwZTFsdWN6cXJ6N0tLRGUta1hDb0VmUExPNG1lczJ5V0FHRlBWenBnWDJRRFNrZFVQTUJFdklZSXRSbE1YSUFGTWZMemdtRnM2R3lLQUV2NlN2WGxXVU5jZXZVd0RTUUhjZ3c?oc=5",
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNXdsOE44SVo3SFRwOEJWSEdWS0wtUTd0VlZCS2w5X1p5UFN5eWU0b3NXSk9JLXJuaEJ5X0JrWE5XWUxWX0tKOWtWOWFGYVhwSzY2ZThfRGdWellpWjZlSDQ1RWh2eWhkV09MTy1XX2x3bnlQRUp0M2lLR1l6bG4xMktQU2dVT1gxOUtLcW9DLU9VNG1WSkdBU1VUU29zS2VTTjJ1Tl9lSnZFMDZ5d0Q0T1JqV1NYNlgzMjlPN0hoMk1ydG9QdlBSdFFXTEQ5WTFGdkVFd21wVG9QdFZNbFl2Ny1hTHfSAegBQVVfeXFMUGkxUXlrRUNMcFBrNGc4UnM2MlZEWDRtY2FBVTZJU3FaaG1PSXBqQ29wWkdBSmFHS0NVWmRONDViYjlfTzZFSXhHemY4WEhwRVBjcVRHMjNzSWxsTFZqemZrUEItc1F2ZzRtVEI0TnVmUDA3azZ3eDVqSWt1WS1DZktCdGZiTFMyckJ4THlwRGt6VEZvaTB5VFFOaGFqZm5KY2hDQXBDMnViV3FNNVlybHJiTk1ITEc1eEtJUnlMcUM5Z2s5akNfTUhNSENSVW5fRkVrTlBodVhDTDB3MXZkTGFSQjlyUjVsYg?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE05Qk9QamNNejJiaDE1QVJCQlgzTzh2eE9mSm9Md2M3Z2EzUEFXRW1hUG5DcENPZS1LUkgwbG8xLWR5NEhDZnFESHF2QkJXMWVnLWlxOHFqRnhYOThETlptck04cWxha0ptLVQ4eFNnTF91WGhoeUI1X0dB?oc=5"
+   ],
+   "service": "Google Cloud",
+   "kind": "news",
+   "severity": "reported",
+   "sources": [
+    "news"
+   ],
+   "started_at": "2026-11-13T00:00:00Z",
+   "resolved_at": null,
+   "time_precision": "day",
+   "ai_service_affected": false,
+   "life_impact": "work"
+  },
+  {
    "key": "manual:2026-11-12-microsoft-365",
    "service": "Microsoft 365 / Outlook",
    "category": "saas",
@@ -2625,7 +2625,7 @@
     "manual",
     "news"
    ],
-   "articles": 1216,
+   "articles": 1217,
    "first_reported": "2026-11-12",
    "last_reported": "2026-11-14",
    "other_industry": true,

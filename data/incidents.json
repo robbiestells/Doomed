@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T17:43:45Z",
+ "generated_at": "2026-12-30T18:43:13Z",
  "count": 1430,
  "incidents": [
   {
@@ -119,12 +119,17 @@
    "kind": "feed",
    "title": "Disabled Trading & Send/Receives Delayed - Bittensor (TAO)",
    "severity": "none",
-   "status": "investigating",
+   "status": "monitoring",
    "started_at": "2026-12-30T07:20:15Z",
    "resolved_at": null,
    "duration_min": null,
    "components": [],
    "updates": [
+    {
+     "at": "2026-12-30T18:21:15Z",
+     "status": "monitoring",
+     "body": "Trading and staking for Bittensor (TAO) have been re-enabled. Some users may still experience delays while our team monitors. Sends/receives remain disabled. Fiat withdrawals/deposits remain unaffected."
+    },
     {
      "at": "2026-12-30T07:20:15Z",
      "status": "investigating",

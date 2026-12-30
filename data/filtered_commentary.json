@@ -464,8 +464,16 @@
    "matched": "How to "
   }
  ],
- "evidence_only_count": 140,
+ "evidence_only_count": 141,
  "evidence_only": [
+  {
+   "published": "2026-12-24",
+   "title": "Is Outlook down? Widespread outage hits Microsoft email and other apps",
+   "outlet": "1019por.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmduZm9YUXExUXdFMVhNalplVVc2UURucGcxdkFJNTZwMVlQVjJNeHpPWktpcEZCeDY3OFVqZGE5ZWxBbXBnc216Y3AzMDVUY2dwZTJRcHN4eE04bHRSUlZhWnUwUXNwclhzemtZMUt2TDhiR0pFRlRNZGRNbnBYZmxmSVBtMENLMHNDOEkzaUo0Z2FURVVTaUxncEhtTXBzSVhPWg?oc=5",
+   "matched": "Is Outlook down?",
+   "brand": "Microsoft"
+  },
   {
    "published": "2026-12-22",
    "title": "Is Xbox Live down? Microsoft confirms \u2018major outage\u2019 with service",
