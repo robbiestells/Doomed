@@ -1,7 +1,34 @@
 {
- "generated_at": "2026-12-29T21:16:24Z",
- "count": 1426,
+ "generated_at": "2026-12-30T01:57:21Z",
+ "count": 1427,
  "incidents": [
+  {
+   "key": "cloudflare:0f4y1p51axmn",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Errors on some R2 custom domains",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-30T01:35:05Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "R2"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-30T01:35:05Z",
+     "status": "identified",
+     "body": "Cloudflare has identified an issue affecting a subset of R2 custom domains. Since approximately 12:00 UTC on December 29, requests to R2 custom domains on zones where Cloudflare is paused (\"Pause Cloudflare on Site\") fail with HTTP 522 or 502 errors. R2 custom domains on zones that are not paused are not affected. Customers can restore access by un-pausing their zone. We are implementing a fix and will provide an update once it is in place."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/0f4y1p51axmn",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:nd5pd14rm62q",
    "source": "twilio",
@@ -10,7 +37,7 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to GTA United States",
    "severity": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started_at": "2026-12-29T20:59:43Z",
    "resolved_at": null,
    "duration_min": null,
@@ -20,6 +47,21 @@
     "SMS Toll-Free, North America"
    ],
    "updates": [
+    {
+     "at": "2026-12-30T01:04:55Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to GTA network subscribers in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-29T23:02:35Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to GTA network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-29T22:02:02Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to GTA network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-29T20:59:44Z",
      "status": "investigating",
@@ -37,7 +79,7 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to AT&T Mexico",
+   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric and Long Codes to AT&T Mexico",
    "severity": "minor",
    "status": "identified",
    "started_at": "2026-12-29T19:08:19Z",
@@ -47,6 +89,11 @@
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-29T22:12:27Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Alphanumeric and Long Codes to AT&T network subscribers in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-29T20:11:55Z",
      "status": "identified",
@@ -101,14 +148,29 @@
    "kind": "feed",
    "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-29T14:52:30Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-30T00:32:20Z",
+   "duration_min": 579,
    "components": [
     "Voice, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-30T00:32:20Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and voice calls from Twilio Phone Numbers to network subscribers in Brazil are operating normally."
+    },
+    {
+     "at": "2026-12-29T22:24:39Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Brazil and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-29T21:54:39Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call post dial delay from Twilio Phone Numbers to network subscribers in Brazil. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-29T17:54:09Z",
      "status": "identified",
@@ -1776,8 +1838,8 @@
    "duration_min": 40,
    "components": [
     "Durable Objects",
-    "Artifacts",
     "AI Search",
+    "Artifacts",
     "Containers",
     "D1",
     "Workers Assets",
@@ -8728,8 +8790,8 @@
    "duration_min": 21,
    "components": [
     "Durable Objects",
-    "Artifacts",
     "AI Search",
+    "Artifacts",
     "Containers",
     "D1",
     "Workers Assets",
