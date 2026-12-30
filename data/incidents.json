@@ -1,7 +1,59 @@
 {
- "generated_at": "2026-12-30T01:57:21Z",
- "count": 1427,
+ "generated_at": "2026-12-30T09:27:38Z",
+ "count": 1429,
  "incidents": [
+  {
+   "key": "cloudflare:0cff0oosv7m5",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Network Interconnect issues in Phoenix",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-30T08:49:56Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Phoenix, United States - (PHX)"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-30T08:49:56Z",
+     "status": "investigating",
+     "body": "We have identified a hardware failure affecting a small number of Cloudflare Network Interconnect (CNI) connections in Phoenix."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/0cff0oosv7m5",
+   "cause": "hardware-datacenter",
+   "cause_basis": "provider",
+   "cause_evidence": "...We have identified a hardware failure affecting a small number of Cloudflare Ne..."
+  },
+  {
+   "key": "coinbase:s6h7wngjbs7h",
+   "source": "coinbase",
+   "service": "Coinbase",
+   "category": "bank",
+   "kind": "feed",
+   "title": "Disabled Trading & Send/Receives Delayed - Bittensor (TAO)",
+   "severity": "none",
+   "status": "investigating",
+   "started_at": "2026-12-30T07:20:15Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-30T07:20:15Z",
+     "status": "investigating",
+     "body": "Trading and staking are disabled and Sends/Receives are delayed for TAO. Fiat withdrawals/deposits remain unaffected. Our team is aware of this issue and will provide an update shortly."
+    }
+   ],
+   "url": "https://stspg.io/zbtf96zp7zs0",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "cloudflare:0f4y1p51axmn",
    "source": "cloudflare",
@@ -10,14 +62,19 @@
    "kind": "feed",
    "title": "Errors on some R2 custom domains",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-30T01:35:05Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-30T02:56:39Z",
+   "duration_min": 81,
    "components": [
     "R2"
    ],
    "updates": [
+    {
+     "at": "2026-12-30T02:56:39Z",
+     "status": "resolved",
+     "body": "This incident is resolved. From 12:02 UTC on December 29 to 01:57 UTC on December 30, requests to R2 custom domains on zones where Cloudflare is paused failed with HTTP 522 or 502 errors. A fix is in place and these domains are serving traffic again."
+    },
     {
      "at": "2026-12-30T01:35:05Z",
      "status": "identified",
@@ -37,16 +94,26 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to GTA United States",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-29T20:59:43Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-30T04:11:54Z",
+   "duration_min": 432,
    "components": [
     "SMS Long Code, North America",
     "SMS Short Code, North America",
     "SMS Toll-Free, North America"
    ],
    "updates": [
+    {
+     "at": "2026-12-30T04:11:54Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from Twilio to GTA network subscribers in the United States is operating normally."
+    },
+    {
+     "at": "2026-12-30T03:05:30Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to GTA network subscribers in the United States and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-30T01:04:55Z",
      "status": "monitoring",
@@ -79,7 +146,7 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric and Long Codes to AT&T Mexico",
+   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
    "severity": "minor",
    "status": "identified",
    "started_at": "2026-12-29T19:08:19Z",
@@ -89,6 +156,11 @@
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-30T02:13:30Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T network subscribers in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-29T22:12:27Z",
      "status": "identified",
@@ -1356,6 +1428,11 @@
    ],
    "updates": [
     {
+     "at": "2026-12-30T04:24:45Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
+    {
      "at": "2026-12-29T20:14:03Z",
      "status": "monitoring",
      "body": "We have observed a recovery in voice calls from Twilio Phone Numbers to network subscribers in Bulgaria and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
@@ -1838,8 +1915,8 @@
    "duration_min": 40,
    "components": [
     "Durable Objects",
-    "AI Search",
     "Artifacts",
+    "AI Search",
     "Containers",
     "D1",
     "Workers Assets",
@@ -8790,8 +8867,8 @@
    "duration_min": 21,
    "components": [
     "Durable Objects",
-    "AI Search",
     "Artifacts",
+    "AI Search",
     "Containers",
     "D1",
     "Workers Assets",
