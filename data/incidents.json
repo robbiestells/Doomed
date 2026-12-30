@@ -1,7 +1,64 @@
 {
- "generated_at": "2026-12-30T18:43:13Z",
- "count": 1430,
+ "generated_at": "2026-12-30T23:42:34Z",
+ "count": 1431,
  "incidents": [
+  {
+   "key": "github:7tc25rmr251l",
+   "source": "github",
+   "service": "GitHub",
+   "category": "developer",
+   "kind": "feed",
+   "title": "Run start delays for Actions runners",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-30T20:05:27Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Actions"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-30T23:38:05Z",
+     "status": "investigating",
+     "body": "We\u2019re continuing to see recovery in GitHub Actions job startup times as the queue of waiting jobs. Until the queue is cleared, some jobs may still take longer than usual to start."
+    },
+    {
+     "at": "2026-12-30T22:56:51Z",
+     "status": "investigating",
+     "body": "Some GitHub Actions jobs may still experience delays before runners are assigned. We are continuing to roll out a mitigation broadly and are seeing faster run starts on pods where it has been applied."
+    },
+    {
+     "at": "2026-12-30T22:21:11Z",
+     "status": "investigating",
+     "body": "Some GitHub Actions jobs may still experience delays before runners are assigned. We\u2019ve successfully tested a mitigation at small scale and are rolling it out more broadly. We\u2019re monitoring its impact as the rollout progresses."
+    },
+    {
+     "at": "2026-12-30T21:27:37Z",
+     "status": "investigating",
+     "body": "We have identified a cause for the delayed GitHub Actions runner assignments and we are rolling out a mitigation."
+    },
+    {
+     "at": "2026-12-30T20:53:41Z",
+     "status": "investigating",
+     "body": "We are investigating similar impact to standard runners along with self-hosted and larger runners.<br /><br />Delayed runner assignments are caused by a backlog of runner update events awaiting processing. Part of the mitigation of the Actions incident earlier today increased volume of runner update events. The consumers of those events were unable to keep up with the increased event production rate until the source of the increased event production was disabled at 19:36 UTC. Consumers are slowly catching up while we continue to evaluate options to accelerate event processing for faster full mitigation."
+    },
+    {
+     "at": "2026-12-30T20:10:16Z",
+     "status": "investigating",
+     "body": "We are investigating reports of run start delays for self-hosted and larger runners for Actions. We have applied a mitigation and are investigating opportunities to accelerate recovery."
+    },
+    {
+     "at": "2026-12-30T20:05:28Z",
+     "status": "investigating",
+     "body": "We are investigating reports of degraded performance for Actions"
+    }
+   ],
+   "url": "https://stspg.io/8nth7qgx66br",
+   "cause": "software-change",
+   "cause_basis": "provider",
+   "cause_evidence": "...more broadly. We\u2019re monitoring its impact as the rollout progresses...."
+  },
   {
    "key": "github:2cybvqg9d47d",
    "source": "github",
@@ -119,12 +176,22 @@
    "kind": "feed",
    "title": "Disabled Trading & Send/Receives Delayed - Bittensor (TAO)",
    "severity": "none",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-30T07:20:15Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-30T23:08:38Z",
+   "duration_min": 948,
    "components": [],
    "updates": [
+    {
+     "at": "2026-12-30T23:08:38Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-30T18:46:52Z",
+     "status": "monitoring",
+     "body": "Sends and receives for Bittensor (TAO) have been re-enabled. Some users may still experience delays while our team monitors."
+    },
     {
      "at": "2026-12-30T18:21:15Z",
      "status": "monitoring",
