@@ -1,7 +1,74 @@
 {
- "generated_at": "2026-12-30T09:27:38Z",
- "count": 1429,
+ "generated_at": "2026-12-30T17:43:45Z",
+ "count": 1430,
  "incidents": [
+  {
+   "key": "github:2cybvqg9d47d",
+   "source": "github",
+   "service": "GitHub",
+   "category": "developer",
+   "kind": "feed",
+   "title": "Delays in Actions runner group updates",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2026-12-30T12:13:09Z",
+   "resolved_at": "2026-12-30T16:21:37Z",
+   "duration_min": 248,
+   "components": [
+    "Actions"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-30T16:21:37Z",
+     "status": "resolved",
+     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+    },
+    {
+     "at": "2026-12-30T16:09:41Z",
+     "status": "monitoring",
+     "body": "Backfill of runner group setting updates are complete."
+    },
+    {
+     "at": "2026-12-30T16:09:31Z",
+     "status": "monitoring",
+     "body": "The degradation affecting Actions has been mitigated. We are monitoring to ensure stability."
+    },
+    {
+     "at": "2026-12-30T14:49:34Z",
+     "status": "investigating",
+     "body": "Mitigations have been rolled out and runner group updates going forward are working correctly for all customers. Teams are working to backfill missed actions runner group setting updates in the next hour for full mitigation. For immediate recovery, customers can make a change to one of their runner groups to trigger an update without waiting for the backfill."
+    },
+    {
+     "at": "2026-12-30T14:01:31Z",
+     "status": "investigating",
+     "body": "Teams continue to investigate reports of delays in Actions runner group updates"
+    },
+    {
+     "at": "2026-12-30T13:16:21Z",
+     "status": "investigating",
+     "body": "Teams continue to investigate reports of delays in Actions runner group updates."
+    },
+    {
+     "at": "2026-12-30T12:44:49Z",
+     "status": "investigating",
+     "body": "We are continuing to investigate the reports of delays in Actions runner group updates."
+    },
+    {
+     "at": "2026-12-30T12:13:20Z",
+     "status": "investigating",
+     "body": "We are investigating reports of delays to Actions runner group updates."
+    },
+    {
+     "at": "2026-12-30T12:13:09Z",
+     "status": "investigating",
+     "body": "We are investigating reports of degraded performance for Actions"
+    }
+   ],
+   "url": "https://stspg.io/hzv1n1cjyqfg",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "cloudflare:0cff0oosv7m5",
    "source": "cloudflare",
@@ -10,14 +77,29 @@
    "kind": "feed",
    "title": "Network Interconnect issues in Phoenix",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-30T08:49:56Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-30T14:07:14Z",
+   "duration_min": 317,
    "components": [
     "Phoenix, United States - (PHX)"
    ],
    "updates": [
+    {
+     "at": "2026-12-30T14:07:14Z",
+     "status": "resolved",
+     "body": "This incident has been resolved."
+    },
+    {
+     "at": "2026-12-30T13:23:36Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2026-12-30T10:01:58Z",
+     "status": "identified",
+     "body": "The issue has been identified and a fix is being implemented."
+    },
     {
      "at": "2026-12-30T08:49:56Z",
      "status": "investigating",
@@ -146,16 +228,36 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
+   "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to AT&T Mexico",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-29T19:08:19Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-30T14:42:58Z",
+   "duration_min": 1174,
    "components": [
     "SMS, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-30T14:42:58Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from a subset of Twilio Alphanumeric Sender IDs and Long Codes to AT&T network subscribers in Mexico is operating normally."
+    },
+    {
+     "at": "2026-12-30T12:44:14Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T network subscribers in Mexico and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-30T10:39:48Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from a subset of Twilio Alphanumeric and Long Codes to AT&T network subscribers in Mexico and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-30T10:19:43Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from a subset of Twilio Alphanumeric Sender IDs and Long Codes to AT&T network subscribers in Mexico. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-30T02:13:30Z",
      "status": "identified",
@@ -1417,16 +1519,21 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+   "title": "Voice Call Failures From Twilio Phone Numbers to Bulgaria",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-24T12:48:16Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-30T14:09:08Z",
+   "duration_min": 8720,
    "components": [
     "Voice, Europe"
    ],
    "updates": [
+    {
+     "at": "2026-12-30T14:09:08Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and voice calls from Twilio Phone Numbers to network subscribers in Bulgaria are operating normally."
+    },
     {
      "at": "2026-12-30T04:24:45Z",
      "status": "monitoring",
