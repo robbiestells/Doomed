@@ -1,7 +1,99 @@
 {
- "generated_at": "2026-12-31T15:23:01Z",
- "count": 1433,
+ "generated_at": "2026-12-31T19:01:39Z",
+ "count": 1436,
  "incidents": [
+  {
+   "key": "twilio:tmk95sl1hbpr",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "MMS Delivery Delays from a Subset of Twilio Long Codes to C-Spire United States",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-31T18:52:26Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "MMS Long Code, North America",
+    "MMS Long Code, North America"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-31T18:52:26Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing MMS delivery delays from a subset of Twilio Long Codes to C-Spire network subscribers in the United States. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/hbr483nsslt7",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "twilio:rkfc0fjw8glp",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays from Twilio to Lonestar Liberia",
+   "severity": "minor",
+   "status": "identified",
+   "started_at": "2026-12-31T18:30:10Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Middle East & Africa"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-31T18:37:10Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lonestar network subscribers in Liberia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-31T18:30:10Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lonestar network subscribers in Liberia. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/6rrjqjm4d9ty",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "anthropic:69zc2j27fhhf",
+   "source": "anthropic",
+   "service": "Anthropic",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Some purchases in the Claude iOS app failed or were delayed",
+   "severity": "minor",
+   "status": "monitoring",
+   "started_at": "2026-12-31T17:31:41Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "claude.ai"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-31T18:21:26Z",
+     "status": "monitoring",
+     "body": "Purchase failures in the Claude iOS app have stopped, but a small share of new purchases are still delayed, and some customers who were charged are still waiting for their plan. If you were charged and don't see your plan, please don't buy again: reopen the app, then try Settings > Billing > Restore purchases."
+    },
+    {
+     "at": "2026-12-31T17:31:41Z",
+     "status": "monitoring",
+     "body": "From about 7:10am PT / 15:10 UTC to 9:10am PT / 17:10 UTC, some purchases in the Claude iOS app failed or were delayed. New purchases have recovered, but some customers who were charged are still waiting for their plan. If you were charged and don't see your plan, please don't buy again: reopen the app, then try Settings > Billing > Restore purchases."
+    }
+   ],
+   "url": "https://stspg.io/zl2sv0ql20c3",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:wnxvxnfg6m2t",
    "source": "twilio",
@@ -10,14 +102,19 @@
    "kind": "feed",
    "title": "Voice Call Failures and Post Dial Delay from a Subset of Twilio Phone Numbers to T-Mobile United States",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-31T13:52:23Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-31T17:03:37Z",
+   "duration_min": 191,
    "components": [
     "Voice, North America"
    ],
    "updates": [
+    {
+     "at": "2026-12-31T17:03:37Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and voice calls from a subset of Twilio Phone Numbers to T-Mobile network subscribers in the United States are operating normally."
+    },
     {
      "at": "2026-12-31T15:02:23Z",
      "status": "monitoring",
@@ -55,6 +152,11 @@
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-31T16:56:20Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays and delivery failures from a subset of Twilio Alphanumeric Sender IDs and Long Codes to network subscribers on multiple networks in the United Arab Emirates. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-31T14:55:52Z",
      "status": "identified",
