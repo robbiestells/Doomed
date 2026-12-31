@@ -1,7 +1,34 @@
 {
- "generated_at": "2026-12-30T23:42:34Z",
- "count": 1431,
+ "generated_at": "2026-12-31T06:39:09Z",
+ "count": 1432,
  "incidents": [
+  {
+   "key": "twilio:f5jm7zs90s6j",
+   "source": "twilio",
+   "service": "Twilio",
+   "category": "cloud-api",
+   "kind": "feed",
+   "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Multiple Networks in United Arab Emirates",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2026-12-31T06:36:13Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "SMS, Middle East & Africa"
+   ],
+   "updates": [
+    {
+     "at": "2026-12-31T06:36:13Z",
+     "status": "investigating",
+     "body": "Twilio customers may be experiencing SMS delivery delays and delivery failures from a subset of Twilio Alphanumeric and Long Codes to network subscribers on multiple networks in the United Arab Emirates. Our team is actively investigating this issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    }
+   ],
+   "url": "https://stspg.io/wf10qp6252fd",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "github:7tc25rmr251l",
    "source": "github",
@@ -10,18 +37,28 @@
    "kind": "feed",
    "title": "Run start delays for Actions runners",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2026-12-30T20:05:27Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-31T00:19:06Z",
+   "duration_min": 253,
    "components": [
     "Actions"
    ],
    "updates": [
     {
+     "at": "2026-12-31T00:19:06Z",
+     "status": "resolved",
+     "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+    },
+    {
+     "at": "2026-12-31T00:11:24Z",
+     "status": "investigating",
+     "body": "Most users should now be fully recovered. The backlog has cleared on all but one partition. Some GitHub Actions jobs may still experience delayed start times while the remaining backlog clears."
+    },
+    {
      "at": "2026-12-30T23:38:05Z",
      "status": "investigating",
-     "body": "We\u2019re continuing to see recovery in GitHub Actions job startup times as the queue of waiting jobs. Until the queue is cleared, some jobs may still take longer than usual to start."
+     "body": "We\u2019re continuing to see recovery in GitHub Actions job startup times as the queue of waiting jobs continues to drain. Until the queue is cleared, some jobs may still take longer than usual to start."
     },
     {
      "at": "2026-12-30T22:56:51Z",
@@ -586,13 +623,13 @@
     {
      "at": "2026-12-28T18:10:00Z",
      "status": "resolved",
-     "body": "One of Cloudflare's peers experienced a route leak, affecting network performance in South America. We have mitigated impact."
+     "body": "One of Cloudflare's peers experienced a route leak that affected network performance during two periods on December 28: 17:35\u201318:10 UTC and 18:25\u201319:35 UTC. During these periods, some customers may have seen slow or failed requests to R2 and other services that rely on traffic between Cloudflare data centers. South America was most affected, with lower impact in other regions. The leak has ended and service has recovered."
     }
    ],
    "url": "https://www.cloudflarestatus.com/incidents/kxgowb1vekx6",
-   "cause": "unknown",
-   "cause_basis": null,
-   "cause_evidence": null
+   "cause": "hardware-datacenter",
+   "cause_basis": "provider",
+   "cause_evidence": "...services that rely on traffic between Cloudflare data centers. South America was most affected, with lower imp..."
   },
   {
    "key": "cloudflare:4m4ump8uy66q",
