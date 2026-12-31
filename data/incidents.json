@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T19:01:39Z",
+ "generated_at": "2026-12-31T21:54:31Z",
  "count": 1436,
  "incidents": [
   {
@@ -8,17 +8,37 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "MMS Delivery Delays from a Subset of Twilio Long Codes to C-Spire United States",
+   "title": "SMS and MMS Delivery Delays from a Subset of Twilio Long Codes to C-Spire United States",
    "severity": "minor",
-   "status": "investigating",
+   "status": "monitoring",
    "started_at": "2026-12-31T18:52:26Z",
    "resolved_at": null,
    "duration_min": null,
    "components": [
-    "MMS Long Code, North America",
+    "SMS Long Code, North America",
     "MMS Long Code, North America"
    ],
    "updates": [
+    {
+     "at": "2026-12-31T21:25:10Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS and MMS delivery from a subset of Twilio Long Codes to C-Spire network subscribers in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-31T20:21:24Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS and MMS delivery delays from a subset of Twilio Long Codes to C-Spire network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-31T19:20:41Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS and MMS delivery delays from a subset of Twilio Long Codes to C-Spire network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-31T19:11:57Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing MMS delivery delays from a subset of Twilio Long Codes to C-Spire network subscribers in the United States. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 1 hour or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-31T18:52:26Z",
      "status": "investigating",
@@ -46,6 +66,16 @@
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-31T21:43:31Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lonestar network subscribers in Liberia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-31T19:37:42Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays from Twilio to Lonestar network subscribers in Liberia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-31T18:37:10Z",
      "status": "identified",
@@ -78,6 +108,11 @@
     "claude.ai"
    ],
    "updates": [
+    {
+     "at": "2026-12-31T19:32:16Z",
+     "status": "monitoring",
+     "body": "A small share of purchases in the Claude iOS app are still delayed, and we are continuing to work on this. If you were charged and don't see your plan, please don't buy again: go to Settings > Billing > Restore purchases, and try again in a few minutes if the first attempt doesn't work."
+    },
     {
      "at": "2026-12-31T18:21:26Z",
      "status": "monitoring",
@@ -152,6 +187,11 @@
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2026-12-31T20:56:45Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing SMS delivery delays and delivery failures from a subset of Twilio Alphanumeric Sender IDs and Long Codes to network subscribers on multiple networks in the United Arab Emirates. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-31T16:56:20Z",
      "status": "identified",
