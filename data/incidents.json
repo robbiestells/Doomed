@@ -1,7 +1,37 @@
 {
- "generated_at": "2026-12-31T21:54:31Z",
- "count": 1436,
+ "generated_at": "2027-01-01T02:49:08Z",
+ "count": 1437,
  "incidents": [
+  {
+   "key": "openai:01MB7AAGHASVXSPJ2ZP2PPWX8S",
+   "source": "openai",
+   "service": "OpenAI",
+   "category": "ai",
+   "kind": "feed",
+   "title": "Elevated errors with ChatGPT Work and Projects",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2027-01-01T00:27:46Z",
+   "resolved_at": "2026-12-31T20:09:00Z",
+   "duration_min": -258,
+   "components": [],
+   "updates": [
+    {
+     "at": "2026-12-31T20:09:00Z",
+     "status": "resolved",
+     "body": "On December 31, between approximately 11:51 AM and 12:09 PM PST, some users experienced errors when sending messages in ChatGPT Work on iOS, Android, and web. Users on paid plans also experienced elevated errors when sending messages in Projects.\n\nAll impacted services have now fully recovered."
+    },
+    {
+     "at": "2026-12-31T19:51:00Z",
+     "status": "investigating",
+     "body": "Some users are experiencing errors when sending messages in ChatGPT Work on iOS, Android, and desktop web. Users on paid plans may also experience errors when sending messages in Projects."
+    }
+   ],
+   "url": "https://status.openai.com/incidents/01MB7AAGHASVXSPJ2ZP2PPWX8S",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:tmk95sl1hbpr",
    "source": "twilio",
@@ -10,15 +40,22 @@
    "kind": "feed",
    "title": "SMS and MMS Delivery Delays from a Subset of Twilio Long Codes to C-Spire United States",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-31T18:52:26Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-31T23:26:28Z",
+   "duration_min": 274,
    "components": [
     "SMS Long Code, North America",
+    "SMS Long Code, North America",
+    "MMS Long Code, North America",
     "MMS Long Code, North America"
    ],
    "updates": [
+    {
+     "at": "2026-12-31T23:26:28Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS and MMS delivery from a subset of Twilio Long Codes to C-Spire network subscribers in the United States are operating normally."
+    },
     {
      "at": "2026-12-31T21:25:10Z",
      "status": "monitoring",
@@ -58,7 +95,7 @@
    "kind": "feed",
    "title": "SMS Delivery Delays from Twilio to Lonestar Liberia",
    "severity": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started_at": "2026-12-31T18:30:10Z",
    "resolved_at": null,
    "duration_min": null,
@@ -66,6 +103,16 @@
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2027-01-01T00:38:27Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Lonestar network subscribers in Liberia and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-31T22:36:34Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in SMS delivery from Twilio to Lonestar network subscribers in Liberia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-31T21:43:31Z",
      "status": "identified",
@@ -6060,16 +6107,56 @@
    "service": "Twilio",
    "category": "cloud-api",
    "kind": "feed",
-   "title": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+   "title": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
    "severity": "minor",
-   "status": "identified",
+   "status": "resolved",
    "started_at": "2026-12-14T15:34:11Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2026-12-31T23:21:14Z",
+   "duration_min": 24947,
    "components": [
     "Voice, Latin America"
    ],
    "updates": [
+    {
+     "at": "2026-12-31T23:21:14Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and voice calls between Twilio Phone Numbers and network subscribers on multiple networks in Colombia are operating normally."
+    },
+    {
+     "at": "2026-12-31T07:55:52Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 16 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-30T23:49:54Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-30T19:49:30Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-30T17:48:43Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in voice calls between Twilio Phone Numbers and network subscribers on multiple networks in Colombia and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-30T00:41:40Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation between a subset of Twilio Phone Numbers and network subscribers in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-29T00:35:48Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation between Twilio Phone Numbers and network subscribers on multiple networks in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2026-12-28T00:35:03Z",
+     "status": "identified",
+     "body": "Twilio customers may be experiencing voice call audio quality degradation between Twilio Phone Numbers and network subscribers on multiple networks in Colombia. Our team has identified the cause, and is working to resolve the issue. We will provide another update in 24 hours or as soon as more information becomes available."
+    },
     {
      "at": "2026-12-27T00:34:17Z",
      "status": "identified",
