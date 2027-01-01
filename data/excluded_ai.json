@@ -248,42 +248,6 @@
    "first_reported": "2026-08-20"
   },
   {
-   "key": "news:Claude/Anthropic:2026-03-02",
-   "service": "Claude/Anthropic",
-   "title": "Anthropic\u2019s Claude hit by widespread service outage (updated)",
-   "first_reported": "2026-03-02"
-  },
-  {
-   "key": "news:Claude/Anthropic:2026-04-06",
-   "service": "Claude/Anthropic",
-   "title": "Is Claude down for you? You're not alone (Update: Working again)",
-   "first_reported": "2026-04-06"
-  },
-  {
-   "key": "news:Claude/Anthropic:2026-04-13",
-   "service": "Claude/Anthropic",
-   "title": "Claude AI-Anthropic down: Outage reported by users, reports Downdetector",
-   "first_reported": "2026-04-13"
-  },
-  {
-   "key": "news:Claude/Anthropic:2026-06-02",
-   "service": "Claude/Anthropic",
-   "title": "Claude is Offline: Anthropic's AI Chatbot Hits a Global Wall",
-   "first_reported": "2026-06-02"
-  },
-  {
-   "key": "news:Claude/Anthropic:2026-06-22",
-   "service": "Claude/Anthropic",
-   "title": "Claude suffers outage, but Anthropic says the fix is already in",
-   "first_reported": "2026-06-22"
-  },
-  {
-   "key": "news:Claude/Anthropic:2026-07-29",
-   "service": "Claude/Anthropic",
-   "title": "Claude AI Goes Down for Thousands Wednesday, Downdetector Reports",
-   "first_reported": "2026-07-29"
-  },
-  {
    "key": "news:OpenAI/ChatGPT:2025-12-02",
    "service": "OpenAI/ChatGPT",
    "title": "OpenAI experiences major global outage as ChatGPT users face issues",
@@ -318,6 +282,42 @@
    "service": "OpenAI/ChatGPT",
    "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
    "first_reported": "2026-12-10"
+  },
+  {
+   "key": "news:Claude/Anthropic:2026-03-02",
+   "service": "Claude/Anthropic",
+   "title": "Anthropic\u2019s Claude hit by widespread service outage (updated)",
+   "first_reported": "2026-03-02"
+  },
+  {
+   "key": "news:Claude/Anthropic:2026-04-06",
+   "service": "Claude/Anthropic",
+   "title": "Is Claude down for you? You're not alone (Update: Working again)",
+   "first_reported": "2026-04-06"
+  },
+  {
+   "key": "news:Claude/Anthropic:2026-04-13",
+   "service": "Claude/Anthropic",
+   "title": "Claude AI-Anthropic down: Outage reported by users, reports Downdetector",
+   "first_reported": "2026-04-13"
+  },
+  {
+   "key": "news:Claude/Anthropic:2026-06-02",
+   "service": "Claude/Anthropic",
+   "title": "Claude is Offline: Anthropic's AI Chatbot Hits a Global Wall",
+   "first_reported": "2026-06-02"
+  },
+  {
+   "key": "news:Claude/Anthropic:2026-06-22",
+   "service": "Claude/Anthropic",
+   "title": "Claude suffers outage, but Anthropic says the fix is already in",
+   "first_reported": "2026-06-22"
+  },
+  {
+   "key": "news:Claude/Anthropic:2026-07-29",
+   "service": "Claude/Anthropic",
+   "title": "Claude AI Goes Down for Thousands Wednesday, Downdetector Reports",
+   "first_reported": "2026-07-29"
   }
  ]
 }
