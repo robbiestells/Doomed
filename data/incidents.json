@@ -1,7 +1,62 @@
 {
- "generated_at": "2027-01-02T17:33:18Z",
- "count": 1443,
+ "generated_at": "2027-01-02T20:49:55Z",
+ "count": 1445,
  "incidents": [
+  {
+   "key": "npm:b5x1dtvjy6sy",
+   "source": "npm",
+   "service": "npm",
+   "category": "developer",
+   "kind": "feed",
+   "title": "Delays in package validation",
+   "severity": "minor",
+   "status": "investigating",
+   "started_at": "2027-01-02T19:44:41Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [
+    "Package publishing"
+   ],
+   "updates": [
+    {
+     "at": "2027-01-02T19:44:42Z",
+     "status": "investigating",
+     "body": "Some newly published package versions are stuck in validation and taking longer than usual to become available for install. We are investigating."
+    }
+   ],
+   "url": "https://stspg.io/jtvz1qpbr7y0",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
+  {
+   "key": "cloudflare:uajmxuh1am3g",
+   "source": "cloudflare",
+   "service": "Cloudflare",
+   "category": "cdn-network",
+   "kind": "feed",
+   "title": "Network Performance issues in Barcelona",
+   "severity": "minor",
+   "status": "resolved",
+   "started_at": "2027-01-02T18:18:00Z",
+   "resolved_at": "2027-01-02T18:21:00Z",
+   "duration_min": 3,
+   "components": [
+    "Network",
+    "Barcelona, Spain - (BCN)"
+   ],
+   "updates": [
+    {
+     "at": "2027-01-02T18:21:00Z",
+     "status": "resolved",
+     "body": "Cloudflare resolved issues with network performance in Barcelona, Spain between 18:18 to 18:21 UTC on January 2nd, 2027."
+    }
+   ],
+   "url": "https://www.cloudflarestatus.com/incidents/uajmxuh1am3g",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "twilio:vd57jmt56bcw",
    "source": "twilio",
@@ -2673,8 +2728,8 @@
    "duration_min": 40,
    "components": [
     "Durable Objects",
-    "AI Search",
     "Artifacts",
+    "AI Search",
     "Containers",
     "D1",
     "Workers Assets",
