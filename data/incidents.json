@@ -1,7 +1,32 @@
 {
- "generated_at": "2027-01-02T01:14:42Z",
- "count": 1441,
+ "generated_at": "2027-01-02T07:51:41Z",
+ "count": 1442,
  "incidents": [
+  {
+   "key": "coinbase:p2x3qnpfzz7p",
+   "source": "coinbase",
+   "service": "Coinbase",
+   "category": "bank",
+   "kind": "feed",
+   "title": "Delayed Sends & Receives - VARA",
+   "severity": "none",
+   "status": "investigating",
+   "started_at": "2027-01-02T05:44:50Z",
+   "resolved_at": null,
+   "duration_min": null,
+   "components": [],
+   "updates": [
+    {
+     "at": "2027-01-02T05:44:50Z",
+     "status": "investigating",
+     "body": "We are aware that users are experiencing delayed sends and receives for Vara (VARA). Buys, Sells, and Fiat withdrawals/deposits are not affected. We are investigating this issue and will provide an update shortly. Rest assured, your funds are safe."
+    }
+   ],
+   "url": "https://stspg.io/lhwvvj7k9zl6",
+   "cause": "unknown",
+   "cause_basis": null,
+   "cause_evidence": null
+  },
   {
    "key": "cloudflare:j3evxpmhjttq",
    "source": "cloudflare",
@@ -94,6 +119,11 @@
     "MMS Toll-Free, North America"
    ],
    "updates": [
+    {
+     "at": "2027-01-02T04:22:48Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in MMS delivery receipts from Twilio to T-Mobile network subscribers in the United States and are monitoring service stability. We will provide another update in 8 hours or as soon as more information becomes available."
+    },
     {
      "at": "2027-01-02T00:16:17Z",
      "status": "monitoring",
