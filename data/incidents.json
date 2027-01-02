@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T19:57:41Z",
+ "generated_at": "2027-01-02T01:14:42Z",
  "count": 1441,
  "incidents": [
   {
@@ -10,14 +10,29 @@
    "kind": "feed",
    "title": "Elevated R2 Latency",
    "severity": "minor",
-   "status": "investigating",
+   "status": "resolved",
    "started_at": "2027-01-01T17:12:57Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2027-01-02T00:01:28Z",
+   "duration_min": 408,
    "components": [
     "R2"
    ],
    "updates": [
+    {
+     "at": "2027-01-02T00:01:28Z",
+     "status": "resolved",
+     "body": "Latency for R2 requests between Western Europe and North America or Asia-Pacific has recovered. This incident is resolved."
+    },
+    {
+     "at": "2027-01-01T20:36:00Z",
+     "status": "monitoring",
+     "body": "A fix has been implemented and we are monitoring the results."
+    },
+    {
+     "at": "2027-01-01T20:01:24Z",
+     "status": "investigating",
+     "body": "Cloudflare has observed improved R2 request latency on several routes from Western Europe to North America and Asia-Pacific. Some R2 requests between Western Europe and North America or Singapore continue to experience elevated latency. We are working to mitigate the remaining impact and will provide another update as more information becomes available."
+    },
     {
      "at": "2027-01-01T17:12:57Z",
      "status": "investigating",
@@ -27,7 +42,7 @@
    "url": "https://www.cloudflarestatus.com/incidents/j3evxpmhjttq",
    "cause": "network",
    "cause_basis": "provider",
-   "cause_evidence": "...Cloudflare is investigating elevated latency and degraded performance affecting R2 requests ro..."
+   "cause_evidence": "...Latency for R2 requests between Western Europe and North..."
   },
   {
    "key": "notion:01MB89DENCJDSKQB4X0Z1BEABK",
@@ -67,7 +82,7 @@
    "kind": "feed",
    "title": "MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
    "severity": "minor",
-   "status": "identified",
+   "status": "monitoring",
    "started_at": "2027-01-01T05:58:35Z",
    "resolved_at": null,
    "duration_min": null,
@@ -79,6 +94,16 @@
     "MMS Toll-Free, North America"
    ],
    "updates": [
+    {
+     "at": "2027-01-02T00:16:17Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in MMS delivery receipts from Twilio to T-Mobile network subscribers in the United States and are monitoring service stability. We will provide another update in 4 hours or as soon as more information becomes available."
+    },
+    {
+     "at": "2027-01-01T22:14:29Z",
+     "status": "monitoring",
+     "body": "We have observed a recovery in MMS delivery receipts from Twilio to T-Mobile network subscribers in the United States and are monitoring service stability. We will provide another update in 2 hours or as soon as more information becomes available."
+    },
     {
      "at": "2027-01-01T16:10:15Z",
      "status": "identified",
@@ -402,14 +427,19 @@
    "kind": "feed",
    "title": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Sender IDs to Multiple Networks in United Arab Emirates",
    "severity": "minor",
-   "status": "monitoring",
+   "status": "resolved",
    "started_at": "2026-12-31T06:36:13Z",
-   "resolved_at": null,
-   "duration_min": null,
+   "resolved_at": "2027-01-01T20:54:23Z",
+   "duration_min": 2298,
    "components": [
     "SMS, Middle East & Africa"
    ],
    "updates": [
+    {
+     "at": "2027-01-01T20:54:23Z",
+     "status": "resolved",
+     "body": "The incident has been resolved and SMS delivery from a subset of Twilio Alphanumeric Sender IDs to network subscribers on affected networks in the United Arab Emirates is operating normally."
+    },
     {
      "at": "2027-01-01T18:50:40Z",
      "status": "monitoring",
