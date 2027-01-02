@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T15:25:32Z",
+ "generated_at": "2027-01-02T17:33:23Z",
  "count": 317,
  "events": [
   {
@@ -42,9 +42,9 @@
    "title": "2027 IT Outlook: Shadow AI, Microsoft 365 Outages, Data Center Limits and Cyber Threats",
    "first_reported": "2026-12-28",
    "last_reported": "2027-01-01",
-   "articles": 35,
+   "articles": 38,
    "evidence_pages": 0,
-   "outlets": 16,
+   "outlets": 17,
    "cause": "software-change",
    "cause_basis": "press",
    "cause_evidence": "...Azure DNS Resolver Bug Caused December 14 Microsoft 365 Disruption, Micr...",
